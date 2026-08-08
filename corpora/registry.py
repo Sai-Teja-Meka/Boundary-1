@@ -231,6 +231,31 @@ it is the first member of this list that is NOT one object.
   not of the bytes. That is the Stage-A session's central finding and it is why
   the configuration is frozen beside the stream rather than chosen by a caller.
 
+Note added 2026-08-08 ([L7] [RULING] R9 recorded) -- where "NO LAYER-8 GATE BINDS
+ON IT" stops holding, and it stops holding for both sides at once.
+
+  BOUNDARY-RULINGS.md R9 clause 1 binds BOTH sides of the Layer-8 gate --
+  ascension AND humility -- on corpora/l8describe, in one clause, for R6 clause
+  1's reason. AND ITS DECLARED SUBSTRATE CONFIGURATION IS PART OF WHAT IS BOUND:
+  budget_cap = raw_cells // 3 = 5313 is ruled by the same clause, so the
+  paragraph above stops being a note about how the artifact was built and becomes
+  a term of the binding. R9 clause 6 is why: §3's fourth constraint -- a class
+  must contain questions no field carries -- is discharged AGAINST A DECLARED
+  SUBSTRATE CONFIGURATION and never by an artifact alone, because at Layer 8 the
+  properties a gate needs are properties of the (artifact, engine, cap) triple.
+
+  Six of Layer 8's seven threshold cells are ratified by R9 clause 2 and live in
+  trials/_l8tasks.py and laws/t_rulings.py's registry. THE SEVENTH IS REFUSED by
+  clause 3: no Layer-8 clause may cite AUROC, because a correct describer never
+  answers where it would be wrong, so a non-empty negative class is a property of
+  a bad engine and never of these bytes -- which means this artifact is not
+  disqualified by the refusal and no artifact could have avoided it.
+
+  NOTHING IS DEMOTED AND NO BYTE MOVES: no member of this list loses an authority
+  it had, the generator is untouched, the byte-match law over the stream and the
+  class table is unchanged, and every trial that scores it keeps running. What
+  l8describe gained is authority.
+
 Nothing is edited; a corpus is retired only by ceasing to gate on it, never by
 changing its bytes.
 

@@ -1,5 +1,24 @@
 # corpora/l8describe — the Layer-8 self-description artifact
 
+> **Note added 2026-08-08 (`[L7] [RULING]` R9 recorded).** The sentence below
+> stops holding here. `BOUNDARY-RULINGS.md R9` clause 1 makes this artifact **the
+> binding substrate for BOTH sides of the Layer-8 gate — ascension and
+> humility — in one clause**, for `R6` clause 1's reason (a ceiling measured on
+> one artifact beside a gate cleared on another is two facts about two worlds).
+> **Its declared substrate configuration is frozen alongside its bytes and is
+> part of what the ruling binds**: `budget_cap = raw_cells // 3 = 5 313`, ruled
+> rather than left open for `R6` clause 4's reason, and taken at `//3` and not
+> `//4` for the measured reason `ATTAINABILITY.md §2.3` records. That is not
+> housekeeping — it is *"What this artifact CANNOT declare"* below, made law:
+> `R9` clause 6 rules that `§3`'s fourth constraint is discharged **against a
+> declared substrate configuration and never by an artifact alone**, because at
+> Layer 8 the properties a gate needs are properties of the `(artifact, engine,
+> cap)` triple. `R9` clause 2 ratifies six of Layer 8's seven threshold cells and
+> **clause 3 REFUSES the seventh**: no Layer-8 clause may cite `AUROC`, because a
+> non-empty negative class here is a property of a bad engine and never of these
+> bytes. **No byte of this artifact moved and its generator is untouched**; what
+> it gained is authority.
+
 The first **triple** in the sense of `BOUNDARY-HIGH.md §3`, frozen by the Layer-8
 Stage-A session (`BOUNDARY.log` line 51). **No Layer-8 gate binds on it**: the
 arithmetic is in `trials/ascension/l8/ATTAINABILITY.md` and

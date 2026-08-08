@@ -894,3 +894,52 @@ The fourth is the one with the mutation behind it. A session that wrote a number
 into a threshold cell here, or a `GATE_*` constant into a Layer-8 trial, would be
 turning a deferral into an authority in a diff that changes one token. **It goes
 red instead.**
+
+---
+
+## Appended note — 2026-08-08 ([L7] [RULING] R9 recorded)
+
+**This is the first append to this document, and it is the mechanism `§6.2`
+describes rather than an exception to it.** `BOUNDARY-RULINGS.md R9` is the entry
+this document's `§6.1` scheduled and `§6.2` sends every deferred number to. It
+ratifies **six** of `§2.1`'s **seven** Layer-8 threshold cells and **REFUSES the
+seventh**, and clause 3 names `§2.1` in its own text. `§6.2` says a superseding
+entry names the section, the section keeps its original text, and a dated note
+records where it stops holding. This is that note. **No number is written here**,
+`§2.1`'s rows and every `threshold` cell in this document are **untouched**, and
+`trials/laws/t_boundary_high.py`'s no-number check is unchanged and green after
+all of `R9`'s wiring landed — the deferral surviving its own discharge is the
+property that mutation exists to keep.
+
+**Where `§2.1` stops holding.** Its **calibration** row anticipated a Layer-8
+clause over `§3.4`, *"`AUROC` **only** where `R7` clause 3(b)'s domain guarantee
+is a theorem the artifact carries"*. `R9` clause 3 rules that no artifact of
+`§3`'s shape can carry it: `§5 L8`'s subject **is** the state the engine holds,
+so the engine can always compute whether its own state determines an answer;
+`§7.3` always affords a scored abstention; `§3.0` prices that abstention above a
+wrong answer — so a correct describer never answers where it would be wrong,
+`n_neg = 0` was measured **for the witness and for the class-O oracle alike**,
+and **a non-empty negative class at Layer 8 is a property of a bad engine and
+never of the artifact.** `R7` clause 3(a)'s `n/a` **disqualifies**, so the row
+acquires **no threshold at Layer 8** and **no Layer-8 clause may cite `AUROC`**.
+`ECE` is still computed over `§3.4`'s own denominator (`R8` clause 6), exact and
+binned (`R7` clauses 4–5), and **reported ungated**: a number, and no gate. The
+row's own instrument sentence stands; what stops holding is the expectation that
+a Layer-8 clause could ever be stated over it. `§2.2`'s inheritance, `§4`'s
+humility construction and `§5`'s seams are unaffected, and `§2.3`'s **five
+Layer-9 cells stay deferred** — `§2.4` clause 2 and `§6.1` put each at Layer 9's
+own Stage A, `R9` clause 7 records that it does not reach them, and a Layer-9
+Stage A inherits that as law rather than as a session's opinion.
+
+**Why the note is here and not beneath `§2.1`.** This document is **append-only
+against git history** — `trials/laws/t_boundary_high.py`'s third check requires
+every committed version to remain a **byte-exact prefix** of the file on disk —
+so a note inserted beneath the section it supersedes would break the discipline
+the note exists to honour. It is therefore appended at the end, which is *below*
+`§2.1` in the only sense the prefix property permits, and it names the section it
+supersedes so a reader of `§2.1` can find it from the entry: `R9` clause 3 names
+`§2.1`, and `§2.1` is named here.
+
+**And the pin moved in this same commit**, which is `§6.2`'s own sentence — *"the
+pin can only change in a commit that also carries the ruling authorizing the
+change"* — so this append is visible where a reviewer sees it and is never quiet.

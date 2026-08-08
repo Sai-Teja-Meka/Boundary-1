@@ -11,6 +11,20 @@ Nothing here applies a gate. No `GATE_*` or `CEILING_*` constant exists in this
 directory: `R2`'s standing step puts the ruling between Stage A and any
 authority, and the registry in `laws/t_rulings.py` is where a threshold acquires
 one. What these trials pin is the ARTIFACT.
+
+**Note added 2026-08-08 (`[L7] [RULING]` R9 recorded).** The ruling exists and
+this file is unchanged by it, which is the point of where the constants went:
+`R9` clause 1 binds both sides of the Layer-8 gate on `corpora/l8describe` **at
+the declared substrate configuration this file asserts**, and clause 6 makes that
+configuration load-bearing rather than incidental — `§3`'s fourth constraint is
+discharged **against a declared substrate configuration and never by an artifact
+alone**, which is exactly what the field-reader bench below measures (9 of 38
+determined questions reached, 29 fold-only, four of the nine the artifact's own
+declared controls). The bench is therefore no longer only a Stage-A measurement:
+it is the evidence a clause of law rests on, and a drift in it goes red where it
+always did. **No `GATE_*` or `CEILING_*` constant exists in this directory still**
+— the six ratified numbers live in `trials/_l8tasks.py` — and
+`ascension/l8/t_attainability.py` keeps asserting that.
 """
 
 import ast

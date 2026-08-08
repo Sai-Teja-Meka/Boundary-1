@@ -98,7 +98,21 @@ RULINGS_REGISTRY = os.path.join(PROJECT_ROOT, "trials", "laws", "t_rulings.py")
 
 # The hash of the document at the commit that froze it. It moves only in a commit
 # that also carries the ruling authorizing the change (BOUNDARY-HIGH.md §6.2).
-SPEC_SHA256 = "013f85eae2dfe5f19ddfabbc9aa5bae250e7171f796679465489bf2b88f8e5b3"
+#
+# Note added 2026-08-08 ([L7] [RULING] R9 recorded). THE PIN MOVES FOR THE FIRST
+# TIME, and it moves in the commit that appends BOUNDARY-RULINGS.md R9, which is
+# exactly what §6.2 says the pin is for: "the pin can only change in a commit
+# that also carries the ruling authorizing the change". What changed is an
+# APPEND at the end of the document -- a dated note recording where §2.1's
+# CALIBRATION row stops holding, R9 clause 3 having refused that cell and
+# forbidden any Layer-8 clause to cite AUROC. The append-only prefix walk below
+# is what forced the note to the end rather than beneath §2.1: a note inserted
+# mid-file would break the property the note exists to honour, and the note says
+# so in its own text. NOTHING ELSE IN THE DOCUMENT MOVED -- no threshold cell,
+# no table row, no section -- and check 4 below is unchanged and still green,
+# which is the property that matters most on a ratification: the deferral
+# survives its own discharge.
+SPEC_SHA256 = "9062f5fdc455e2dc9f20bdf557023bc563ba5ce718028c2ee8f135487b634c5d"
 
 # The one string a threshold cell may carry. No digit, by construction.
 DEFERRAL_TOKEN = "DEFERRED — Stage A + ruling"

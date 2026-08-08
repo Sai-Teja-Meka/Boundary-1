@@ -1,5 +1,33 @@
 # ATTAINABILITY.md — Layer 8, Stage A
 
+> **RATIFIED — 2026-08-08 (`[L7] [RULING]`).** The arithmetic below acquired its
+> authority: `BOUNDARY-RULINGS.md R9` was appended from `RULING-R9-DRAFT.md` **as
+> drafted**, and **`R9` clause 1 binds both sides of the Layer-8 gate — ascension
+> AND humility — on `corpora/l8describe`** at the declared configuration `§2.3`
+> records, with the artifact's declared substrate configuration frozen alongside
+> its bytes. **`R9` clause 2 ratifies six of Layer 8's seven threshold cells**
+> and **clause 3 REFUSES the seventh**, forbidding any Layer-8 clause to cite
+> `AUROC` on `§4`'s ground; **clause 4** takes reading (B) for `§5.1`'s seam and
+> **clause 5** rules a self-description `generated` for promotion purposes, so
+> both seams `§6` measured are settled; **clause 6** discharges `§3`'s fourth
+> constraint against a declared substrate configuration and never by an artifact
+> alone, which is `§5`'s prediction-1 finding made law. The six numbers now live
+> where every layer's do — `trials/_l8tasks.py` and `trials/laws/t_rulings.py`'s
+> registry — and the seventh cell carries **no constant**, which is what a
+> refusal looks like in code.
+>
+> **This document is not edited.** Its opening *"NO GATE BINDS"* is where it
+> stops describing the world; its forward-looking sentences — `§3`'s *"see
+> `RULING-R9-DRAFT.md`"* cells, `§6`'s *"what the ruling still owns"*, `§7`'s
+> *"it does not bind a gate"* — are **answered rather than rewritten**, and
+> `§7`'s first bullet stays literally true of this directory: not one
+> module-level `GATE_*` / `CEILING_*` name exists under `trials/ascension/l8/` or
+> `trials/ops/l8/`, and `t_attainability.py` still asserts it. `§1`'s scope
+> finding is carried into the entry as law: **Layer 9's five cells stay
+> deferred**, `§2.4` clause 2 and `§6.1` of the Phase 3→4 gate document putting
+> each at Layer 9's own Stage A, and `R9` clause 7 recording that a Layer-8
+> ruling does not reach them.
+
 > **NO GATE BINDS.** `BOUNDARY-HIGH.md §0` defers every Layer-8 threshold, by
 > name and in its own text, to *this Stage A plus a ruling*. `R2` obligation 4
 > makes computed arithmetic **necessary and never sufficient**: the numbers below

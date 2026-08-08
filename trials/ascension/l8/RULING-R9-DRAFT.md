@@ -1,5 +1,59 @@
 # RULING-R9-DRAFT.md — proposed, NOT appended
 
+> **RATIFIED — 2026-08-08 (`[L7] [RULING]`).** A `RULING` session appended the
+> draft below to `BOUNDARY-RULINGS.md` as **`R9`**, **as drafted**: all seven
+> clauses, in this order, with their normative text unaltered, and the question
+> carried across with them — **byte-for-byte by construction**, the entry having
+> been assembled by slicing this file's own bytes rather than retyped, with each
+> of the eight carried spans (687 / 2 593 / 2 816 / 2 303 / 2 427 / 1 619 /
+> 1 824 / 1 575 bytes) asserted identical inside the committed entry and the
+> seven clause headings present and in order. **The frozen entry is the binding
+> text and this file is not**; where the two differ, `R9` governs.
+>
+> `R9` carries four things this file does not, and each is named so the
+> difference is on the record rather than in a diff nobody runs: **the entry
+> envelope** (the `# R9 — …` heading and the `Status`/`Binds`/`Authority`/
+> `Holding` block `BOUNDARY-RULINGS.md`'s own *Entry format* section requires and
+> `laws/t_rulings.py` enforces — this file was written in file voice and supplied
+> none, as `R7`'s draft was); **the Stage-A evidence, carried verbatim**, the
+> `R6` form's one addition; an **Enforcement** section, which this file has no
+> *"Enforcement, if ratified"* list to become; and a **Rationale** section, which
+> the *Entry format* requires of every entry and which this file does not carry —
+> assembled from reasons already on the record here and in `ATTAINABILITY.md`,
+> stating **no holding**, and governed by the clauses wherever the two could ever
+> be read against each other.
+>
+> Three adjustments, all of them formatting and all recorded in the entry's own
+> Enforcement section: the clause headings are demoted `##` → `###` under a
+> `## The ruling` heading, in the `R6` / `R7` / `R8` form; the `---` rules
+> between clauses are dropped, those entries carrying none; and **this file's two
+> draft-voice blocks are not carried** — the *"This document binds nothing"*
+> blockquote below, and the closing *"What a human is being asked to decide"*
+> section, whose six questions **are** clauses 1–6 as ratified and whose last
+> line (*"Until then: no Layer-8 gate binds on anything"*) is the sentence the
+> entry stops. **Clause 7 is the entry's *what this ruling does not do*
+> element**, in this file's own numbering, so `R9` has no separate section of
+> that name — the first entry not to, recorded rather than corrected, because
+> renumbering a ratified clause is an alteration and this session was to alter
+> none.
+>
+> **One thing the ratifying session did that clause 7 declined to presume.**
+> Clause 7 says that if a human reads clause 3 as amending
+> `BOUNDARY-HIGH.md §2.1`, *"the correct instrument is a superseding entry that
+> names `§2.1` and says so, and this draft does not presume it."* The human's
+> execution directive asked for exactly that, so clause 7's text stands unaltered
+> and the presumption is the human's: `BOUNDARY-HIGH.md` gains a **dated note
+> appended at its end** recording where `§2.1`'s calibration row stops holding,
+> and `trials/laws/t_boundary_high.py`'s `SPEC_SHA256` moves in the same commit —
+> `§6.2`'s own mechanism. No threshold cell was edited and the no-number property
+> is green after the wiring landed. The precedent is `R7`, whose Enforcement
+> recorded one divergence of exactly this kind.
+>
+> Nothing below this note is edited; its forward-looking sentences are **answered
+> rather than rewritten**, including the next paragraph's *"Until a human appends
+> it, no Layer-8 threshold exists"*, which is where this file stops describing
+> the world.
+
 > **This document binds nothing.** It is a draft of an entry a human may append
 > to `BOUNDARY-RULINGS.md`, and it is deliberately **not appended**, because
 > *appending is what freezes* — the discipline `RULING-R4-DRAFT.md` established
