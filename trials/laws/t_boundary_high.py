@@ -147,8 +147,8 @@ BINDING_RULINGS = ("R2", "R4", "R5", "R7", "R8")
 # Stage A has not run. Each is an inventory line, advanced when the order does.
 LAYER_8_9_ABSENT = (
     "trials/ascension/l9",
-    "trials/humility/l8", "trials/humility/l9",
-    "trials/inheritance/l8", "trials/inheritance/l9",
+    "trials/humility/l9",
+    "trials/inheritance/l9",
     "trials/strain/l8", "trials/strain/l9",
     "trials/ops/l9",
     "trials/adapters/l8.py", "trials/adapters/l9.py",
@@ -171,6 +171,23 @@ LAYER_8_9_ABSENT = (
 # under trials/ cites this document or §5's deferral cell as its authority.
 LAYER_8_9_PRESENT_SINCE_STAGE_A = (
     "trials/ascension/l8", "trials/ops/l8",
+)
+
+# Note added 2026-08-08 ([L7] [ASCEND] layer-8 stage B). THE INVENTORY IS
+# ADVANCED BY EXACTLY ONE STEP AGAIN, and the Stage-A tuple above is left as it
+# was rather than extended, so the record says WHICH step put each path there.
+# BOUNDARY-HIGH.md §6.1's Stage-B row authorizes exactly these two -- "the
+# batteries frozen engine-gated: ascension, humility/l8 with its mandatory
+# IMPOSSIBILITY.md, inheritance/l8, and the standing checkpoint: humility green
+# + ascension skipped" -- and nothing else, so `trials/strain/l8` (Stage D), the
+# adapter (Stage C) and every Layer-9 path STAY ABSENT below. The two halves the
+# no-number property rests on are UNCHANGED: no core/layers/l8_* or l9_* engine
+# file exists, and no gate constant anywhere under trials/ cites this document
+# or §5's deferral cell as its authority -- R9 clause 2's six numbers cite the
+# RULING, which is where BOUNDARY-HIGH.md §6.2 puts every deferred number and
+# says in its own text is not this document.
+LAYER_8_PRESENT_SINCE_STAGE_B = (
+    "trials/humility/l8", "trials/inheritance/l8",
 )
 
 
@@ -367,6 +384,22 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "records it; a path that disappeared is a Stage A that was "
                 "undone, which is not something a later session may do quietly"
                 % (rel,))
+    for rel in LAYER_8_PRESENT_SINCE_STAGE_B:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s does not exist. BOUNDARY-HIGH.md §6.1's Stage-B row was "
+                "executed at [L7] [ASCEND] layer-8 stage B, after the ruling "
+                "R9 that §6.2 sends every deferred number to, and this "
+                "inventory records it" % (rel,))
+    impossibility = os.path.join(PROJECT_ROOT, "trials", "humility", "l8",
+                                 "IMPOSSIBILITY.md")
+    require(os.path.exists(impossibility),
+            "trials/humility/l8/IMPOSSIBILITY.md is missing. §6 requires EVERY "
+            "humility trial to ship a structural argument, and BOUNDARY-HIGH.md "
+            "§4.2 makes the Layer-8 one carry a further duty: it says which of "
+            "the four kinds applies or that it is a fifth, and a fifth is named "
+            "at this layer's own Stage B, from measurement, by the document "
+            "that measures it")
     for rel in LAYER_8_9_ABSENT:
         path = os.path.join(PROJECT_ROOT, *rel.split("/"))
         require(not os.path.exists(path),

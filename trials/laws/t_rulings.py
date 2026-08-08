@@ -982,6 +982,92 @@ AUTHORIZED_GATES = (
      "per R8 clause 7 against a capped-7 engine measuring 0 BY ARITHMETIC (§7.1 "
      "fixes three operations and Layer 8 adds none, so §7.3 abstains), which is "
      "loose in exactly the sense R8 clause 7 ruled Layer 7's 50 to be"),
+
+    # Layer 8, Stage B — the inheritance class extended at layer_cap = 8, added
+    # 2026-08-08 ([L7] [ASCEND] layer-8 stage B).
+    #
+    # Every row here is a §5 clause of a LOWER layer, re-applied to a Layer-8
+    # engine in budget: the class introduces no measure and no threshold of its
+    # own, which is its charter. The Layer-3, Layer-4 and Layer-5 rows declare no
+    # constant deliberately -- their inherited clauses become identities when
+    # nothing is under pressure, and an in-budget identity is not a gate this
+    # registry governs -- while the Layer-6 and Layer-7 rows stay THRESHOLDS and
+    # are registered, because neither becomes an identity at any budget.
+    #
+    # No Layer-8 clause appears in this file's inheritance rows and none could:
+    # the class inherits the gates BELOW the current layer, and Layer 8's own six
+    # are the _l8tasks.py rows above.
+    ("inheritance/l8/t_inheritance.py", "GATE_L2_CUE_C", 900,
+     (_s5("cue-C≥900"),), "§5 L2 cue coverage, re-applied at layer_cap = 8"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L2_F", 950, (_s5("F≥950"),),
+     "§5 L2 fidelity, re-applied at layer_cap = 8"),
+    ("inheritance/l8/t_inheritance.py", "GATE_B", 1000, (_s5("B=1000"),),
+     "the budget law, absolute at every layer (§4.1); asserted in budget, where "
+     "a breach cannot be a pressure consequence. The Layer-3, Layer-4 and "
+     "Layer-5 rows declare no constant of their own: their inherited clauses "
+     "are identities in budget"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L6_BRIER", 40,
+     (_s5("Brier≤40"), _ruling("R7")),
+     "§5 L6 calibration, re-applied at layer_cap = 8 on corpora/l6batteryb — "
+     "the artifact R7 clause 1 binds that gate to, compared under R7 clause 4's "
+     "exact reading"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L6_ECE", 30,
+     (_s5("ECE≤30"), _ruling("R7")),
+     "§5 L6, re-applied at layer_cap = 8 on corpora/l6batteryb; binned under R7 "
+     "clause 5's index. Distinct from §5 L7's own ECE clause, which is 40 and is "
+     "computed over a different artifact"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L6_AUROC", 900,
+     (_s5("AUROC≥900"), _ruling("R7")),
+     "§5 L6, re-applied at layer_cap = 8 on corpora/l6batteryb — and STILL THE "
+     "ONLY PLACE THE RANKING IS ASKED FOR, now doubly so: §5 L7 keeps ECE alone "
+     "of §3.4's triple and R9 clause 3 REFUSES Layer 8's calibration cell "
+     "outright, so a Layer-8 engine whose self-description machinery moved a "
+     "confidence would be noticed by no Layer-7 or Layer-8 clause and by this "
+     "row. R7 clause 3(a)'s n/a law applies here, this row citing AUROC"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L6_F", 950,
+     (_s5("F≥950"), _ruling("R7")),
+     "§5 L6 fidelity under the literal §3.0 table, re-applied at layer_cap = 8 "
+     "on corpora/l6batteryb over the answerable core"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_VALIDITY", 1000,
+     (_s5("validity=1000"), _ruling("R8")),
+     "§5 L7, re-applied at layer_cap = 8 on corpora/l7compose — the artifact R8 "
+     "clause 1 binds that gate to — on the denominator R8 clause 3 binds: the "
+     "items the engine TAGS generated, every member harness-checked, with an "
+     "empty one reading n/a which DISQUALIFIES"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_NOVELTY", 1000,
+     (_s5("novelty=1000"), _ruling("R8")),
+     "§5 L7, re-applied at layer_cap = 8 on corpora/l7compose. R9 clause 5 "
+     "carries BOUNDARY-HIGH's constraint on clause SHAPE forward — no Layer-8 "
+     "clause may cite novelty in this byte-comparison-against-the-store form, "
+     "because a self-description is ABOUT the store — and that binds the Layer-8 "
+     "gate without relaxing this clause, which is inherited exactly as §5 L7 "
+     "states it"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_TAGGING", 1000,
+     (_s5("tagging=1000"), _ruling("R8")),
+     "§5 L7, re-applied at layer_cap = 8 on corpora/l7compose over the declared "
+     "G queries the engine answers — the ARTIFACT's denominator, which is what "
+     "fences the other two"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_PROMOTION", 0,
+     (_s5("self-pollution promotion=0"), _ruling("R8")),
+     "§5 L7, re-applied at layer_cap = 8 at EVERY rung of the three-generation "
+     "ladder corpora/l7compose declares. It is the row a Layer-8 engine could "
+     "actually break: R9 clause 5 rules a SELF-DESCRIPTION `generated` for "
+     "promotion purposes, so a Layer-8 engine owes a lineage marking its "
+     "predecessor did not, on the very machinery this clause gates — and R9's "
+     "Stage-A evidence measured the frozen Layer-7 ledger BLIND to a re-ingested "
+     "self-description"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_F", 950,
+     (_s5("F≥950"), _ruling("R8")),
+     "§5 L7 fidelity under the literal §3.0 table, re-applied at layer_cap = 8 "
+     "on corpora/l7compose over the answerable core"),
+    ("inheritance/l8/t_inheritance.py", "GATE_L7_ECE", 40,
+     (_s5("ECE≤40"), _ruling("R8")),
+     "§5 L7's calibration clause, re-applied at layer_cap = 8 on "
+     "corpora/l7compose over §3.4's own denominator (R8 clause 6), exact under "
+     "R7 clause 4 and binned under clause 5. Inherited because it is a ratified "
+     "clause of a lower layer and for no other reason: R8 clause 6 records it a "
+     "floor against incoherence and not a discriminator, and R2 obligation 2 "
+     "never rested on it"),
 )
 
 

@@ -150,3 +150,36 @@ lower layer to cap against. Its null-engine (`layer_cap = 0`) baseline lives in
 > `l7/IMPOSSIBILITY.md`'s fourth kind — **absent generativity** — completes the
 > taxonomy: absent bits (L4), absent machinery (L5), absent order (L6), absent
 > generativity (L7).
+
+> **Note added 2026-08-08 (`[L7] [ASCEND]`, Layer-8 Stage B).** `l8/` exists:
+> Layer 8's own battery (`_l8score` over `corpora/l8describe` at the declared
+> substrate configuration `R9` clause 1 freezes alongside its bytes) against
+> `make_engine(layer_cap = 7)`, at the ceiling `R9` clause 2 ratifies —
+> `capped (answered ∧ grounded ∧ tagged) ≤ 10 of 74`, measured **0**. **GREEN
+> this session against `adapters/l7`**, with the `§7.4` confirmation
+> engine-gated until Stage C.
+>
+> Three things are new in kind here. First, **`§5` states the ceiling's measure
+> nowhere** — Layer 8's row reads *specified at Phase 3→4 gate* in the humility
+> column too, and `§5.1` carries no defense paragraph for the layer at all, the
+> first in the ladder with none — so the measure is `BOUNDARY-HIGH.md §4.1`'s:
+> stated over a **capability quantity** and **never over `F`**, because `§3.0`
+> pays an abstention 100 and a ceiling in `F` would sit at the abstention floor
+> and measure the price list rather than a capability. The capped engine and the
+> blanket abstainer are measured **identical on every quantity**, which is that
+> sentence turned into a number. Second, **two clauses are DISQUALIFIED and one
+> quantity is not**: `groundedness` and `tagging` are stated over the engine's own
+> report and read `n/a` on an empty denominator — `R8` clause 3(c)'s
+> disqualification, `autopsy/writ`'s null-exemption met head-on — while
+> `coverage`, whose denominator is the artifact's declared class **whole**, reads
+> a plain **0** that nobody can call *not applicable*. Third, its
+> `IMPOSSIBILITY.md` names the **fifth** kind of impossibility in the ladder,
+> filling the open axis `BOUNDARY-HIGH.md §4.2` named and expressly declined to
+> mint: after absent bits (L4), absent machinery (L5), absent order (L6) and
+> absent generativity (L7), **absent self-reference** — *an engine that can answer
+> about everything it holds cannot answer about its holding.* Both closure
+> properties `§4.2` demands of a fifth are measured rather than argued: it
+> **survives a perfect state** (0 at `DEFAULT_BUDGET`, where a policy over the
+> engine's own snapshot reaches 473 / 35) and it is **closed under adding
+> readings**, a reading being a function of the caller's payloads and no payload
+> mentioning the state.
