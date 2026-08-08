@@ -16,6 +16,30 @@ changes one token.
 
 `core/layers/l8_self_description.py` and `trials/adapters/l8.py` do not exist and
 `R2`'s standing step orders them after the ruling.
+
+**Note added 2026-08-08 (`[L7] [RULING]` R9 recorded).** The ruling exists.
+`BOUNDARY-RULINGS.md R9` was appended from `RULING-R9-DRAFT.md` **as drafted**,
+and the numbers this file measures are now ratified — **clause 1** binds both
+sides of the gate on `corpora/l8describe` at its declared configuration,
+**clause 2** ratifies six of Layer 8's seven cells, **clause 3** REFUSES the
+seventh and forbids any Layer-8 clause to cite `AUROC`, **clause 4** takes
+reading (B) for `§4.2` support about state, **clause 5** rules a
+self-description `generated` for promotion purposes, and **clause 6** discharges
+the fourth substrate constraint against a declared substrate configuration.
+
+**Nothing in this file is weakened and no name here changes.** The `ATTAINED_*`
+and `MEASURED_*` names stay what they were and mean what they said: they are
+measurements of policies, and the thresholds live in `trials/_l8tasks.py` and in
+`laws/t_rulings.py`'s registry, where every layer's do. What advances is the
+citation — the trials below name `R9` **by clause**, with `R5` (the readings of
+`R2`'s obligations), `R7` (the instrument-range ground clause 3 applies) and
+`R8` (the denominator law and the ceiling form) kept **distinct** from it — and
+what stops holding is this docstring's sentence about the registry's absence of
+rows, which the closing trial records in its own place.
+
+`core/layers/l8_self_description.py` and `trials/adapters/l8.py` still do not
+exist: `R2`'s standing step orders Stage B through Stage E **after** the entry
+and not inside it.
 """
 
 from _harness import require, require_equal
@@ -322,6 +346,21 @@ def trial_seam_5_1_reading_B_is_lawful_under_the_frozen_validator():
     schema-valid too, so the choice between them is an argument about what
     `absent` MEANS and not about what the validator accepts, which is exactly
     what `§5.1` reserved to the ruling.
+
+    **Note added 2026-08-08 (`[L7] [RULING]`).** The seam is SETTLED and this
+    trial is where the settlement is measured. **`R9` clause 4 rules reading
+    (B)**: a self-descriptive answer's `support` is exactly the `t`s the declared
+    derivation reads, its `kind` is `aggregate` — a member of `§4.2.3`'s **closed**
+    vocabulary, unchanged and unextended — and its `t_asof` is the state's own
+    clock, so `tagging = 1000` is reached with **no schema form minted and no
+    frozen layer edited**. Reading (A) stays measured here because clause 4 rests
+    on it: the choice was never about what the frozen validator accepts, which is
+    both, but about what `absent` MEANS, and `§4.2.3` glosses it as *justified
+    negative / abstention-as-answer*, which a census answer is not. The
+    authorities are kept distinct: **`R8`** clause 5(a) is why an ingested-but-
+    unrecoverable `t` is lawful support at all, **`R8`** clause 5(b) is the move
+    clause 4 applies to `support` itself, and **`R9`** clause 4 is the choice.
+    Nothing asserted below moves.
     """
     from laws.t_provenance_schema import validate_provenance
     fixture = _fixture()
@@ -363,6 +402,21 @@ def trial_seam_5_3_the_frozen_lineage_ledger_is_blind_to_a_self_description():
     the one layer whose subject is what the engine knows about itself. Nothing is
     fixed here: `§9.2` forbids editing the frozen layer and the SPEC reserves the
     question to this Stage A's ruling. What is added is the measurement.
+
+    **Note added 2026-08-08 (`[L7] [RULING]`).** The seam is SETTLED and this
+    trial is the measurement it was settled on. **`R9` clause 5 rules that a
+    self-description IS `generated` for promotion purposes**: it is composed
+    content *about* the store, neither `recall` nor exactly `derive`, so **`R8`**
+    clause 4's rule decides it unchanged — lineage is a property of the **item**,
+    `kind` says how the answer reached the caller, and the marker lives in engine
+    state keyed by `t` and never in the payload (`§1.4`). What this trial asserts
+    about the **frozen Layer-7** engine is unchanged and stays true: it records
+    nothing, and clause 5 rules what a **Layer-8** engine owes, which Stage C
+    owes the marking of. Clause 5 also carries the SPEC's constraint on clause
+    **shape** forward — no Layer-8 clause may cite novelty in `§5 L7`'s
+    byte-comparison-against-the-store form — and no clause of `R9` clause 2 does.
+    `R8` and `R9` are kept distinct: `R8` clause 4 is the placement, `R9` clause
+    5 is the reach.
     """
     fixture = _fixture()
     engine, state = fixture["engine"], fixture["state"]
@@ -395,6 +449,21 @@ def trial_no_layer_8_gate_constant_exists_in_this_stage_a():
     one module-level name in this directory or in `ops/l8` starts with `GATE_` or
     `CEILING_`, so the completeness check in `laws/t_rulings.py` has nothing to
     find and cannot be satisfied by a constant nobody registered.
+
+    **Note added 2026-08-08 (`[L7] [RULING]` R9 recorded) — ADVANCED, NOT
+    WEAKENED, and the assertion below is untouched.** The quoted `§2.4` clause 4
+    sentence is where this docstring stops holding: `R9` clause 2 ratifies six of
+    Layer 8's seven cells, so `laws/t_rulings.py`'s registry now carries **six
+    Layer-8 rows**, each citing **`R9` and nothing else** — the first rows in
+    that registry whose whole authority is a ruling, because `§5` states no
+    Layer-8 threshold for one to pair with. **What this trial checks is unchanged
+    and still true**: the constants live in `trials/_l8tasks.py`, where Layer 7's
+    eight live, and **not** in this directory or in `ops/l8`, so a gate constant
+    appearing *here* would still be a Stage-A directory quietly acquiring an
+    authority and still goes red. The seventh cell has no constant anywhere,
+    which is what `R9` clause 3's refusal looks like in code, and
+    `laws/t_rulings.py::trial_no_layer_8_clause_cites_auroc` is what keeps it
+    from being a sentence a later diff forgets.
     """
     import ast
     import os

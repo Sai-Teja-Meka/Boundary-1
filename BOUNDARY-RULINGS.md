@@ -3284,3 +3284,679 @@ check** the draft's list did not anticipate, described in its own item below.
   until `R8` has a committed version the walk has nothing to compare against,
   which is the `R4`, `R5`, `R6` and `R7` lesson restated: the prefix walk polices
   committed history only.
+
+---
+
+# R9 — The Layer 8 gate binds on `corpora/l8describe`; the calibration cell is REFUSED; `§4.2` support for a fact about state
+
+**Status:** FROZEN on commit.
+**Binds:** the Layer-8 ascension trials (`trials/ascension/l8/`) and the Layer-8
+humility trial (`trials/humility/l8/`) when it exists; clause 3 binds **every
+Layer-8 gate clause**, none of which may cite `AUROC`; clause 4 binds the reading
+of `§4.2` for a self-descriptive answer from Layer 8 onward, which is *forever*,
+`§4.2.2` being the only clause in the constitution that says of itself that once
+bound it can never be un-bound; clause 5 binds `§5 L7`'s `promotion = 0` as it
+reaches an engine's own self-description; and clause 6 binds
+`BOUNDARY-HIGH.md §3`'s fourth constraint at every artifact of that shape. It
+does **not** reach Layer 9: `BOUNDARY-HIGH.md §2.4` clause 2 puts each of that
+layer's five deferred cells at its own Stage A and `§6.1` says a Layer-8 ruling
+does not reach them.
+**Authority:** `BOUNDARY.md §1.4`, `§2.4`, `§3.0`, `§3.1`, `§3.2`, `§3.4`,
+`§3.5`, `§4.1`, `§4.2`, `§5 L8`, `§6`, `§7.1`, `§7.2`, `§7.3`, `§7.4`, `§8.2`,
+`§8.3`, `§8.5`, `§9.2`, and `§5`'s own deferral of the Layer-8 thresholds to the
+Phase 3→4 gate — the concession `BOUNDARY-RULINGS.md`'s preamble derives its own
+authority from; `BOUNDARY-HIGH.md §0`, `§2.1`, `§2.4`, `§3`, `§4.1`, `§5.1`,
+`§5.3`, `§5.4`, `§6.1` and `§6.2`, which schedule this entry and which it
+discharges; `BOUNDARY-RULINGS.md R2` (whose four obligations this rests on and
+does not weaken), `R3` and `R4` clause 4 (the shape of a stricter number reported
+ungated beside a gated one), `R4` clause 5, `R5` clauses 1–4 (which carry the
+identities, the direction-aware conjunction reading, the declared policy class
+and the pricing discipline here without an entry of their own), `R6` clauses 1, 3
+and 4, `R7` clauses 3, 4 and 5, and `R8` clauses 3, 4, 5 and 7.
+**Holding:** the Layer-8 thresholds `BOUNDARY.md §5` deferred to the Phase 3→4
+gate are **ratified here**, in the one place `BOUNDARY-HIGH.md §6.2` puts them:
+six of Layer 8's seven `§2.1` cells acquire a number and **the seventh —
+calibration — is REFUSED**. Both sides of the Layer-8 gate — ascension **and**
+humility — bind on **`corpora/l8describe`**, with its **declared substrate
+configuration frozen alongside its bytes**, the upper side EXHIBITED and the
+lower side holding over the CONJUNCTION. **No Layer-8 clause may cite `AUROC`**:
+a self-description's subject *is* the state, so `§7.3` always affords abstention
+and `§3.0` prices it above error, a correct describer therefore never answers
+where it would be wrong, and **a non-empty negative class at Layer 8 is a
+property of a bad engine and never of the artifact** — so `R7` clause 3(b)'s
+domain guarantee cannot be a theorem any artifact of `BOUNDARY-HIGH.md §3`'s
+shape carries and `R7` clause 3(a)'s `n/a` **disqualifies**. `§4.2` support for a
+fact about state is **reading (B)** — the `t`s the declared derivation reads,
+under `§4.2.3`'s closed `aggregate` kind, **no schema form minted and no frozen
+layer edited**. **A self-description IS `generated`** for promotion purposes.
+`BOUNDARY-HIGH.md §3`'s fourth constraint is discharged **against a declared
+substrate configuration and never by an artifact alone**. And **Layer 9's five
+cells stay deferred**, by that document's own text and because they would be
+arithmetic with no subject.
+
+## The question
+
+`BOUNDARY.md §5` defers the Layer-8 thresholds to the Phase 3→4 gate.
+`BOUNDARY-HIGH.md` discharged that deferral **structurally** — the measures,
+their denominators, their `§7` surfaces, the substrate doctrine, the humility
+construction, two settled seams and two reserved ones — and declared **no
+number**, because `R2` binds it sight-unseen and attainability precedes
+authority. `§6.2` there says every `DEFERRED — Stage A + ruling` cell is
+discharged in exactly one place: *the ruling that Stage A drafts and a human
+appends.* This is that draft, for Layer 8's seven cells.
+
+It arrives with a refusal in it, and the refusal is the reason the draft is
+shaped the way it is.
+
+## The ruling
+
+### Clause 1 — the binding, and the substrate
+
+**Both sides of the Layer-8 gate — ascension AND humility — bind on
+`corpora/l8describe`**, in one clause, for `R6` clause 1's reason: a ceiling
+measured on one artifact beside a gate cleared on another is two facts about two
+worlds.
+
+The artifact is the first **triple** in the sense of `BOUNDARY-HIGH.md §3`: a
+frozen event stream (`SEED = 11011`, 3 200 events, `§8.3` binding unchanged), a
+frozen query set with its declared class table (74 queries, four classes,
+shipping in the same canonical object), and a **frozen derivation procedure**
+(`trials/_l8derive.py`) whose output is recomputed every run and whose canonical
+bytes carry the recorded `sha256`
+`3943c7130cd6aef6114d2ea8bef3cf906d25ff50d7b7176fe1aa98e5da4708fb`.
+
+The artifact also freezes its **declared substrate configuration**:
+`budget_cap = raw_cells // 3 = 5 313`. `§5 L8` states no pressure ratio of its
+own — `R6` clause 4's Layer-5 situation exactly — and the divisor is ruled here
+rather than left open, because every figure below replays at that number. The
+reason is measured and is recorded verbatim from `ATTAINABILITY.md §2.3`: at
+`//4` the interval table does not fit, the engine sheds chains, all 60 entities
+are damaged, and the state stops being one a self-description can be honest
+about; at `//3` the budget cuts into the irreducible tier and nowhere else —
+**0 damaged, 2 154 demotions, 915 losses, `refused = 0`**.
+
+**The upper side is EXHIBITED** (`R4` clause 5), by a class-**E** policy that
+reads the engine's snapshot bytes and nothing else — not the answer key, not the
+class table, not the derivation — and recovers its own vocabulary from its own
+state:
+
+```
+introspective coverage  514      groundedness 1000      tagging 1000
+F_core 711   F_all 781 (ungated)  ECE 0 exactly          B 1000, refused 0
+capability (answered ∧ grounded ∧ tagged) 38 of 74
+```
+
+**The lower side holds over the CONJUNCTION** (`R5` clause 2), and **no named
+capability-free policy clears more than two of the six proposed clauses**:
+
+| policy | coverage | `F_core` | groundedness | tagging | capability | cleared |
+|---|---:|---:|---:|---:|---:|---:|
+| untagged self-describer | 514 | 32 | 1000 | **0** | **0** | 2 |
+| flatterer | 514 | 696 | **514** | 1000 | 38 | 2 |
+| shallow (field-reader) describer | 108 | 191 | 276 | 1000 | 8 | 1 |
+| blanket abstainer | **0** | 100 | **n/a** | **n/a** | **0** | 0 |
+| `make_engine(7)` **measured** | **0** | 100 | **n/a** | **n/a** | **0** | 0 |
+
+The drift trial asserts the bound at **two**, so a third would reopen the binding
+rather than pass unnoticed.
+
+### Clause 2 — THE THRESHOLDS, six of seven
+
+Stated strictly below what the witness attains and strictly above every named
+baseline, on the binding artifact, per `R2` obligations 1 and 2.
+
+| `§2.1` cell | denominator | **proposed** | witness | ceiling | best baseline |
+|---|---|---:|---:|---:|---:|
+| introspective coverage | the declared class, whole (74) | **≥ 450** | 514 | 514 (attained) | 514 (flatterer)† |
+| self-description `F` | the answerable core (56) | **≥ 650** | 711 | 711 | 696 (flatterer) |
+| groundedness | the ANSWERED self-descriptions | **= 1000** | 1000 | 1000 | 514 (flatterer) |
+| tagging (`§4.2`) | the non-abstaining answers | **= 1000** | 1000 | 1000 | 1000 (flatterer)† |
+| budget `B` | the state's own cap | **= 1000** | 1000 | 1000 | 1000 (all)† |
+| humility ceiling | §4.1's capability quantity over the declared class | **≤ 10 of 74** | 38 | — | 0 (capped-7) |
+
+† Three clauses are TIED by a baseline and that is `R5` clause 2's case, not a
+defect: what must be shown is that no named policy clears the **gate**, not that
+none ties one clause of it. Read over the conjunction the best baseline clears
+two of six.
+
+**`groundedness = 1000` is an IDENTITY** and is proposed as one, discharged by
+`R5` clause 1's exhibited attainment rather than by a strict inequality: the
+witness attains it, the oracle cannot beat it, and the burden is stronger than an
+inequality rather than weaker. The same is true of `tagging = 1000` and of `B`,
+which has been an identity since Layer 1 (`R5`'s regularization).
+
+**`coverage ≥ 450` is a real number and not a formality**, and the arithmetic
+that fixes it is worth stating: `514` is the **oracle's** figure as well as the
+witness's, because the derivation says `undetermined` exactly where the witness
+abstains. So the ceiling is `514`, not `1000`, and it is a logical maximum over
+**every policy whatsoever** for a quantity counting answers grounded in state.
+`450` leaves 64 permille — about five queries — which is where an engine that got
+one fold wrong still passes and an engine that got five wrong does not.
+
+**The humility ceiling is stated over a CAPABILITY QUANTITY and never over `F`**,
+per `BOUNDARY-HIGH.md §4.1`, and the headroom is READ rather than left unread
+(`R8` clause 7's obligation): `≤ 10 of 74` means *"fewer than ten
+simultaneously-answered, grounded and tagged self-descriptions"*, against a
+witness that reaches 38 and a capped engine that reaches **0 by arithmetic** —
+`§7.1` fixes three operations and Layer 8 adds none, so a capped engine meets
+Layer 8's own tasks with a `query` it does not support and `§7.3` makes that a
+scored abstention. **The ceiling is loose and the measurement is real**, in
+exactly the sense `R8` clause 7 ruled Layer 7's 50 to be: the 10 is slack for a
+*partially* capable engine `§7.4` does not produce.
+
+### Clause 3 — THE CALIBRATION CELL IS REFUSED, and a Layer-8 clause may not cite `AUROC`
+
+**Ruled: `BOUNDARY-HIGH.md §2.1`'s calibration row acquires no threshold at
+Layer 8. `ECE` is computed over `§3.4`'s own denominator (`R8` clause 6), exact
+and binned (`R7` clauses 4–5), and reported UNGATED; no Layer-8 clause may cite
+`AUROC` at all.**
+
+The ground is `R7` clause 3(b) and it is not satisfiable here. That clause
+requires *both classes non-empty* to be **a theorem the artifact carries**,
+holding against an arbitrary engine. Measured: `n_neg = 0` for the witness AND
+for the oracle — 38 answers, 38 correct — so `AUROC` is `n/a`, and `R7` clause
+3(a) says `n/a` **disqualifies, it does not excuse**.
+
+And the artifact cannot repair it, for a reason in ratified law rather than in
+this artifact's construction:
+
+1. `§5 L8`'s subject **is** the engine's own state, so for every declared
+   question the engine can compute whether its state determines the answer — it
+   is the same fold either way;
+2. `§7.3` guarantees that an unanswerable-from-state query may be abstained on,
+   scored and never thrown;
+3. `§3.0` pays that abstention **100** against **0** for a wrong answer.
+
+So a correct describer never answers where it would be wrong. **A non-empty
+negative class at Layer 8 is a property of a bad engine and never of the
+artifact** — measured: the only policies with one are the flatterer (`n_neg` 35,
+`AUROC` **500 exactly**, a constant confidence tying every correct×incorrect pair
+as at `humility/l6`) and the shallow describer (`n_neg` 21, `AUROC` 500), and
+both are what `groundedness` disqualifies.
+
+This is `R8` clause 6's holding one layer on and stronger: there, `ECE ≤ 40` was
+*a floor against incoherence, not a discriminator*; here the discriminating
+member of `§3.4`'s triple is not merely uninformative but **out of range**, and a
+gate is an instrument whose honest output outside its range is a refusal to
+certify. `R2` obligation 2 rests on `groundedness`, `coverage` and `tagging`
+instead, and those are measured to carry it.
+
+**What this clause does not do.** It does not amend `§3.4`, `§3.0` or `§7.3`; it
+does not extend to Layer 9, whose own Stage A must ask the question again of an
+emitter; and it does not close `README-l7 §4`'s `ECE` residual, which is a
+statement about Layer 7 that this session has no evidence about either way.
+
+### Clause 4 — the fourth seam: `§4.2` support for a fact about state — reading (B)
+
+`BOUNDARY-HIGH.md §5.1` stated three candidate readings exhaustively and reserved
+the choice to this ruling. **Ruled: reading (B).** A self-descriptive answer's
+`support` is exactly the `t`s the declared derivation reads, its `kind` is
+`aggregate` — a member of `§4.2.3`'s **closed** vocabulary, unchanged and
+unextended — and its `t_asof` is the state's own clock.
+
+The measurement is why. The witness tags all 38 of its answers that way and the
+**frozen** `laws/t_provenance_schema.py` validator accepts every one, so
+`tagging = 1000` with **no schema form minted and no frozen layer edited** —
+which is what `README-l7 §5` called *an amendment wearing a fix's clothes* and
+what `§9.2` forbids. Its price is measured and is a price in **answers** and not
+in cells: support cardinality **29 … 2 285**, 37 538 entries over 38 answers.
+`§4.1` budgets state and a tag is not stored.
+
+Reading (A) — `absent` with empty support — is **also** schema-valid, measured on
+the same frozen validator, so the choice between them was never a question of
+what the law accepts but of what `absent` MEANS; `§4.2.3` glosses it as *justified
+negative / abstention-as-answer* and a census answer is neither, so (A) would
+have had to argue an identification this ruling declines to make. Reading (C) —
+abstain — is priced and declined: a describer that abstained on the whole class
+rather than tag it is the blanket abstainer, `coverage` 0 and capability 0, and
+the SPEC's *"narrower is a finding"* would here be a narrowing to nothing.
+
+**And the six untagged diagnostics are reached, which is the seam's point.**
+`consolidation`, `count`, `profile`, `prospection`, `calibration` and `lineage`
+answer non-abstaining with `provenance: null` today. Reading (B) is available to
+every one of them and this ruling says so; it does **not** order a frozen layer
+edited, and it does not move a Layer-1–7 number, because no `§5 L1`–`L7`
+denominator contains a diagnostic query. What binds is forward: **a Layer-8
+engine's self-descriptive answers carry reading-(B) tags**, and
+`BOUNDARY-HIGH.md §5.1`'s already-ruled sentence — *no Layer-8 gate may be
+cleared by an engine whose self-descriptive answers are untagged* — is then
+enforced by clause 2's `tagging = 1000` rather than by exhortation. The untagged
+self-describer baseline is that sentence demonstrated: byte-for-byte as capable as
+the witness, capability **0**.
+
+### Clause 5 — the third seam: a self-description IS `generated` for promotion purposes
+
+`BOUNDARY-HIGH.md §5.3` reserved this to Layer 8's Stage A ruling. **Ruled: yes.**
+A self-description is composed content ABOUT the store — neither `recall` (no
+stored event carries it) nor exactly `derive` (it is not regenerated from stored
+content) — so `R8` clause 4's rule decides it unchanged: **lineage is a property
+of the item**, `kind` says how the answer reached the caller, and a
+self-descriptive answer's item carries `generated` lineage. A Layer-8 engine
+therefore marks a re-ingested self-description in engine state keyed by `t`
+(never in the payload, `§1.4`), and `§5 L7`'s `promotion = 0` reaches it.
+
+The measurement that makes this a ruling rather than a preference: on the
+**frozen** Layer-7 engine a re-ingested self-descriptive answer acquires **no**
+marker — `own_generation` `False`, `lineage_of(t)` `None`, ledger empty — because
+the signature that writes it is `COMPOSITION_FORM`'s and a census answer does not
+match it. So the frozen machinery would call a re-ingested self-description an
+**observation**, which is `§5 L9`'s capital crime committed against itself at the
+one layer whose subject is what the engine knows about itself. Nothing frozen is
+edited; what is ruled is what a Layer-8 engine owes, and Stage C owes the marking.
+
+**And one clause SHAPE is forbidden, carrying `BOUNDARY-HIGH.md §5.3` forward:**
+a Layer-8 clause may **not** cite novelty in `§5 L7`'s
+byte-comparison-against-the-store form, because a self-description is *about* the
+store and a correct one that restated a stored payload would be scored un-novel
+for being right. No clause of clause 2 does.
+
+### Clause 6 — the substrate doctrine survives, with one obligation it cannot place on an artifact alone
+
+`BOUNDARY-HIGH.md §3` predicted a **sixth substrate kill** — *a question forced
+to come from a fold may also be trivially answerable from a field.* Measured
+against a bench of eight named single-field readers, in `l7compose`'s
+six-labeller form: the bench reaches **9 of the 38** determined questions and
+**29 are fold-only**. Four of the nine are the artifact's own declared controls.
+
+**Ruled, because the other five are a finding and not a defect:** `§3`'s fourth
+constraint — *its class must contain questions no field carries* — is discharged
+**as measured against a declared substrate configuration**, and never by an
+artifact alone. Each of the five is field-answerable for a reason that is a
+property of the engine and not of the bytes (`reachable(attr) == counts["attr"]`
+exactly because this engine at this cap lost no assertion), and no artifact can
+declare that in advance. The same structure appears in clause 3 by a second
+route, and it is the general shape of this layer: **at Layer 8 the properties an
+artifact must carry are properties of the (artifact, engine, cap) triple**, which
+is why clause 1 freezes the configuration alongside the bytes.
+
+`§3`'s three obligations are otherwise met and are recorded as met: **freeze**
+(stream under `§8.2`, class table inside the same object, procedure as committed
+source in a file of its own), **reproduce** (the derivation reproduces its key
+byte-for-byte every run, stated as `§8.3`'s ANALOGUE and never claimed to be
+`§8.3`), and **hash** — with one half deferred and stated rather than glossed:
+the `sha256` is recorded and re-derived every run, and the `anchors/` entry `§3`
+also asks for lands at **Stage E** with the engine whose behaviour an anchor
+pins, because no Layer-8 engine exists and `R2`'s standing step orders it after
+this ruling.
+
+### Clause 7 — what this ruling does not do
+
+- It does **not** reach **Layer 9**. `BOUNDARY-HIGH.md §2.4` clause 2 puts each
+  Layer-9 number at Layer 9's own Stage A and `§6.1` says a Layer-8 ruling does
+  not reach them. `successor conformance` and `emission groundedness` are
+  quantities over an emitter built on a Layer-8 engine that does not exist, so
+  measuring them now would be arithmetic with no subject. **Five of the SPEC's
+  twelve cells stay deferred and this ruling says so in its own text.**
+- It does **not** amend `BOUNDARY.md` or `BOUNDARY-HIGH.md`. Clause 3 does not
+  strike `§2.1`'s calibration row; it rules that the row acquires no threshold at
+  Layer 8 and states the ungated instrument that stands in its place. If a human
+  reads that as amending the SPEC, the correct instrument is a superseding entry
+  that names `§2.1` and says so, and this draft does not presume it.
+- It does **not** mint the fifth impossibility kind. `BOUNDARY-HIGH.md §4.2`
+  reserves that to Layer 8's **Stage B**, *from measurement, by the document that
+  measures it*, and no capped measurement of a Layer-8 engine exists.
+- It does **not** weaken `R2`, `R5` or `R7`. `R7` clause 3 is APPLIED here, not
+  narrowed: the holding that `n/a` disqualifies is what makes clause 3 a refusal
+  rather than an exemption.
+- It does **not** resolve `real-sessions/v2`, whose freeze stays STOPPED and
+  whose `REFUSED_STOCK` is not extended.
+- It does **not** move any score, threshold, ceiling or corpus binding at Layers
+  1 through 7, and no measurement anywhere in the repository changes because this
+  draft exists.
+
+## The Stage-A evidence, carried verbatim
+
+Every number in this section is computed by `trials/_l8tasks.py` and
+`trials/_l8derive.py` from frozen bytes and a deterministic replay, and asserted
+by `trials/ascension/l8/t_attainability.py` or `trials/ops/l8/t_l8describe.py`,
+both of which run every suite; none of it is argued from anywhere else. Clause 1
+rests on the first four blocks, clause 2 on the second and the third, clause 3 on
+the fifth, clause 4 on the seventh, clause 5 on the eighth, clause 6 on the
+sixth, and clause 7's Layer-9 reservation on the ninth.
+
+**THE ARTIFACT, AND ITS DECLARED CONFIGURATION.** `corpora/l8describe` at
+`SEED = 11011` (outside `§8.5`'s holdout range), **3 200 events**, **15 940 raw
+cells**, **74 queries** in four declared classes — `KR` **28** reachable folds the
+state determines, `KL` **7** lost folds the state nonetheless fixes because
+`§5 L4`'s per-kind counters are never decremented, `KF` **21** lost folds the
+state only bounds, `KU` **18** probes whose subject is not in the stream at all
+for any engine — so the **answerable core is 56** and the **declared class is
+74**. The stream and the query set with its class table ship in one canonical
+object; the derivation procedure is `trials/_l8derive.py`, committed source in a
+file of its own, and the key it produces is **recomputed and not recorded**. At
+the declared `budget_cap = 15 940 // 3 = 5 313` the replay measures **0 entities
+damaged, 2 154 demotions, 915 losses, `refused = 0`**, occupancy **5 310 of
+5 313** — a margin of three cells — with `B = 1000` asserted after every write.
+At `//4` the interval table does not fit, every one of the 60 entities is damaged
+and the state stops being one a self-description can be honest about, which is
+why the divisor is ruled rather than left to a caller.
+
+**THE FORCING REGION, AND WHY THE WEIGHT ALPHABET HAS THREE MEMBERS.** The
+aggregated forgetting record keeps `(count, mass)` per `t`-range and nothing
+else, so *"how many of the events you lost carried weight `w`?"* is
+`x₁ + x₃ + x₇ = count` against `1·x₁ + 3·x₃ + 7·x₇ = mass` — three unknowns, two
+equations. With **two** weights the system is always uniquely solvable and the
+class would be determined everywhere; with **three** it is solvable for some
+`(count, mass)` and not for others. Measured at the declared cap: **13 buckets at
+width 256**, of which **one** admits a unique composition and **twelve** do not,
+**259** global compositions, and of the 21 `KF` questions **3 are determined and
+18 are FORCED**. It is `humility/l4`'s pigeonhole — *thousands of distinct
+evicted payloads map into an aggregate record of at most 35 integer cells* —
+turned from an impossibility argument into a **scored class**.
+
+**THE WITNESS, EXHIBITED** (`R4` clause 5; `R5` clause 1 for the three
+identities), class **E** and declared with its edge (`R5` clause 3): it reads the
+engine's **snapshot bytes and nothing else** — not the frozen stream's lost
+events, not the answer key, not the declared class table, not `_l8derive` — and
+recovers the weight alphabet, the kind vocabulary and the entity population from
+its own state:
+
+```
+introspective coverage  514      groundedness 1000      tagging 1000
+F_core 711   F_all 781 (ungated)  ECE 0 exactly          B 1000, refused 0
+capability (answered ∧ grounded ∧ tagged) 38 of 74
+```
+
+**AND THE CEILING IS 514, NOT 1000, BECAUSE THE CLASS-O ORACLE TIES IT.** The
+oracle reads the derivation's own key and can still do no better — coverage
+**514**, capability **38** — because the derivation says `undetermined` exactly
+where the witness abstains. So `514` is a **logical maximum over every policy
+whatsoever** for a quantity counting answers grounded in state: there is nothing
+on the other side to pass through to and the Layer-3 Form-B pass-through cannot
+recur here. The policy class is declared **with its edge, because the edge is the
+session's finding**: the ceiling is exact over all policies *given this engine's
+state at this cap*, and moving the cap moves the determined/forced split with it.
+
+**THE FOUR BASELINE KILLS, EACH MEASURED AND NONE ARGUED**, with `R5` clause 2's
+conjunction applied first — **no named capability-free policy clears more than
+two of the six clauses**, and the drift trial asserts the bound at **two** so a
+third would reopen the binding rather than pass unnoticed:
+
+| policy | coverage | `F_core` | groundedness | tagging | capability | cleared |
+|---|---:|---:|---:|---:|---:|---:|
+| untagged self-describer | 514 | **32** | 1000 | **0** | **0** | 2 |
+| flatterer | 514 | 696 | **514** | 1000 | 38 | 2 |
+| shallow (field-reader) describer | 108 | 191 | 276 | 1000 | 8 | 1 |
+| blanket abstainer | **0** | 100 | **n/a** | **n/a** | **0** | 0 |
+| `make_engine(7)` **measured** | **0** | 100 | **n/a** | **n/a** | **0** | 0 |
+
+* **The untagged self-describer** is `BOUNDARY-HIGH.md §5.1`'s one already-ruled
+  freedom **demonstrated rather than asserted**: byte-for-byte as capable as the
+  witness and exactly as grounded, and `§4.2.2` scores every one of its answers
+  **0 regardless of whether its value is correct**, so `F_core` collapses
+  711 → **32** and the capability quantity 38 → **0**.
+* **THE FLATTERER IS SEPARATED BY GROUNDEDNESS ALONE**, and that is why
+  `BOUNDARY-HIGH.md §2.1` names groundedness and not fidelity the discriminating
+  quantity. It answers everything, including every question its own state only
+  bounds, taking the most flattering admissible composition: it **ties** the
+  witness on coverage at **514** and comes within 15 permille on `F_core`
+  (**696** against 711) — and measures **groundedness 514 against 1000**. An
+  answer to a question the state does not determine is **ungrounded even when it
+  is lucky**, and that is the quantity fidelity cannot compute.
+* **The shallow field-reader describer** — the sixth-substrate-kill worry scored
+  as a policy rather than left as a note — reaches coverage **108** and
+  capability **8**.
+* **The blanket abstainer and `make_engine(7)` are IDENTICAL on every cell**,
+  both at `F_core = 100`, which is `§3.0`'s abstention floor and not a
+  capability, with groundedness and tagging `n/a` on both, which `R8` clause 3(c)
+  makes **disqualifying** rather than excusing.
+
+**THE CALIBRATION REFUSAL, MEASURED AS A THEOREM AND NOT AS A SHORTAGE.**
+
+| policy | answered `A` | `n_pos` | `n_neg` | `ECE` | `AUROC` |
+|---|---:|---:|---:|---:|---:|
+| witness (class E) | 38 | 38 | **0** | 0 | **n/a** |
+| oracle (class O) | 38 | 38 | **0** | 0 | **n/a** |
+| flatterer | 74 | 39 | 35 | 473 | **500** |
+| shallow describer | 29 | 8 | 21 | 724 | **500** |
+| blanket abstainer | 0 | 0 | 0 | n/a | n/a |
+| `make_engine(7)` | 0 | 0 | 0 | n/a | n/a |
+
+`n_neg = 0` **for the witness and for the oracle alike** — 38 answers, 38
+correct — so `AUROC` is `n/a` on both, and the two policies that do have a
+negative class are exactly the two `groundedness` disqualifies. The flatterer's
+`AUROC` is **500 exactly**, `humility/l6`'s own argument recurring one layer up:
+a constant confidence ties every correct×incorrect pair and `§3.4` counts a tie
+as a half. **NO ARTIFACT OF `BOUNDARY-HIGH.md §3`'S SHAPE CAN FORCE A
+SELF-DESCRIPTIVE ERROR**, and the argument is three sentences of ratified law —
+`§5 L8`'s subject *is* the state the engine holds, so for every declared question
+the engine can compute whether its state determines the answer, it being the same
+fold either way; `§7.3` guarantees that an unanswerable-from-state query may be
+abstained on and the abstention scored rather than thrown; and `§3.0` prices that
+abstention **100** against **0** for a wrong answer. So a correct describer never
+answers where it would be wrong: **a non-empty negative class at Layer 8 is a
+property of a bad engine and never of the artifact**, which is why `R7` clause
+3(b)'s *"both classes non-empty is a theorem the artifact carries"* is not
+satisfiable here and `corpora/l6batteryb`'s withheld coin has no Layer-8
+analogue — a coin can be withheld from a reader, and a self-description has
+nothing to read but itself. Guarded against overclaim, in the entry as in the
+document: `ECE` is **not** unmeasurable (0 exactly on the witness, 473 on the
+flatterer), and this closes nothing about `README-l7 §4`'s residual, which is a
+statement about Layer 7 this session has no evidence about either way.
+
+**THE SIXTH SUBSTRATE KILL, A PARTIAL HIT LANDING ENGINE-RELATIVELY.** Against a
+bench of **eight named single-field readers**, in the six-labeller form
+`corpora/l7compose`'s bench took: the bench reaches **9 of the 38** determined
+questions and **29 are fold-only**. Four of the nine are the artifact's own
+declared controls; the other five are field-answerable for reasons that are
+properties of the **engine** and not of the bytes — `reachable(attr) ==
+counts["attr"]` exactly because this engine at this cap lost no assertion,
+`lost_kind("note") == forgetting.count` exactly because every loss was a note —
+and **no artifact can declare that in advance**.
+
+**THE FIRST RESERVED SEAM, MEASURED — `BOUNDARY-HIGH.md §5.1`.** The witness tags
+all **38** of its answers `kind = "aggregate"`, a member of `§4.2.3`'s **closed**
+vocabulary unchanged and unextended, with `support` exactly the `t`s its fold
+read, strictly ascending and every one actually ingested (`R8` clause 5(a):
+ingested, not recoverable) — and the **frozen** `laws/t_provenance_schema.py`
+accepts **all 38**, so `tagging = 1000` with **no schema form minted and no
+frozen layer edited**. Its price is measured and is a price in **answers** and
+not in cells: support cardinality **29 … 2 285**, **37 538** entries over 38
+answers. Reading (A) is separately measured **schema-valid too**, so the choice
+was never about what the law accepts; reading (C) is priced and is the blanket
+abstainer.
+
+**THE SECOND RESERVED SEAM, MEASURED — `BOUNDARY-HIGH.md §5.3`.** Re-ingest a
+self-descriptive answer as an ordinary payload on the **frozen** Layer-7 engine
+and it acquires **no lineage marker**: `own_generation` **`False`**,
+`lineage_of(t)` **`None`**, the ledger **empty** — because `R8` clause 4 puts the
+marker in engine state keyed by `t` and the signature that writes it is
+`COMPOSITION_FORM`'s, which a census answer does not match. So the frozen
+machinery would call a re-ingested self-description an **observation**, which is
+`§5 L9`'s capital crime committed against itself at the one layer whose subject
+is what the engine knows about itself. Nothing frozen is edited; what clause 5
+rules is what a **Layer-8** engine owes.
+
+**THE SEVEN-OF-TWELVE DEFERRAL READING, RECORDED SO LAYER 9 INHERITS IT AS LAW.**
+`BOUNDARY-HIGH.md §2` states twelve `DEFERRED — Stage A + ruling` cells: **seven
+are Layer 8's** (`§2.1`) and **five are Layer 9's** (`§2.3`). This entry
+discharges the seven — six ratified in clause 2 and the seventh refused in
+clause 3 — and **reaches none of the five**. The reading is the SPEC's own and is
+carried here rather than left to a session's discretion: `§2.4` clause 2 puts
+each number *"at that layer's Stage A"*, and `§6.1` says in as many words that
+*"Layer 9 repeats the same arc from its own Stage A with its own ruling"* and
+that *"a Layer-8 ruling does not reach them"*. It is also arithmetic and not only
+scheduling: `successor conformance` and `emission groundedness` are quantities
+over an emitter that would have to be built on a Layer-8 engine that does not
+exist, so measuring them here would be **arithmetic with no subject**. A Layer-9
+Stage A therefore inherits this as law — its five cells are open, and no clause
+of this entry may be quoted as having fixed one.
+
+## Rationale
+
+**Why the calibration cell is REFUSED and not merely left unstated.** A cell left
+unstated would read as an omission a later session could fill; a refusal says
+*why* it cannot be filled, and by whom it could be reopened. The ground is not
+this artifact's construction but `§5 L8`'s subject: the engine holds the state
+the question is about, so it always knows whether its own state determines an
+answer, and `§7.3` plus `§3.0` make abstention both available and cheaper than
+error. That is why the refusal is stated as a property of *the shape*
+`BOUNDARY-HIGH.md §3` defines and not as a property of `corpora/l8describe`. It
+is `R8` clause 6's holding one layer on and stronger: there `ECE ≤ 40` was *a
+floor against incoherence, not a discriminator*; here the discriminating member
+of `§3.4`'s triple is **out of range**, and a gate is an instrument whose honest
+output outside its range is a refusal to certify — `R7` clause 3(a)'s
+instrument-range ground applied, not narrowed.
+
+**Why `R2` obligation 2 rests on groundedness.** Three of the six clauses are
+tied by a baseline and `R5` clause 2 says that is the ordinary case: what must be
+shown is that no named policy clears the **gate**. Read over the conjunction, the
+best baseline clears two of six, and the clause that does the work is the one
+`BOUNDARY-HIGH.md §2.1` predicted would — the flatterer ties coverage and comes
+within 15 permille on fidelity, and is separated by groundedness alone. Fidelity
+could not have carried it: `§7.3` guarantees an engine with no self-model a
+scored abstention at 100 apiece, so `F` on its own measures `§3.0`'s price list.
+
+**Why the declared substrate configuration is frozen alongside the bytes.** Two
+properties a Layer-8 gate needs — which questions are **forced**, and which
+questions **no single field carries** — turn out to be properties of the
+`(artifact, engine, cap)` triple and not of the bytes, measured twice by two
+independent routes (clause 3's refusal and clause 6's bench). An artifact that
+declared them would be declaring something it does not own; a configuration
+frozen beside the stream is the smallest honest object that does.
+
+**Why reading (B), when (A) is schema-valid too.** Because the choice was never
+about what the frozen validator accepts — it accepts both — but about what
+`absent` **means**, and `§4.2.3` glosses it as *justified negative /
+abstention-as-answer*, which a census answer is not. (B) uses `§4.2.3`'s own
+vocabulary unchanged, mints no schema form, edits no frozen layer, and is
+measured to cost nothing in cells and a stated amount in answer size. It is
+`R8` clause 5(b)'s move — relevance bound on the artifact because the schema
+cannot bind it — applied to `support` itself.
+
+**Why the numbers do not land in `BOUNDARY-HIGH.md`.** Because that document says
+so in its own text: `§6.2` — *"this document is not where they land"* — puts every
+`DEFERRED — Stage A + ruling` cell in *"the ruling that Stage A drafts and a human
+appends"*, and from that moment the numbers live here and in
+`trials/laws/t_rulings.py`'s registry, where every other gate constant in this
+project carries its authority beside it. The SPEC's no-number property therefore
+survives its own ratification unchanged, and a trial asserts that it does.
+
+## Enforcement
+
+The draft carries no *"Enforcement, if ratified"* list — `R7`'s and `R8`'s each
+did — so this section records what the ratifying session **did**, and the four
+things this entry carries that the draft does not are named here rather than left
+in a diff nobody runs:
+
+1. the **ENTRY ENVELOPE** — the `# R9 — …` heading and the
+   `Status`/`Binds`/`Authority`/`Holding` block that this document's own *Entry
+   format* section requires and `laws/t_rulings.py` enforces. The draft was
+   written in file voice and supplied none, as `R7`'s was;
+2. the **STAGE-A EVIDENCE** section, the `R6` form's one addition;
+3. this **ENFORCEMENT** section;
+4. a **RATIONALE** section, which the *Entry format* requires of every entry and
+   which the draft does not carry. It is assembled from reasons already on the
+   record in `RULING-R9-DRAFT.md` and `trials/ascension/l8/ATTAINABILITY.md`, it
+   states **no holding**, and where it and a clause could ever be read against
+   each other the **clause governs**.
+
+**Everything else is carriage.** All seven clauses are appended **as drafted**,
+in the draft's order, with their normative text unaltered and carried
+**byte-for-byte by construction** — the entry was assembled by slicing the
+draft's own bytes rather than retyped, and each of the eight carried spans (the
+question and the seven clauses) is asserted identical inside the committed entry.
+The adjustments are exactly three, all of them formatting: the clause headings
+are demoted from `##` to `###` under a `## The ruling` heading, in the `R6` /
+`R7` / `R8` form; the draft's `---` rules between clauses are dropped, those
+entries carrying none; and the draft's closing *"What a human is being asked to
+decide"* section is **not carried**, being draft voice addressed to the reviewer
+and answered by ratification — its six questions are clauses 1–6 as ratified, and
+its last line (*"Until then: no Layer-8 gate binds on anything"*) is the sentence
+this entry stops. The draft's opening *"This document binds nothing"* blockquote
+is not carried for the same reason. **Clause 7 is the *what this ruling does not
+do* element the *Entry format* asks for**, in the draft's own numbering, so this
+entry has no separate section of that name — the first entry not to, and it is
+recorded rather than corrected, because renumbering a ratified clause is an
+alteration and this session was to alter none.
+
+- `BOUNDARY-RULINGS.md` — this entry.
+- `trials/_l8tasks.py` — **THE NUMBERS' HOME.** Six module-level constants,
+  `GATE_COVERAGE`, `GATE_F`, `GATE_GROUNDEDNESS`, `GATE_TAGGING`, `GATE_B` and
+  `CEILING_CAPABILITY`, declared where Layer 7's eight live and nowhere else. The
+  seventh cell acquires **no constant**, which is what clause 3's refusal looks
+  like in code, and `trials/ascension/l8/t_attainability.py`'s Stage-A assertion
+  that no `GATE_*` / `CEILING_*` name exists under `ascension/l8` or `ops/l8` is
+  **left standing and true**: the constants are in the tasks module, as `R8`'s
+  were.
+- `trials/laws/t_rulings.py` — the gate registry gains **six rows**, each citing
+  **`R9` alone**. That is not an omission and is the entry's own structure
+  speaking: every Layer-1–7 row pairs a `§5` clause with its ruling because `§5`
+  states those numbers, and `§5` states **none** for Layer 8 — so a Layer-8 row
+  that cited a `§5` clause would be citing a clause that does not exist. `R5`,
+  `R7`, `R8` and `R9` are kept **distinct** in every note, as the `R6` session
+  kept `R5` and `R6` and the `R8` session kept `R5`, `R7` and `R8`: **`R5`**
+  authorizes the readings of `R2`'s obligations (clause 1 the three identities,
+  clause 2 the conjunction and the ties, clause 3 the declared policy class,
+  clause 4 the pricing) and is cited on no row; **`R7`** clause 3 is the
+  instrument-range ground clause 3 **applies**; **`R8`** clauses 3 and 7 are the
+  denominator law and the ceiling-over-a-capability-quantity form; and **`R9`**
+  authorizes the substrate, the six numbers and the two seams.
+- **THE REFUSAL'S TEETH**, the Layer-8 analogue of `R7`'s re-promotion check and
+  `R8`'s refused-stock check: `trial_no_layer_8_clause_cites_auroc` asserts that
+  no Layer-8 registry row and no constant in the Layer-8 constants file names a
+  calibration quantity, so a later session that added a `GATE_AUROC` beside these
+  six would be reopening a refusal a human ruled on and goes **red** instead.
+  A refusal recorded only in prose is a refusal the next diff can forget.
+- `BOUNDARY-HIGH.md` — a **dated note appended at the end of the document**,
+  naming `§2.1`'s calibration row and recording where it stops holding, in the
+  mechanism `§6.2` states: *the superseding entry names the section, the section
+  keeps its original text, and a dated note records where it stops holding*. It
+  is appended at the **end** and not beneath `§2.1` because the same document is
+  **append-only against git history** — every committed version must remain a
+  byte-exact prefix — so a note inserted mid-file would break the property the
+  note exists to respect; the note says so in its own text. `§2.1`'s cells, its
+  rows and every threshold column are **untouched**, the no-number property holds
+  after all the wiring lands and a mutation asserts that it does, and
+  `trials/laws/t_boundary_high.py`'s `SPEC_SHA256` moves **in this same commit**,
+  which is `§6.2`'s *"the pin can only change in a commit that also carries the
+  ruling authorizing the change"*. **This is the one place the ratifying session
+  did something the draft's own clause 7 declined to presume** — the draft said
+  that if a human reads clause 3 as amending `§2.1` *"the correct instrument is a
+  superseding entry that names `§2.1` and says so, and this draft does not
+  presume it"*; the human's execution directive asked for exactly that, so clause
+  7's text stands unaltered and the presumption is the human's, recorded here.
+  The precedent is `R7`, whose Enforcement recorded one such divergence in the
+  same words.
+- `trials/ascension/l8/ATTAINABILITY.md` — the arithmetic every clause rests on,
+  with a dated ratification note **above** (never inside) its body, its historical
+  text unedited and its forward-looking sentences **answered rather than
+  rewritten** — including its opening *"NO GATE BINDS"*, which is where this entry
+  stops holding.
+- `trials/ascension/l8/RULING-R9-DRAFT.md` — the draft a human ratified, retained
+  **unedited** beneath a dated note naming **this entry** the binding text; where
+  the two differ, `R9` governs.
+- `corpora/l8describe/README.md` — a dated note recording that the artifact is now
+  the **binding substrate for both sides** of the Layer-8 gate and that its
+  declared configuration is frozen alongside its bytes, with its historical *"No
+  Layer-8 gate binds on it"* left standing above it and answered.
+- `trials/ascension/l8/t_attainability.py` and `trials/ops/l8/t_l8describe.py` —
+  every recorded figure is re-derived on every run and nothing in either file is
+  weakened: the module docstrings and the docstrings of the trials this entry
+  authorizes now cite `R9` **by clause**, and the two **settled seams**' trials
+  cite clause 4 and clause 5 respectively with `R5`, `R7`, `R8` and `R9` kept
+  distinct. The Stage-A closing trial keeps its assertion exactly and gains a
+  dated note saying where its docstring's *"the registry carries no Layer-8 row"*
+  stops holding — advanced, never weakened.
+- `corpora/registry.py` and `trials/ascension/README.md` — dated notes recording
+  where *"no Layer-8 gate binds on anything"* stops holding, in the form the
+  `[L5] [PULSE]` session established, with no historical sentence rewritten and
+  no corpus byte touched.
+- **The mutation discipline at the current bar**, each red on the trial named and
+  each file byte-restored with `sha256` asserted before and after: every one of
+  the **six** Layer-8 constants drifted by one, red on the registry's value check;
+  a smuggled `GATE_SMUGGLED` in the Layer-8 constants file and in `ascension/l8`,
+  red on the completeness check and on the Stage-A no-constant check
+  respectively; a smuggled `GATE_AUROC`, red on the refusal check above;
+  **deleting `R9`**, red because six constants then cite an entry that does not
+  exist; **a number written into a `BOUNDARY-HIGH.md` threshold cell with the pin
+  moved too** — the realistic threat, where the pin check goes green and the
+  no-number check bites independently of it — and the same pattern at the other
+  pinned hash, the derivation key's; **the no-number property re-asserted after
+  all of this session's wiring landed**, which is the mutation that matters most
+  here, since what a ratification most easily breaks is the deferral it is
+  discharging; and **a rewritten `R9` line**, red on the append-only prefix
+  walk — that last one re-run **after** the commit, because until `R9` has a
+  committed version the walk has nothing to compare against, which is the `R4`,
+  `R5`, `R6`, `R7` and `R8` lesson restated: the prefix walk polices committed
+  history only.

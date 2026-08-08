@@ -547,3 +547,40 @@ Layers 1–2 predate it and are not retroactively invalidated by it.
 >   and the ten Stage-B-and-later paths — `humility/l8` with its mandatory
 >   `IMPOSSIBILITY.md`, `inheritance/l8`, `strain/l8`, the adapter, and every
 >   Layer-9 path — stay absent and still go red if a session writes one early.
+
+> **Note added 2026-08-08 (`[L7] [RULING]` R9 recorded).** Where the Layer-8
+> block above stops holding. `BOUNDARY-RULINGS.md R9` was appended from
+> `l8/RULING-R9-DRAFT.md` **as drafted** — all seven clauses, byte-for-byte by
+> construction — so *"`trials/laws/t_rulings.py`'s registry carries no Layer-8
+> row"* and *"`RULING-R9-DRAFT.md` is deliberately not appended"* are both
+> answered:
+>
+> * **the gate binds.** `R9` clause 1 binds **both sides** — ascension and
+>   humility — on `corpora/l8describe`, with the declared substrate configuration
+>   (`budget_cap = raw_cells // 3`) frozen alongside its bytes and part of what
+>   the ruling binds.
+> * **six of the seven cells are ratified** by clause 2, and the numbers live
+>   where every layer's do: `trials/_l8tasks.py` and the registry, each row
+>   citing **`R9` and nothing else**, because `§5` states no Layer-8 threshold at
+>   all and a row citing a `§5` clause would be citing a clause that does not
+>   exist. These are the first rows in that registry whose whole authority is a
+>   ruling.
+> * **the seventh is REFUSED** by clause 3, and the refusal has teeth:
+>   `laws/t_rulings.py::trial_no_layer_8_clause_cites_auroc` goes red on a
+>   Layer-8 calibration constant, so a later diff cannot quietly give the refused
+>   cell a number. `ECE` is still computed over `§3.4`'s own denominator and
+>   **reported ungated**.
+> * **both reserved seams are settled** — clause 4 takes reading (B) for `§4.2`
+>   support about state, under `§4.2.3`'s closed `aggregate` kind with no schema
+>   form minted and no frozen layer edited; clause 5 rules a self-description
+>   **`generated`** for promotion purposes.
+> * **`l8/` still declares no gate constant of its own**, and
+>   `t_attainability.py`'s closing trial still asserts it — the constants are in
+>   the tasks module, as Layer 7's are. What that trial's docstring says about
+>   the registry is where it stops holding, and it carries a dated note saying so.
+> * **Layer 9's five cells stay deferred.** Clause 7 records that a Layer-8
+>   ruling does not reach them, and a Layer-9 Stage A inherits that as law rather
+>   than as this session's opinion.
+>
+> No trial was added to `l8/`, no number moved, and no engine exists: `R2`'s
+> standing step still orders Stage B and Stage C **after** this entry.

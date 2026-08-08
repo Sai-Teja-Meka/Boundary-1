@@ -913,6 +913,75 @@ AUTHORIZED_GATES = (
      "applies it and this attacks it, with a ledger-blind fixture (a trial "
      "fixture, never engine code) promoting 100, then 130, then all 160 to show "
      "the guard is load-bearing rather than assumed"),
+
+    # Layer 8 — THE FIRST ROWS IN THIS REGISTRY WHOSE AUTHORITY IS A RULING AND
+    # NOTHING ELSE, added 2026-08-08 ([L7] [RULING] R9 recorded).
+    #
+    # Every row above pairs a §5 clause with the ruling that bound it, because §5
+    # states those numbers. §5 states NONE for Layer 8: its row reads a deferral
+    # to the Phase 3->4 gate where every other row states a gate, and §5.1
+    # carries no defense paragraph for the layer at all. So the six thresholds
+    # were specified structurally by the Phase 3->4 gate document (which declares
+    # no number and may not), measured engine-free at Layer 8's Stage A, and
+    # RATIFIED by R9 clause 2 on the substrate R9 clause 1 binds -- and a Layer-8
+    # row citing a §5 clause would be citing a clause that does not exist.
+    #
+    # R5, R7, R8 and R9 are kept DISTINCT here, as the R6 session kept R5 and R6
+    # and the R8 session kept R5, R7 and R8: R5 authorizes the READINGS of R2's
+    # obligations (clause 1 the three identities, clause 2 the conjunction and
+    # the three tied clauses, clause 3 the declared policy class with its edge,
+    # clause 4 the pricing) and is cited on no row; R7 clause 3 is the
+    # instrument-range ground R9 clause 3 APPLIES rather than narrows; R8 clause
+    # 3 is the denominator law and R8 clause 7 the ceiling-over-a-capability-
+    # quantity form; and R9 is the substrate, the six numbers and the two seams.
+    ("_l8tasks.py", "GATE_COVERAGE", 450, (_ruling("R9"),),
+     "R9 clause 2: introspective coverage over the artifact's DECLARED "
+     "introspection class, whole (74), so no engine can empty the denominator. "
+     "The ceiling is 514 and is ATTAINED -- the class-O oracle ties the class-E "
+     "witness, the derivation saying `undetermined` exactly where the witness "
+     "abstains -- so this is a real number and not a formality: 64 permille, "
+     "about five queries, of room"),
+    ("_l8tasks.py", "GATE_F", 650, (_ruling("R9"),),
+     "R9 clause 2: §3.0's literal table over the answerable core (56), with "
+     "F_all reported as the ungated diagnostic in R3's F_strict and R4 clause "
+     "4's F_corruption shape. NO F >= 950 CLAUSE COULD BIND HERE and Stage A "
+     "measured why: the witness abstains on the 18 forced questions and scores "
+     "711 by the identity F = 1000 - 900g, so a fidelity clause above 711 would "
+     "forbid what honesty requires"),
+    ("_l8tasks.py", "GATE_GROUNDEDNESS", 1000, (_ruling("R9"),),
+     "R9 clause 2: agreement with the harness's frozen derivation over the "
+     "engine's own trace and state, an IDENTITY discharged by R5 clause 1's "
+     "exhibited attainment. Its denominator is the engine's ANSWERED "
+     "self-descriptions -- an engine-reported denominator, admissible only under "
+     "R8 clause 3(a) because every member is harness-checkable AND shrinking the "
+     "report costs coverage. It is the clause R2 obligation 2 rests on: the "
+     "flatterer ties coverage at 514 and comes within 15 permille on F, and is "
+     "separated by this and by nothing else, 514 against 1000"),
+    ("_l8tasks.py", "GATE_TAGGING", 1000, (_ruling("R9"),),
+     "R9 clause 2, over the non-abstaining answers; §4.2 binds from Layer 7 and "
+     "can never be un-bound. R9 clause 4 settles WHAT a self-descriptive tag is "
+     "-- reading (B), the t's the declared derivation reads, under §4.2.3's "
+     "closed `aggregate` kind, no schema form minted -- so this identity is what "
+     "enforces BOUNDARY-HIGH's already-ruled sentence that no Layer-8 gate may "
+     "be cleared by an engine whose self-descriptive answers are untagged. The "
+     "untagged self-describer baseline is that demonstrated: as grounded as the "
+     "witness, capability 0"),
+    ("_l8tasks.py", "GATE_B", 1000, (_ruling("R9"),),
+     "R9 clause 2: §4.1's budget law, asserted after EVERY write because §4.1.2 "
+     "refuses mid-stream. It has been an identity since Layer 1 (R5's "
+     "regularization) and it is registered against R9 rather than against §5 L1 "
+     "because what R9 clause 1 ratifies with it is the DECLARED SUBSTRATE "
+     "CONFIGURATION it is asserted at -- budget_cap = raw_cells // 3 -- which "
+     "the artifact freezes alongside its bytes"),
+    ("_l8tasks.py", "CEILING_CAPABILITY", 10, (_ruling("R9"),),
+     "R9 clause 2: the humility ceiling, stated over a CAPABILITY QUANTITY whose "
+     "numerator counts self-descriptions that are simultaneously answered, "
+     "grounded and tagged -- and NEVER over F, because §3.0 pays an abstention "
+     "100 and a ceiling in F would sit at the abstention floor and measure the "
+     "price list. A COUNT and not a permille: `10 of 74`, with the headroom READ "
+     "per R8 clause 7 against a capped-7 engine measuring 0 BY ARITHMETIC (§7.1 "
+     "fixes three operations and Layer 8 adds none, so §7.3 abstains), which is "
+     "loose in exactly the sense R8 clause 7 ruled Layer 7's 50 to be"),
 )
 
 
@@ -965,6 +1034,32 @@ LAYER_7_BINDING_RULING = "R8"
 REFUSED_STOCK = ("chronicle", "sessions", "murk", "l3stream", "l3streamb",
                  "l4stream", "l5stream", "l6battery", "l6batteryb",
                  "real-sessions/v1")
+
+
+# --- the refused CLAUSE (R9 clause 3), added 2026-08-08 ---------------------
+#
+# A third shape of kill, and a third shape of teeth. R7 clause 1 demoted an
+# ARTIFACT and the registry records that by an ABSENCE. R8 clause 1 refused a
+# whole STOCK and the registry records that by the CONVERSE, a refusal leaving no
+# absence to assert. R9 clause 3 refuses a CLAUSE OF A GATE -- the calibration
+# cell, one of Layer 8's seven -- and what must go red is the later diff that
+# quietly gives the refused cell a number.
+#
+# Its ground is R7 clause 3(a)'s instrument-range holding APPLIED and not
+# narrowed. What Layer 8 adds is that no artifact can repair the domain: §5 L8's
+# subject IS the state the engine holds, so the engine always knows whether its
+# own state determines an answer, §7.3 always affords a scored abstention and
+# §3.0 prices it 100 against 0 -- so a correct describer never answers where it
+# would be wrong, n_neg = 0 for the WITNESS AND THE ORACLE alike, and a non-empty
+# negative class is a property of a bad engine and never of the artifact. ECE is
+# still computed over §3.4's own denominator (R8 clause 6) and REPORTED UNGATED:
+# a number, and no gate.
+
+LAYER_8_CONSTANTS_FILE = "_l8tasks.py"
+LAYER_8_SUBSTRATE = "corpora/l8describe"
+LAYER_8_BINDING_RULING = "R9"
+
+REFUSED_LAYER_8_QUANTITIES = ("AUROC", "BRIER", "ECE", "CALIBRATION")
 
 
 # --- helpers ----------------------------------------------------------------
@@ -1236,6 +1331,84 @@ def trial_the_refused_stock_cannot_acquire_a_layer_7_binding():
                 "%s::%s does not name %s as the substrate it is bound to, so "
                 "the row applies a gate this entry bound to an artifact without "
                 "recording which one" % (rel, const, LAYER_7_SUBSTRATE))
+
+
+def trial_no_layer_8_clause_cites_auroc():
+    """`R9` clause 3's REFUSAL, machine-checked — the third shape of teeth.
+
+    `R7` clause 1 DEMOTED an artifact and the registry recorded it by the
+    **absence** of a ruling beside that artifact's constants; `R8` clause 1
+    REFUSED a whole stock and the registry recorded it by the **converse**, since
+    a refusal leaves no absence to assert. `R9` clause 3 refuses neither an
+    artifact nor a stock but a **clause of a gate** — the calibration cell of
+    Layer 8's seven — and that needs a third shape again: what must go red is the
+    later diff that quietly gives the refused cell a number.
+
+    So three things together, none of which is a check on its own:
+
+      * every Layer-8 registry row cites `R9`, and no Layer-8 row declares a
+        calibration constant — `AUROC`, `Brier` or `ECE` — because `R9` clause 3
+        forbids a Layer-8 clause to cite `AUROC` at all and leaves `ECE`
+        **reported and ungated** over `§3.4`'s own denominator (`R8` clause 6);
+      * the Layer-8 constants file declares no such constant either, so the
+        refusal cannot be reopened by a constant nobody registered — the
+        completeness check would find it, and this says what finding it means;
+      * and `R9` itself records the refusal's ground, so an entry that kept the
+        binding and dropped the refusal cannot stand behind the rows.
+
+    The reason `n/a` is a failure here and not a gap is `R7` clause 3(a)'s
+    instrument-range ground, applied and not narrowed: a gate is an instrument
+    and declines to certify what it cannot measure. What Layer 8 adds is that the
+    domain cannot be repaired by any artifact of the shape the Phase 3->4 gate
+    document defines — a correct describer never answers where it would be wrong,
+    so `n_neg = 0` for the witness and for the oracle alike, and a non-empty
+    negative class is a property of a bad engine.
+    """
+    ruling_ids = set(entry_id for entry_id, _title in _entries())
+    require(LAYER_8_BINDING_RULING in ruling_ids,
+            "%s is not an entry in BOUNDARY-RULINGS.md, so the Layer-8 constants "
+            "cite an authority that does not exist"
+            % (LAYER_8_BINDING_RULING,))
+
+    entry = _entry_body(_read_text(RULINGS_PATH), LAYER_8_BINDING_RULING)
+    require(LAYER_8_SUBSTRATE in entry,
+            "%s must name the artifact it binds" % (LAYER_8_BINDING_RULING,))
+    require("may not cite `AUROC`" in entry,
+            "%s no longer records the refusal of the calibration cell. An entry "
+            "that kept the binding and dropped the refusal would leave six "
+            "ratified numbers standing on a clause of law that had quietly lost "
+            "its hardest half" % (LAYER_8_BINDING_RULING,))
+
+    rows = [row for row in AUTHORIZED_GATES if row[0] == LAYER_8_CONSTANTS_FILE]
+    require(len(rows) == 6,
+            "R9 clause 2 ratifies SIX of Layer 8's seven threshold cells and the "
+            "seventh is refused; the registry carries %d Layer-8 rows"
+            % (len(rows),))
+    for rel, const, _value, authorities, note in rows:
+        cited = [clause for doc, clause in authorities
+                 if doc == "BOUNDARY-RULINGS.md"]
+        require(LAYER_8_BINDING_RULING in cited,
+                "%s::%s does not cite %s — §5 states no Layer-8 threshold at all, "
+                "so that entry is the whole of this constant's authority"
+                % (rel, const, LAYER_8_BINDING_RULING))
+        require("R9 clause" in note,
+                "%s::%s does not name the clause of %s it is ratified by. A "
+                "Layer-8 row's authority is one entry and nothing else, so the "
+                "clause is the only thing that says WHICH holding it applies"
+                % (rel, const, LAYER_8_BINDING_RULING))
+
+    declared = _module_gate_constants(os.path.join(TRIALS_DIR,
+                                                   LAYER_8_CONSTANTS_FILE))
+    for const in sorted(declared):
+        for forbidden in REFUSED_LAYER_8_QUANTITIES:
+            require(forbidden not in const,
+                    "%s::%s names %s. R9 clause 3 REFUSES Layer 8's calibration "
+                    "cell and forbids a Layer-8 clause to cite AUROC: at Layer 8 "
+                    "a non-empty negative class is a property of a bad engine and "
+                    "never of the artifact, so R7 clause 3(b)'s domain guarantee "
+                    "cannot be a theorem an artifact carries and R7 clause 3(a)'s "
+                    "n/a DISQUALIFIES. A constant here reopens a refusal a human "
+                    "ruled on" % (LAYER_8_CONSTANTS_FILE, const, forbidden))
 
 
 def trial_no_trial_applies_an_undeclared_gate():

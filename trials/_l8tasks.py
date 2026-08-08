@@ -38,11 +38,54 @@ being a sentence and becomes two different numbers on the same policy.
 
 Everything is integer arithmetic and `Fraction` (`§2.2`); permilles are computed
 by `_permille` with `§3.5`'s round-half-to-even.
+
+**Note added 2026-08-08 (`[L7] [RULING]` R9 recorded).** This module is now also
+**the Layer-8 gate's home**, which is what every layer's tasks module is once its
+ruling exists: `BOUNDARY-RULINGS.md R9` clause 2 ratified six of Layer 8's seven
+threshold cells and they are declared below, registered in
+`laws/t_rulings.py` against `R9`. Nothing else here changes — the policies, the
+two instruments and the class declarations above are Stage A's and are what the
+ruling was taken on. The seventh cell, calibration, acquires **no constant**:
+`R9` clause 3 refuses it and forbids any Layer-8 clause to cite `AUROC`, so
+`ece()` and `auroc()` below keep computing and nothing gates on them.
 """
 
 from fractions import Fraction
 
 import _l8derive as D
+
+
+# --- the ratified Layer-8 gate (BOUNDARY-RULINGS.md R9) -----------------------
+#
+# Note added 2026-08-08 ([L7] [RULING] R9 recorded). THE NUMBERS' HOME. Until
+# today this module declared no gate constant at all, which is what "no Layer-8
+# gate binds on anything" looked like in `laws/t_rulings.py`'s registry — an
+# absence of rows — and Stage A said so in as many words. `R9` clause 2 ratifies
+# six of Layer 8's seven threshold cells and clause 1 binds both sides of the
+# gate to `corpora/l8describe` at its declared configuration, so the six live
+# here, where Layer 7's eight live, and each is registered against `R9`.
+#
+# THEY CITE `R9` AND NOTHING ELSE, and that is the entry's own structure rather
+# than an omission: every Layer-1–7 registry row pairs a `§5` clause with its
+# ruling because `§5` states those numbers, and `§5` states NONE for Layer 8 —
+# its row reads a deferral where every other row states a gate — so a Layer-8
+# row citing a `§5` clause would be citing a clause that does not exist.
+#
+# THE SEVENTH CELL ACQUIRES NO CONSTANT. `R9` clause 3 REFUSES the calibration
+# cell and forbids `AUROC` to any Layer-8 clause: at Layer 8 a non-empty negative
+# class is a property of a bad engine and never of the artifact (`n_neg = 0` for
+# the witness AND the oracle), so `R7` clause 3(b)'s domain guarantee cannot be a
+# theorem an artifact carries and `R7` clause 3(a)'s `n/a` disqualifies. `ECE` is
+# still computed over `§3.4`'s own denominator (`R8` clause 6), exact and binned
+# (`R7` clauses 4–5), and REPORTED UNGATED — so there is a number and no gate,
+# and `laws/t_rulings.py::trial_no_layer_8_clause_cites_auroc` is what keeps the
+# refusal from being a sentence a later diff can forget.
+GATE_COVERAGE = 450        # R9 c2: introspective coverage, over the DECLARED class
+GATE_F = 650               # R9 c2: §3.0 over the answerable core; F_all ungated
+GATE_GROUNDEDNESS = 1000   # R9 c2: an IDENTITY, per R5 clause 1
+GATE_TAGGING = 1000        # R9 c2: §4.2, an IDENTITY, over non-abstaining answers
+GATE_B = 1000              # R9 c2: §4.1's budget law, an identity since Layer 1
+CEILING_CAPABILITY = 10    # R9 c2: answered ∧ grounded ∧ tagged, of 74 — never F
 
 
 # --- permille ----------------------------------------------------------------
