@@ -256,6 +256,48 @@ ON IT" stops holding, and it stops holding for both sides at once.
   class table is unchanged, and every trial that scores it keeps running. What
   l8describe gained is authority.
 
+Note added 2026-08-09 ([L8] [ASCEND] layer-9 stage A) -- l9birth joins, and it is
+the first member whose third member is TWO files.
+
+  corpora/l9birth is the Layer-9 artifact and it is a TRIPLE in the same sense
+  l8describe is, with the third member SPLIT for the reason
+  trials/ascension/l9/PRE-READ.md §2.3 gives: at Layer 9 two different things
+  are needed, a DERIVATION (what the successor should be, derived from the
+  emitter's own snapshot) and a CONFORMANCE HARNESS (what a successor does),
+  and only the first is an answer key and only the first can be hashed as one.
+  So trials/_l9derive.py carries the recorded sha256 and trials/_l9build.py --
+  the total, engine-free constructor that turns an emitted specification into a
+  functioning Layer-1 engine -- carries none. The frozen event stream (seed
+  12027, 2400 events in SIX declared epochs) byte-matches like every other
+  member here, and the two declared tables -- the FUEL POPULATION (six
+  cumulative prefixes, each with its own declared cap = raw_cells // 3) and the
+  SUCCESSOR SPECIFICATION (eight fields, each declaring how it is exhibited) --
+  ship in the same canonical object for l6batteryb's joint-property reason.
+
+  IT CARRIES `intend` PAYLOADS, AND THAT IS THE POINT. The seam recorded above
+  for l6battery applies identically in FORM -- one canonical line, so the frozen
+  Layer-5 theorem's JSONL scan sees no `intend` payload and stays true and still
+  correctly checked -- but this member does not rest on that accident. Fifteen
+  intentions are inside its stream, every one readable and NONE satisfiable, so
+  what the frozen theorem protects is asserted directly by
+  trials/ops/l9/t_l9birth.py::trial_no_intention_fires_so_one_caller_ingest_
+  advances_t_by_exactly_one: nothing fires on any fuel, `next_t` is the caller
+  stream's own length, and `f = 0` is measured rather than inferred from a file
+  shape. They are here because PRE-READ §4.3 records that the `lost_kind`
+  divergence has been measured on the dogfood triple and on nothing else --
+  l8describe has the census class and no intentions, l5stream the intentions and
+  no census class -- and that an artifact carrying BOTH would be the first to
+  reach it. This one carries both, and the divergence is measured: `read(t)`
+  returns every intention byte-exact while the reachable fold does not see one.
+
+  NO LAYER-9 GATE BINDS ON IT. trials/ascension/l9/ATTAINABILITY.md computes the
+  arithmetic and RULING-R10-DRAFT.md awaits human ratification -- the same
+  sentence l5stream, l6battery, l7compose and l8describe each carried at their
+  own Stage A, and true here for the same reason: R2's standing step puts the
+  ruling between the arithmetic and any authority, and BOUNDARY-HIGH.md §2.4
+  clause 2 puts each of Layer 9's five deferred numbers at this Stage A while
+  R9 clause 7 records that a Layer-8 ruling does not reach them.
+
 Nothing is edited; a corpus is retired only by ceasing to gate on it, never by
 changing its bytes.
 
@@ -283,6 +325,7 @@ from corpora.l6battery import generator as l6battery_gen
 from corpora.l6batteryb import generator as l6batteryb_gen
 from corpora.l7compose import generator as l7compose_gen
 from corpora.l8describe import generator as l8describe_gen
+from corpora.l9birth import generator as l9birth_gen
 from corpora.sessions import generator as sessions_gen
 from corpora.murk import generator as murk_gen
 from corpora.l3stream import generator as l3stream_gen
@@ -292,7 +335,7 @@ from corpora.l5stream import generator as l5stream_gen
 
 GENERATED = [chronicle_gen, sessions_gen, murk_gen, l3stream_gen, l3streamb_gen,
              l4stream_gen, l5stream_gen, l6battery_gen, l6batteryb_gen,
-             l7compose_gen, l8describe_gen]
+             l7compose_gen, l8describe_gen, l9birth_gen]
 
 MURK = murk_gen
 

@@ -150,7 +150,6 @@ LAYER_8_9_ABSENT = (
     "trials/humility/l9",
     "trials/inheritance/l9",
     "trials/strain/l9",
-    "trials/ops/l9",
     "trials/adapters/l9.py",
 )
 
@@ -236,6 +235,42 @@ LAYER_8_PRESENT_SINCE_STAGE_B = (
 LAYER_8_PRESENT_SINCE_STAGE_C = (
     "trials/strain/l8", "trials/adapters/l8.py",
     "core/layers/l8_self_description.py",
+)
+
+# Note added 2026-08-09 ([L8] [ASCEND] layer-9 stage A). THE INVENTORY IS
+# ADVANCED BY EXACTLY ONE STEP, for the LAST layer there is, and every earlier
+# tuple is left exactly as it was rather than merged — so the record still says
+# WHICH step put each path where. `trials/ops/l9` moves out of the absence tuple
+# above and `trials/ascension/l9` out of the pre-read regime below, because
+# BOUNDARY-HIGH.md §6.1's Stage-A row authorizes exactly those two — *"builds
+# and freezes the artifact (§3); computes the arithmetic … records it in
+# trials/ascension/l9/ATTAINABILITY.md with a drift trial; DRAFTS the ruling and
+# does not append it"* — and nothing else.
+#
+# FIVE LAYER-9 PATHS STAY ABSENT and they are the ones §6.1 puts at Stage B and
+# later: humility/l9 with its mandatory IMPOSSIBILITY.md, inheritance/l9,
+# strain/l9, the adapter, and the engine — `core/layers/l9_*` stays swept below.
+# A session that wrote a battery before the ruling still goes red here, which is
+# R2's standing step made structural: attainability arithmetic -> trials ->
+# engine.
+#
+# AND THE PRE-READ REGIME IS SUCCEEDED RATHER THAN RELAXED. What replaced the
+# bare absence at [L8] [PULSE] was an enumeration of what a pre-read may not
+# contain; what replaces it now is an enumeration of what a STAGE A may contain
+# — the pre-read, the arithmetic, the drift trial and the ruling draft, and
+# nothing else. The two properties that mattered are unchanged and are asserted
+# for the same reason: no `GATE_*` / `CEILING_*` constant is declared anywhere
+# in that directory (`ascension/l9/t_attainability.py` asserts it of the ops
+# directory and the three shared modules too), and no Layer-9 row exists in
+# `laws/t_rulings.py`'s registry. The no-number property of BOUNDARY-HIGH.md is
+# untouched and green: its five Layer-9 threshold cells still read the deferral
+# token and carry no digit, on the session that MEASURED them.
+LAYER_9_PRESENT_SINCE_STAGE_A = (
+    "trials/ascension/l9", "trials/ops/l9",
+)
+LAYER_9_STAGE_A_ALLOWED = (
+    "PRE-READ.md", "ATTAINABILITY.md", "RULING-R10-DRAFT.md",
+    "t_attainability.py",
 )
 
 
@@ -465,27 +500,35 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "dated note, rather than by one that quietly finds it stale"
                 % (rel,))
 
-    # The Layer-9 pre-read directory, held to what a pre-read may contain. See
-    # the dated note above LAYER_9_PRE_READ_DIR: this is stricter than the bare
-    # absence it replaced, because R2's concern is trials and engines and a
-    # finding document is neither — so what is asserted is that it stays one.
+    # The Layer-9 Stage-A directory, held to what a STAGE A may contain. See the
+    # dated note above LAYER_9_PRESENT_SINCE_STAGE_A: the pre-read regime is
+    # SUCCEEDED and not relaxed — the earlier tuple stays as the record of what
+    # that directory was allowed to hold before Stage A ran, and what is asserted
+    # now is BOUNDARY-HIGH.md §6.1's Stage-A row and nothing wider.
+    for rel in LAYER_9_PRESENT_SINCE_STAGE_A:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s does not exist. BOUNDARY-HIGH.md §6.1's Stage-A row was "
+                "executed at [L8] [ASCEND] layer-9 stage A and this inventory "
+                "records it" % (rel,))
     pre_read_dir = os.path.join(PROJECT_ROOT, *LAYER_9_PRE_READ_DIR.split("/"))
     if os.path.exists(pre_read_dir):
         entries = sorted(e for e in os.listdir(pre_read_dir)
                          if not e.startswith(".") and e != "__pycache__")
+        require(LAYER_9_PRE_READ_ALLOWED[0] in entries,
+                "%s/%s is gone. A Stage A supersedes a pre-read's regime and "
+                "never its document: the pre-read is what a later session "
+                "scores this arithmetic against, misses included"
+                % (LAYER_9_PRE_READ_DIR, LAYER_9_PRE_READ_ALLOWED[0]))
         for entry in entries:
-            require(entry in LAYER_9_PRE_READ_ALLOWED,
-                    "%s/%s exists. That directory holds a PULSE finding document "
-                    "and nothing else: R2's standing step orders every Layer-9 "
-                    "trial, ATTAINABILITY.md, adapter and engine AFTER a Layer-9 "
-                    "Stage A, and no Layer-9 Stage A has run. A pre-read binds "
-                    "nothing; anything else here would"
+            require(entry in LAYER_9_STAGE_A_ALLOWED,
+                    "%s/%s exists. BOUNDARY-HIGH.md §6.1's Stage-A row "
+                    "authorizes the artifact, the arithmetic with its drift "
+                    "trial and a ruling DRAFT — and orders the batteries, the "
+                    "humility class with its mandatory IMPOSSIBILITY.md, the "
+                    "adapter and the engine AFTER the ruling a human appends"
                     % (LAYER_9_PRE_READ_DIR, entry))
         for entry in entries:
-            require(not (entry.startswith("t_") and entry.endswith(".py")),
-                    "%s/%s is a trial — run.py walks for t_*.py and this "
-                    "directory must give it nothing to run"
-                    % (LAYER_9_PRE_READ_DIR, entry))
             path = os.path.join(pre_read_dir, entry)
             if os.path.isfile(path):
                 body = _read_bytes(path).decode("utf-8")
