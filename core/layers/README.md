@@ -63,6 +63,17 @@ layer builds on the frozen layers beneath it.
 Per `CLAUDE.md §1`, every session reads the most recent layer's README
 (currently `README-l7.md`) before acting.
 
+> **Note added 2026-08-09 (`[L8] [PULSE]`).** *"currently `README-l7.md`"* is
+> where the sentence above stops holding: Layer 8 was claimed at `[L8] [ASCEND]`
+> (`BOUNDARY.log` line 54) and the most recent layer's README is
+> **`README-l8.md`**, whose own section stands directly below this one. This is
+> the only parenthetical in the repository that a reader following `CLAUDE.md §1`
+> is sent to *before* they can know it is stale, which is why it is corrected
+> here rather than left for the move that owns the file. `CLAUDE.md §1.3` states
+> the rule that governs either way — *the highest-numbered layer under
+> `core/layers/`* — so the rule was never wrong and only its worked example was.
+> Recorded under `R6` clause 3; no historical line rewritten.
+
 - **Layer 7 — Generation** — `l7_generation.py` (`README-l7.md`). The first layer
   that returns an item **the store never held**, and the first that has to say so
   about itself. `generate(cue)` is a `query` **op** and not a fourth verb (`§7.1`

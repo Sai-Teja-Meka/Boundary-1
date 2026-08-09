@@ -31,3 +31,26 @@ From Layer 6 the `confidence` field of the Answer (§7.2) is **scored** and no
 longer decorative: `§3.4`'s calibration is dormant below it and binding from it,
 so a confidence that is not an integer permille is a harness-level failure and
 not a low score. `§4.2`'s provenance law is still dormant and binds at Layer 7.
+
+> **Note added 2026-08-09 (`[L8] [PULSE]`).** Two sentences above stop holding,
+> and the second of them is about a **law**, which is why this note exists at all
+> rather than waiting for the move that owns the file.
+>
+> * *"Six layers are claimed"* — **eight** are: **L7 Generation**
+>   (`BOUNDARY.log` line 46) and **L8 Self-description** (line 54), each with its
+>   own `README-lN.md`. `core/layers/README.md` carries the index and is the
+>   record; this paragraph's list is not.
+> * *"`§4.2`'s provenance law is still dormant and binds at Layer 7"* — it is
+>   **binding**, and has been since `[L7] [ASCEND]`. `§4.2.2` is the only clause
+>   in the constitution that says of itself it **can never be un-bound**: from
+>   Layer 7 every non-abstaining answer carries a valid provenance tag or scores
+>   **0 regardless of whether its value is correct**. A `core/` index that reads
+>   *dormant* about a law that binds is the one kind of staleness this directory
+>   should not carry, and the enforcement is unaffected either way —
+>   `laws/t_provenance_schema.py` has validated the schema since `[L0]` and is
+>   **untouched**, which `R8` clause 5(c) makes a finding rather than an omission.
+>
+> Nothing else in this file moves: the whitelist, the purity, the layering rule
+> and the Layer-6 confidence sentence are all exactly as written and all still
+> true. Recorded under `R6` clause 3; no historical line rewritten, and no engine
+> file, law, score or ratified number changes because of this note.

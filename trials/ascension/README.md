@@ -635,3 +635,47 @@ Layers 1–2 predate it and are not retroactively invalidated by it.
 > `trial_no_layer_8_gate_constant_exists_in_this_stage_a` is untouched and still
 > true; the six live in `trials/_l8tasks.py`, where `R9`'s Enforcement puts them.
 > `ATTAINABILITY.md`, `STAGE-B.md` and `RULING-R9-DRAFT.md` are untouched.
+
+- `l9/PRE-READ.md` — Layer 9, Birth. **A `PULSE` finding document, not an
+  `ATTAINABILITY.md`**: it binds nothing, names no corpus, applies no gate and
+  declares no constant, and `l9/` holds no trial (`run.py` walks it for `t_*.py`
+  and finds none). Deposited by `[L8] [PULSE]` (2026-08-09) in the shape the
+  `[L4]`, `[L5]` and `[L6]` `PULSE`s used one layer ahead of themselves, and it
+  is **the ladder's last**: there is no Layer 10 and no pre-read after it, which
+  is why its `§8` reads the frozen texts for what happens when the ladder tops
+  out and reports a **negative** — `§5`'s table ends at row 9, `§9.1`'s move set
+  has no terminal move, `BOUNDARY-HIGH.md §6.1`'s schedule ends at Layer 9's
+  Stage E, and `LORE.md`'s nine realms end at Birth, so **nothing in-tree
+  schedules the close**.
+  It reads `BOUNDARY-HIGH.md §2.3`'s five deferred cells as written and finds
+  three of the five have **no knowable kind yet** (`B` and inherited
+  `promotion = 0` are the exceptions, fixed by law made elsewhere); that cell 1's
+  interior is already shaped by `§5 L1`'s four ratified numbers while its
+  exterior — **the share and the population** — is what a ruling must state; that
+  `§2.3`'s denominator is a **suite** and the suite is welded
+  (`ascension/l1/t_retention.py` binds `adapters.l1` at module import and takes
+  no engine parameter, so *"passes the entire frozen L1 suite"* is applicable to
+  a successor as NUMBERS and not as TRIAL FUNCTIONS, via `trials/_l1score.py` and
+  the agreement trial `[L4] [PACKAGE]` built for another reason); that the
+  Layer-8 **triple's third member SPLITS** into a derivation and a conformance
+  harness, two engines under one procedure, with the successor's own
+  configuration pinned by the frozen battery and therefore not a fourth
+  coordinate; and it names a candidate **sixth species** of gate clause — **THE
+  BORROWED INSTRUMENT**, a denominator that is another layer's frozen instrument
+  rather than a class of items, whose hazard is applicability and not emptiness
+  or self-report. Its predicted stop is that **a successor specification which
+  does not vary with the emitter's stream lets a hardcoded child clear the gate
+  while emission groundedness measures nothing**, and §7.3 names in advance the
+  half most likely to be wrong. It also carries `iid 4`'s deliberately refused
+  half (is a self-model that is a **view** enough for *"from the self-model
+  alone"*, and what each answer costs) and the `lost_kind` divergence — `R9`
+  clause 6's triple arriving on a triple nobody chose, where two lawful readings
+  of one state disagree and `groundedness = 1000` holds for both.
+  `R2`'s standing step is untouched: no Layer-9 gate binds on anything, no
+  Layer-9 artifact, trial, adapter or engine exists, and
+  `laws/t_boundary_high.py`'s inventory is advanced by exactly one step to record
+  it — `trials/ascension/l9` moves out of the absence tuple into a check that is
+  **stricter** than the absence it replaces, holding the directory to
+  `PRE-READ.md` and nothing else (no `t_*.py`, no `ATTAINABILITY.md`, no adapter,
+  no engine, no gate constant), while every other Layer-9 path stays absent and
+  `core/layers/l9_*` stays swept.
