@@ -183,3 +183,17 @@ lower layer to cap against. Its null-engine (`layer_cap = 0`) baseline lives in
 > engine's own snapshot reaches 473 / 35) and it is **closed under adding
 > readings**, a reading being a function of the caller's payloads and no payload
 > mentioning the state.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-8 Stages C+D+E).** `humility/l8`
+> was green at Stage B against `adapters/l7` and stays green; what changes is that
+> its **engine-gated `§7.4` confirmation is now engaged**. `make_engine(7)` built
+> from the *Layer-8* engine measures exactly what `make_engine(7)` built from the
+> Layer-7 engine measures — capability **0 of 74**, coverage 0, `F_core` 100,
+> `groundedness` and `tagging` `n/a` — because `l8_self_description.new_state`
+> returns the frozen Layer-7 state below its own layer, so the capped engine IS
+> the generation engine rather than an imitation of it. That is the edge a
+> Layer-8 engine is likeliest to fail by accident, and `STAGE-B.md §5.1` records
+> a Stage-B mock failing it: a census op that answered at every cap reached 38
+> where the frozen engine reaches 0. `IMPOSSIBILITY.md`'s fifth kind — **absent
+> self-reference** — is unedited, and `README-l8 §4.4` carries the taxonomy in its
+> Phase-4 form.

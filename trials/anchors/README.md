@@ -75,3 +75,28 @@ layer replays at its own `layer_cap`, so a new layer never perturbs the ones bel
   size clears every `§5 L7` clause; and a state hash **after** the three
   generations, since the ledger is the layer and its content is not any rung's
   number.
+
+- `l8.json` / `t_l8.py` — replay at `layer_cap = 8`, and the first anchor file
+  that pins **what an engine says about itself**. Its `corpora` entries pin the
+  same **negative** `l6.json` began and `l7.json` continued, one layer on:
+  `sessions`, `murk` and `l5stream` carry no census-shaped payload — a theorem
+  `ops/l8/t_l8_composition.py` asserts over the whole registry — so the
+  self-description ledger is empty and costs nothing, every shared shape figure
+  equals `anchors/l7.json`'s own frozen figure for the same corpus, and the
+  canonical bodies differ in exactly two branches: the recorded `layer_cap`, and
+  an **empty** `described`. Its `self_description` entry carries
+  `corpora/l8describe` at the DECLARED substrate configuration `R9` clause 1
+  freezes alongside the bytes (`budget_cap = raw_cells // 3 = 5313`): every
+  `BOUNDARY-HIGH.md §2.1` quantity as an exact `Fraction` **and** a permille
+  rendering, the forced-class profile (18 abstained, 0 answered — which questions
+  a state determines is a property of the `(artifact, engine, cap)` triple and not
+  any ratio), the class-O ceiling recomputed on this engine's own state, the
+  confidence and lineage vocabularies, the three-rung re-description ladder with
+  the ledger it leaves — and **three hashes**, because at this layer a score
+  cannot stand in for any of them: `trace_sha256` over
+  `(qid, status, value, lineage, confidence)`, since `coverage = 514` says how
+  many of the 74 were grounded and not **which**; `support_sha256` over
+  `(qid, kind, support, t_asof)`, since `R9` clause 4 binds `support` to the `t`s
+  the fold read and a tag citing a different but equally-sized set clears every
+  clause of `R9` clause 2; and a state hash **after** the three rungs, since the
+  ledger is what `R9` clause 5 requires and its content is not any rung's number.

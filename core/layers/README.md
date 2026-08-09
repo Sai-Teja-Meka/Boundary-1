@@ -81,3 +81,26 @@ Per `CLAUDE.md §1`, every session reads the most recent layer's README
   generation it could promote. `make_engine(6)` **is** the Layer-6 engine (§7.4),
   and measures the `§5 L7` conjunction at **0 of 160** — absent generativity, the
   fourth kind of impossibility in the ladder.
+
+- **Layer 8 — Self-description** — `l8_self_description.py` (`README-l8.md`). The
+  first layer whose **subject** is the state itself rather than the stream: every
+  verb below takes the state as its MEDIUM and returns a fact about what the
+  caller wrote, and `§5 L8`'s questions take the STATE as their SUBJECT.
+  Introspection is a `query` **op** and not a fourth verb — `BOUNDARY-HIGH.md
+  §5.2` RATIFIES it, for the fourth time by the same argument after `intend`
+  (`R6` clause 2) and `generate` (`R8` clause 2) — so Layer 8 adds no verb and
+  adds a class of query it can answer, and *the verb is not the vocabulary*.
+  **The capability is a VIEW and costs no cell** (`README-l6 §0`'s shape): every
+  census is a fold over state the engine already pays for, recomputed on every
+  read and thrown away, because a stored census would be a claim about a state
+  the engine has since left. **The obligation is a LEDGER and costs one cell an
+  entry** (`README-l7 §0`'s shape, for a different clause): `R9` clause 5 rules a
+  self-description `generated`, so `§5 L7`'s `promotion = 0` reaches a
+  re-ingested one and the marker is written by `ingest` — 0 cells on any stream
+  carrying no claim about a store, which is every frozen corpus. A
+  self-descriptive `Answer` carries a `§4.2` tag under `R9` clause 4's reading
+  (B) (`kind = "aggregate"`, support the `t`s the fold read) **and** `generated`
+  lineage beside it; the two claims are orthogonal. `make_engine(7)` **is** the
+  Layer-7 engine (§7.4) and measures the `R9` clause 2 capability quantity at
+  **0 of 74** — absent self-reference, the fifth kind of impossibility in the
+  ladder.

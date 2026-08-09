@@ -1,0 +1,247 @@
+{
+ "census_subjects": [
+  "reach",
+  "kind",
+  "weight",
+  "key",
+  "chain",
+  "pairs",
+  "entity_pairs",
+  "lost",
+  "lost_kind",
+  "lost_at",
+  "lost_weight",
+  "lost_weight_at"
+ ],
+ "corpora": {
+  "l5stream": {
+   "assertions": 16827,
+   "demotions": 945,
+   "described": 0,
+   "described_cells": 0,
+   "episodes": 19820,
+   "fired": 765,
+   "forgotten": 0,
+   "index_atoms": 400,
+   "keys": 16,
+   "lineage": 0,
+   "lineage_cells": 0,
+   "n": 20000,
+   "next_t": 20765,
+   "occupancy": 149098,
+   "pairs": 2924,
+   "pending": 180,
+   "seed": 7007,
+   "state_sha256": "c425a57343d6f052cb70f14a6b5762e83c962bf900ca85e65ce29292435b1304",
+   "ties": 0
+  },
+  "murk": {
+   "assertions": 9810,
+   "demotions": 0,
+   "described": 0,
+   "described_cells": 0,
+   "episodes": 10000,
+   "fired": 0,
+   "forgotten": 0,
+   "index_atoms": 2652,
+   "keys": 18,
+   "lineage": 0,
+   "lineage_cells": 0,
+   "n": 10000,
+   "next_t": 10000,
+   "occupancy": 74981,
+   "pairs": 7519,
+   "pending": 0,
+   "seed": 3003,
+   "state_sha256": "d02ff07748485ed617a3d4c7ca042a0b88612fe16c1a6a120dd8eb89296eef62",
+   "ties": 158
+  },
+  "sessions": {
+   "assertions": 0,
+   "demotions": 0,
+   "described": 0,
+   "described_cells": 0,
+   "episodes": 5000,
+   "fired": 0,
+   "forgotten": 0,
+   "index_atoms": 712,
+   "keys": 0,
+   "lineage": 0,
+   "lineage_cells": 0,
+   "n": 5000,
+   "next_t": 5000,
+   "occupancy": 24538,
+   "pairs": 0,
+   "pending": 0,
+   "seed": 2002,
+   "state_sha256": "5613cf85eec19ff165a1b7341a450c3a60116826e2afd958b0b91b601cb99305",
+   "ties": 0
+  }
+ },
+ "default_budget": 1000000000,
+ "description_entry_cells": 1,
+ "description_fields": {
+  "chain": [
+   "min"
+  ],
+  "entity_pairs": [
+   "entity"
+  ],
+  "key": [
+   "key"
+  ],
+  "kind": [
+   "of_kind"
+  ],
+  "lost": [],
+  "lost_at": [
+   "bucket"
+  ],
+  "lost_kind": [
+   "of_kind"
+  ],
+  "lost_weight": [
+   "w"
+  ],
+  "lost_weight_at": [
+   "w",
+   "bucket"
+  ],
+  "pairs": [],
+  "reach": [],
+  "weight": [
+   "w"
+  ]
+ },
+ "description_kind": "census",
+ "layer": 8,
+ "predicated_subjects": [
+  "kind",
+  "weight",
+  "key",
+  "entity_pairs",
+  "lost_kind"
+ ],
+ "self_description": {
+  "l8describe": {
+   "A": 38,
+   "B": 1000,
+   "F_all_permille": 781,
+   "F_core": [
+    199,
+    280
+   ],
+   "F_core_permille": 711,
+   "N": 74,
+   "abstentions": 36,
+   "answered": 38,
+   "auroc": null,
+   "budget_cap": 5313,
+   "capability": 38,
+   "capability_permille": 514,
+   "classes": {
+    "KF": 21,
+    "KL": 7,
+    "KR": 28,
+    "KU": 18
+   },
+   "confidences": [
+    1000
+   ],
+   "core": 56,
+   "coverage": [
+    19,
+    37
+   ],
+   "coverage_permille": 514,
+   "described": 0,
+   "described_cells": 0,
+   "ece": [
+    0,
+    1
+   ],
+   "ece_permille": 0,
+   "forced": {
+    "unanswerable": {
+     "abstained": 18,
+     "answered": 0
+    },
+    "undetermined": {
+     "abstained": 18,
+     "answered": 0
+    },
+    "value": {
+     "abstained": 0,
+     "answered": 38
+    }
+   },
+   "grounded": 38,
+   "groundedness": [
+    1,
+    1
+   ],
+   "groundedness_permille": 1000,
+   "ladder": {
+    "described": 108,
+    "described_cells": 108,
+    "next_t": 3308,
+    "occupancy": 5309,
+    "rungs": [
+     [
+      1,
+      38,
+      38,
+      0,
+      38,
+      38,
+      3238,
+      5308
+     ],
+     [
+      2,
+      35,
+      51,
+      0,
+      51,
+      73,
+      3273,
+      5308
+     ],
+     [
+      3,
+      35,
+      50,
+      0,
+      50,
+      108,
+      3308,
+      5309
+     ]
+    ],
+    "state_sha256": "54b9439f23afd2db334bbe1862353bc2f64abb3f6e4573de8b5f3f8dac9cec94"
+   },
+   "lineages": [
+    "generated"
+   ],
+   "n_events": 3200,
+   "n_neg": 0,
+   "n_pos": 38,
+   "next_t": 3200,
+   "occupancy": 5310,
+   "oracle_coverage_permille": 514,
+   "peak": 5312,
+   "raw_cells": 15940,
+   "reach": 2285,
+   "refused": 0,
+   "seed": 11011,
+   "state_sha256": "ee476b1529c93514c4ca170c0884ad1c550e3c4bd074f50a6dcb6842b57a3751",
+   "support_entries": 38991,
+   "support_recoverability_permille": 1000,
+   "support_recoverable": 38991,
+   "support_sha256": "ae57d2bf4fde8fdb2aac5235b58fd1a090fa45837ee399f1eb31d50e3bee7df2",
+   "tagged": 38,
+   "tagging_permille": 1000,
+   "trace_sha256": "4019377b7d64f4d0c889700f59827db2f7c5196dbfdb142b2657805af9e1c9f7"
+  }
+ }
+}

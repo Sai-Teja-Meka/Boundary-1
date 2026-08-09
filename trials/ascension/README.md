@@ -614,3 +614,24 @@ Layers 1–2 predate it and are not retroactively invalidated by it.
 > `inheritance/l8` move to a **Stage-B** presence tuple of their own, so the
 > record says which step put each path there, and the eight remaining paths stay
 > absent.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-8 Stages C+D+E — LAYER 8
+> CLAIMED).** *"Nothing here has ever been run against a Layer-8 engine"* above
+> is where the Stage-B note stops holding. `core/layers/l8_self_description.py`
+> and `trials/adapters/l8.py` exist, and **all six engine-gated skips of
+> `l8/t_self_description.py` are flipped and clear**: introspective coverage
+> **514** against `≥ 450`, self-description `F_core` **711** against `≥ 650`
+> (`F_all` **781**, ungated), `groundedness` **1000** and `tagging` **1000** as
+> the identities `R5` clause 1 discharges by exhibited attainment, `B` **1000**
+> asserted after every write with `refused` 0 at the declared substrate
+> configuration — **clause for clause at the figures `ATTAINABILITY.md` exhibited
+> before any engine existed**, which is `R2` obligation 1 discharged rather than
+> a coincidence. The answer key was RECOMPUTED from the engine under test and the
+> class-O ceiling recomputed with it (`R9` clause 6), and the calibration
+> refusal's ground was measured on an engine: `n_neg` 0, `AUROC` `n/a`, nothing
+> citing either.
+>
+> `l8/` **still declares no gate constant of its own** and
+> `trial_no_layer_8_gate_constant_exists_in_this_stage_a` is untouched and still
+> true; the six live in `trials/_l8tasks.py`, where `R9`'s Enforcement puts them.
+> `ATTAINABILITY.md`, `STAGE-B.md` and `RULING-R9-DRAFT.md` are untouched.

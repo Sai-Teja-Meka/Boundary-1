@@ -120,3 +120,16 @@ passed one.
 > is the one this layer could break. The whole cap-8 class was verified attainable
 > before being frozen, by running it against a mock `§7` engine in the scratchpad
 > — the Layer-5, Layer-6 and Layer-7 Stage-B discipline, repeated.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-8 Stages C+D+E).** All eight
+> engine-gated skips of `inheritance/l8` are flipped and passing at cap 8,
+> including the **Layer-7 row that was the one this layer could actually break**:
+> `§5 L7`'s own gate on `corpora/l7compose`, at `validity = novelty = tagging =
+> 1000` on `R8` clause 3's denominators, `promotion = 0` at every rung of the
+> three-generation ladder, `F ≥ 950`, `ECE ≤ 40` and `B = 1000`. It is green for a
+> STRUCTURAL reason and not a lucky one: the Layer-8 engine's census is a **view**
+> that costs no cell, and the one field it adds is empty on every stream carrying
+> no claim about a store — which is every frozen corpus, asserted as a theorem
+> over the registry's own bytes in `ops/l8/t_l8_composition.py`. So nothing was
+> paid for out of a lower layer, and `anchors/l8.json` pins that as a negative
+> against `anchors/l7.json`'s own frozen figures.
