@@ -584,3 +584,33 @@ Layers 1–2 predate it and are not retroactively invalidated by it.
 >
 > No trial was added to `l8/`, no number moved, and no engine exists: `R2`'s
 > standing step still orders Stage B and Stage C **after** this entry.
+
+> **Note added 2026-08-08 (`[L7] [ASCEND]`, Layer-8 Stage B).** `l8/` gains
+> `t_self_description.py` and `STAGE-B.md`, and the standing checkpoint is the one
+> Layers 4–7 left at the same point: **humility green + ascension skipped**. The
+> battery applies `R9` clause 2's five ascension-side clauses —
+> `coverage ≥ 450`, `F ≥ 650`, `groundedness = 1000`, `tagging = 1000`,
+> `B = 1000` — on `corpora/l8describe` at the declared substrate configuration,
+> with the sixth ratified cell (the ceiling) applied by `humility/l8` and the
+> seventh **refused** by clause 3.
+>
+> Three things about it are worth an index line. **The answer key is recomputed
+> from the engine under test**, because `BOUNDARY-HIGH.md §3` makes it a
+> *procedure* and not a table — so the class-**O** oracle is re-scored against the
+> key that engine's own state induces and `R2` obligation 1 is re-checked at trial
+> time, `R9` clause 6 having ruled the properties a Layer-8 gate needs properties
+> of the `(artifact, engine, cap)` triple. **No gate constant is declared in this
+> directory still**: all six live in `trials/_l8tasks.py` where `R9`'s Enforcement
+> puts them, the battery imports the five it applies, and
+> `l8/t_attainability.py`'s Stage-A assertion is left standing and true. **And the
+> refusal is carried at both ends** — `ops/l8/t_stage_b.py` reconciles the
+> imported set against the registry's six and against the refused calibration
+> quantities, while the teeth stay where a later diff would have to act:
+> `laws/t_rulings.py::trial_no_layer_8_clause_cites_auroc`.
+>
+> `core/layers/l8_self_description.py`, `trials/adapters/l8.py` and
+> `trials/strain/l8/` still do not exist, and `laws/t_boundary_high.py`'s
+> inventory is advanced by exactly one step to record it: `humility/l8` and
+> `inheritance/l8` move to a **Stage-B** presence tuple of their own, so the
+> record says which step put each path there, and the eight remaining paths stay
+> absent.

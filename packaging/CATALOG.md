@@ -292,6 +292,40 @@ is `query`. So a fifth kind is possible and no session may guess it: this
 taxonomy is final **below** `BOUNDARY-HIGH.md`, and says so rather than claiming
 to be final full stop.
 
+> **Note added 2026-08-08 (`[L7] [ASCEND]`, Layer-8 Stage B — the fifth kind is
+> named, and this section anticipated it).** *"So a fifth kind is possible and no
+> session may guess it"* above is where §3 stops holding, and it stops holding in
+> the way it said it would: `BOUNDARY-HIGH.md` was written at the Phase 3→4 gate
+> (`[L7] [ASCEND-SPEC]`), its `§4.2` made the naming a **rule** — *a kind is named
+> at its layer's own Stage B, from measurement, by the document that measures it*
+> — and expressly declined to mint one itself; `R9` clause 2 then ratified the
+> Layer-8 ceiling, and Layer 8's Stage B measured the capped engine against it.
+>
+> **`trials/humility/l8/IMPOSSIBILITY.md` names the fifth kind: ABSENT
+> SELF-REFERENCE** — *an engine that can answer about everything it holds cannot
+> answer about its holding.* Every operation a capped-7 engine has takes the state
+> as its **medium** and returns a fact about the **stream**; `§5 L8`'s questions
+> take the state itself as their **subject**; and the deficit is not a verb,
+> because `BOUNDARY-HIGH.md §5.2` ratifies introspection a `query` op and Layer 8
+> adds none. The measurement that keeps it from being L4's kind is that a class-E
+> policy over the **capped engine's own snapshot** reaches `coverage` 514 and
+> capability 38 where the engine holding those bytes reaches **0**: the
+> information is present and the reader is absent. Both closure properties
+> `§4.2` demands of a fifth are carried and measured — it **survives a perfect
+> state** (0 at `DEFAULT_BUDGET`, where a policy over the same snapshot reaches
+> 473 / 35) and it is **closed under adding readings**, a reading being a function
+> of the caller's payloads and no payload mentioning the state.
+>
+> **What does NOT move.** There are now **seven** `IMPOSSIBILITY.md` files —
+> `l2` through `l8` — against **five** named kinds, and the paragraph above about
+> `l2` and `l3` stands unedited: they predate the naming, they are absences of
+> machinery in the sense `l5` later got the word for, and they are still not
+> re-labelled. The four rows of the table above, their quotations and their
+> sources are untouched, and no number in this document moves. **The full rewrite
+> is a `PACKAGE` move's**, which is the move that owns this file; what a Stage B
+> owes is the naming, from measurement, and the record of where the sentence it
+> falsified stood.
+
 ---
 
 ## §4. What a competing system would have to show
