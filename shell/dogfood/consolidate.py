@@ -1,14 +1,15 @@
-"""shell/dogfood/consolidate.py — the store's derived view, at Layer 7.
+"""shell/dogfood/consolidate.py — the store's derived view, at Layer 8.
 
 `[L4] [DOGFOOD]`, upgraded to prospection at `[L5] [DOGFOOD]`, to meta-memory at
-`[L6] [DOGFOOD]` and to generation at `[L7] [DOGFOOD]`. `remember` writes
-episodes and `recall` finds one of them. This module answers the third question a
-memory owes its owner — *what does all of it add up to?* — by folding the store's
-session summaries through `core/layers/l7_generation.py` and reading the result
-back through the **ordinary query interface** (§7.1): `current`, `asof`,
-`profile`, `count`, `consolidation`, `forgetting`, `recall`, `read`, `fired`,
-`prospection`, `calibration`, `lineage`, `generate`. The shell computes no answer
-of its own; it asks, labels, and formats.
+`[L6] [DOGFOOD]`, to generation at `[L7] [DOGFOOD]` and to self-description at
+`[L8] [DOGFOOD]`. `remember` writes episodes and `recall` finds one of them. This
+module answers the third question a memory owes its owner — *what does all of it
+add up to?* — by folding the store's session summaries through
+`core/layers/l8_self_description.py` and reading the result back through the
+**ordinary query interface** (§7.1): `current`, `asof`, `profile`, `count`,
+`consolidation`, `forgetting`, `recall`, `read`, `fired`, `prospection`,
+`calibration`, `lineage`, `generate`, `census`, `description`. The shell computes
+no answer of its own; it asks, labels, and formats.
 
 ## The shell declares a reading, exactly as the engine does
 
@@ -116,9 +117,48 @@ claim about *where every answer came from*, made in three places and through
     store the finding is total: **no key of this reading is set-once, so not one
     `‰` it prints is measured** — which is the residual `iid 2` was armed to
     surface, one tier in from the generated case it named.
+
+## What `[L8]` changes: the store describes ITSELF
+
+The replay runs through `core/layers/l8_self_description.py`, and the upgrade is
+that the report renders **what the store says about its own state** — still
+through `§7.1`'s three verbs and no new one, because `BOUNDARY-HIGH.md §5.2`
+ratifies introspection a `query` op for the fourth time by the argument `R6`
+clause 2 and `R8` clause 2 already carried. Three additions, and the third is a
+promise being kept:
+
+  * **the self-description census** (`self_description_lines`) — one
+    `{"op":"census","of":…}` per declared subject, answered from state and
+    **tagged `aggregate` under `R9` clause 4's reading (B)** with `generated`
+    lineage beside it (`R9` clause 5), or ABSTAINED on where the state does not
+    determine the answer. The grounded rows print their grounding cites; the
+    abstaining rows print why the state is silent, because `§3.0` pays a correct
+    abstention exactly what it pays a correct answer;
+  * **the self-description ledger** (`{"op":"description"}`) — `L8State`'s one
+    field, read back through `§7` like every other diagnostic. On this store's
+    fuel it is EMPTY, because the `[L4]` refusal to write derivations back means
+    no census answer is ever re-ingested, so it answers `absent` with an empty
+    support: `§4.2.3`'s single bearer used where it actually fits;
+  * **reading (B) on the diagnostics** (`diagnostic_lines`) — `iid 3`'s shell
+    half. `R9` clause 4 makes reading (B) *available* to the six untagged
+    diagnostics and orders it for none, and the engine tags the class `§5 L8`
+    makes its subject and no more. So the SHELL declares the reading for the
+    answers IT renders: `DIAGNOSTIC_MATERIAL` below states, per op, which `t`s
+    that op's fold reads, and the report prints the tag those `t`s support —
+    marked as the shell's supply and never as the engine's. Five of the six are
+    served. **`count` is structurally blocked** and is rendered as a row rather
+    than omitted: it answers off a per-kind counter `§5 L4` never decrements, its
+    fold reads no `t` at all, and `§4.2.3` admits an empty `support` only for
+    `absent` — the identification `R9` clause 4 declined to make for a fold's
+    answer.
 """
 
-from core.layers import l7_generation as l7
+from core.layers import l8_self_description as l8
+# Two names the Layer-8 module does not re-export, taken from the frozen layer
+# that owns each. `l8.write` and `l8.query` remain the whole engine interface
+# this module uses; these two are vocabulary, not behaviour.
+from core.layers.l5_prospection import INTENTION_KIND as ENGINE_INTENTION_KIND
+from core.layers.l6_meta_memory import set_once
 from core.serialize import encode
 from shell.dogfood import event as ev
 
@@ -143,16 +183,16 @@ SUMMARY_KIND = ev.KIND
 ASSERTION_KIND = "attr"
 
 # The engine's own name for the confidence of an answer it has proved. Imported
-# rather than typed: `1000` appears in this module only as `l7.CERTAIN`, so the
+# rather than typed: `1000` appears in this module only as `l8.CERTAIN`, so the
 # report cannot state a certainty the engine does not.
-CERTAIN = l7.CERTAIN
+CERTAIN = l8.CERTAIN
 
 # The engine's frozen kind for an intention. A stored intention is replayed
 # UNCHANGED — the shell's reading of it is the identity, because the payload is
 # already in the engine's own grammar and `README-l5 §1.2` admits it only if it
 # rebuilds from `(iid, cond, fire)` byte-for-byte. `shell/dogfood/intend.py` is
 # where that reading is declared; nothing here may add a field to it.
-INTENTION_KIND = l7.INTENTION_KIND
+INTENTION_KIND = ENGINE_INTENTION_KIND
 
 # The three payload kinds THIS reading emits into the derived stream, and the two
 # the ENGINE's composition reading needs. Both are read off the engine rather
@@ -166,12 +206,12 @@ INTENTION_KIND = l7.INTENTION_KIND
 # property of the READING and not a defect of the layer: the same engine composes
 # 160 items on `corpora/l7compose` (`README-l7 §3`).
 DECLARED_KINDS = (SUMMARY_KIND, ASSERTION_KIND, INTENTION_KIND)
-COMPOSITION_KINDS = (l7.PART_KIND, l7.PROFILE_KIND)
+COMPOSITION_KINDS = (l8.PART_KIND, l8.PROFILE_KIND)
 
 # `R8` clause 4's closed lineage vocabulary — a property of the ITEM, orthogonal
 # to `§4.2.3`'s four answer-channel kinds. Read off the engine, never typed.
-OBSERVED = l7.OBSERVED
-GENERATED = l7.GENERATED
+OBSERVED = l8.OBSERVED
+GENERATED = l8.GENERATED
 
 # What the report prints for an answer that carries no `§4.2` tag at all. It is
 # NOT one of `§4.2.3`'s kinds and is deliberately not made to look like one: from
@@ -199,11 +239,21 @@ UNTAGGED = "UNTAGGED"
 #               set-once status, so `confidence_for` is never consulted at all.
 #               `README-l6 §4`'s residual proper, `README-l7 §4` states it OPEN,
 #               and `iid 2` was armed to make it visible here.
+#   DETERMINED — `[L8]`, and the first warrant on this surface that is neither a
+#               measurement nor a fall-through. A self-descriptive answer states
+#               `CERTAIN` because **the engine answers only where its own state
+#               determines the answer, and deciding that is the same computation
+#               as deciding whether to answer at all** (`README-l8 §1.4`). The
+#               number is therefore a consequence the engine computed. It does
+#               NOT close `README-l7 §4`'s residual and `README-l8 §4.3` says so:
+#               this is a statement about the census class and not about a
+#               generated item.
 MEASURED = "measured"
 NOT_SET_ONCE = "default:not-set-once"
 NO_MODEL = "default:no-model"
 NO_CHAIN = "default:no-chain"
-WARRANTS = (MEASURED, NOT_SET_ONCE, NO_MODEL, NO_CHAIN)
+DETERMINED = "earned:state-determines"
+WARRANTS = (MEASURED, NOT_SET_ONCE, NO_MODEL, NO_CHAIN, DETERMINED)
 
 # The keys of this reading that the ENGINE's frozen reading calls set-once — the
 # only keys on which a Layer-6 confidence can be anything but `CERTAIN`.
@@ -220,7 +270,7 @@ WARRANTS = (MEASURED, NOT_SET_ONCE, NO_MODEL, NO_CHAIN)
 # key the frozen reading calls set-once is `origin`, and a session summary states
 # no origin. `FIELD.md` (2026-08-02) carries the census and what follows from it.
 SET_ONCE_KEYS = tuple(k for k in tuple(ASSERTED_KEYS) + (QUESTION_KEY,)
-                      if l7.set_once(k))
+                      if set_once(k))
 
 # The keys the calibration census ASKS about: every key this reading asserts,
 # plus every key the engine calls set-once whether this reading asserts it or
@@ -230,7 +280,90 @@ SET_ONCE_KEYS = tuple(k for k in tuple(ASSERTED_KEYS) + (QUESTION_KEY,)
 # vocabulary rather than the store's certainty. Where the key is never asserted
 # the row says so and the engine abstains, which is the honest empty answer.
 CENSUS_KEYS = tuple(dict.fromkeys(tuple(ASSERTED_KEYS) + (QUESTION_KEY,)
-                                  + tuple(l7.SET_ONCE_KEYS)))
+                                  + tuple(l8.SET_ONCE_KEYS)))
+
+
+# ---- [L8] the self-description class, and reading (B) on the diagnostics -----
+
+# The FIRING kind this store's own engine emits. It is in the state's per-kind
+# counters and this reading emits none of it — the engine does, when a promise is
+# kept — so the census asks about it too, for `CENSUS_KEYS`' reason: a census that
+# asked only about its own vocabulary would be reporting the shell and not the
+# store. On this store it is where `lost_kind` says something surprising.
+FIRING_KIND = "reminder"
+
+# The two `query` ops Layer 8 adds, read off the engine and never typed. They are
+# ops and not verbs: `§7.1` still declares three, and `BOUNDARY-HIGH.md §5.2`
+# ratifies introspection a `query` op for the fourth time by the argument `R6`
+# clause 2 and `R8` clause 2 already carried.
+CENSUS_OP = l8.CENSUS_OP
+DESCRIPTION_OP = l8.DESCRIPTION_OP
+SELF_DESCRIPTIVE_OPS = (CENSUS_OP, DESCRIPTION_OP)
+
+# The weights the census probes. `1` is the only weight THIS reading can produce
+# — `grammar_weight` reads a payload's `w` field and defaults to 1, and no payload
+# this shell emits carries one — so `3` and `7` are probed because they are the
+# other two members of `corpora/l8describe`'s alphabet, and asking about them is
+# what turns this reading's single-member alphabet from a silence into a ROW.
+PROBE_WEIGHTS = (1, 3, 7)
+
+# The six `query` ops that answer non-abstaining with `provenance: null` — the
+# layers' own diagnostics, named by `BOUNDARY-HIGH.md §5.1` and measured at
+# `[L7] [DOGFOOD]` (`FIELD.md` 2026-08-03). `forgetting` is NOT one of them: it
+# carries a valid `absent` tag, which is what makes the seam uneven rather than a
+# blanket property of `query`.
+DIAGNOSTIC_OPS = ("consolidation", "count", "profile", "prospection",
+                  "calibration", "lineage")
+
+# `R9` clause 4's reading (B), DECLARED for this shell's own rendering — the
+# fifth declared reading this module carries, after the session→assertion
+# reading, the condition vocabulary (`intend.py`), `SET_ONCE_KEYS` and the
+# composition kinds. Per diagnostic op: WHICH `t`s that op's fold reads.
+#
+# The clause makes reading (B) *available* to all six and orders it for none, and
+# the engine tags the class `§5 L8` makes its subject and no more. So what is
+# supplied below is the SHELL's, it is marked as the shell's everywhere it is
+# printed, and it is computed from the engine's own state through `§7.1` — never
+# invented and never attributed to the engine.
+#
+#   consolidation  the interval table and the row tiers      -> the reachable set
+#   profile        that entity's chains and irreducible count -> its reachable events
+#   prospection    the pending map and the fired ledger      -> their own `t`s
+#   calibration    the chains of every set-once key          -> those chains' `t`s
+#   lineage        the ledger, keyed by ENTITY and not by `t`
+#   count          a per-kind counter, keyed by nothing
+#
+# THE LAST TWO ARE THE SAME SHAPE AND ONLY ONE OF THEM IS BLOCKED TODAY, which is
+# the finding this shell records rather than the seam it was handed:
+#
+#   * `count` answers off `§5 L4`'s per-kind counter, which is never decremented.
+#     Its fold reads NO `t` at all, so reading (B) yields an EMPTY support, and
+#     `§4.2.3` admits an empty `support` only for `kind == "absent"` — the
+#     identification `R9` clause 4 examined and DECLINED for a fold's answer,
+#     because `absent` glosses as *justified negative / abstention-as-answer* and
+#     a positive count is neither. BLOCKED, and rendered as a row.
+#   * `lineage` reads a ledger keyed by entity, which is the same shape — but on
+#     this store the ledger is EMPTY, and an empty ledger's answer IS a justified
+#     negative, so `absent` bears it exactly as the engine's own `description` op
+#     uses it. Served here, and blocked the moment this reading learns to
+#     compose, which `diagnostic_lines` states rather than leaving to be found.
+#
+# `calibration` is the same distinction drawn the other way: its support is empty
+# on this store because no set-once chain exists, and *"no chain holds a rival for
+# a slot that admits one"* is a justified negative. Empty-and-negative is servable
+# by `absent`; empty-and-positive is not servable at all.
+BLOCKED_DIAGNOSTICS = ("count",)
+SERVED_DIAGNOSTICS = tuple(op for op in DIAGNOSTIC_OPS
+                           if op not in BLOCKED_DIAGNOSTICS)
+
+# How the report marks a tag the SHELL supplied under reading (B) rather than one
+# the engine stated. It is deliberately not a bare `§4.2.3` kind: a surface that
+# printed `aggregate` where the engine printed nothing would be doing to the
+# reader exactly what `UNTAGGED` exists to stop it doing.
+SUPPLIED = "(B)"
+
+# What the report prints for a diagnostic reading (B) cannot serve at all.
+BLOCKED = "BLOCKED"
 
 
 # ---- parsing the facts a log line states ------------------------------------
@@ -347,7 +480,7 @@ def project_entities(records):
 # ---- the derived state ------------------------------------------------------
 
 def derive(records, budget_cap=DERIVED_BUDGET):
-    """Fold the store's events into a Layer-6 state.
+    """Fold the store's events into a Layer-8 state.
 
     Returns `(state, origin, sessions, entities, refused)`:
 
@@ -382,9 +515,22 @@ def derive(records, budget_cap=DERIVED_BUDGET):
     cap and not the content, and an empty `lineage`. `README-l7 §0`'s *"where
     there is nothing to record it costs nothing"*, on this project's own history
     rather than on a corpus, and asserted in `t_generation.py`.
+
+    `[L8]`: the engine is `l8_self_description`, which adds exactly one field —
+    the self-description ledger, keyed by `t` and written by `ingest` because
+    `query` is pure, so that `R9` clause 5's *"a self-description IS generated"*
+    can reach a re-ingested one (`README-l8 §0.2`). On this store's fuel it stays
+    **empty for a reason older than the layer**: the `[L4]` refusal to write
+    derivations back means a census answer is never re-ingested, so there is
+    nothing for the ledger to mark. THE ZERO-STATE IS THEREFORE THE THIRD IN A
+    ROW and each has a different cause — Layer 6 added no field because `§5.1 L6`
+    said so, Layer 7 added one this reading gives nothing to record, and Layer 8
+    adds one this shell's own five-layer-old refusal keeps empty. The canonical
+    body differs from the Layer-7 replay's in exactly two branches, the recorded
+    `layer_cap` and an empty `described`, and `t_self_description.py` asserts it.
     """
     entities = project_entities(records)
-    state = l7.make_engine(l7.LAYER, budget_cap=budget_cap)
+    state = l8.make_engine(l8.LAYER, budget_cap=budget_cap)
     origin = {}
     sessions = []
     refused = None
@@ -392,7 +538,7 @@ def derive(records, budget_cap=DERIVED_BUDGET):
         payload = record["payload"]
         first = state.next_t
         for derived in derived_stream(payload, entities):
-            state, t = l7.write(state, derived)
+            state, t = l8.write(state, derived)
             if t is None:
                 refused = (record["t"], derived)
                 break
@@ -418,7 +564,7 @@ def ask(state, q, seen=None):
     and NOT a second pass over the state, so what it counts is exactly what the
     reader was shown. `[L7]`.
     """
-    answer = l7.query(state, q)
+    answer = l8.query(state, q)
     if seen is not None:
         seen.append(observation(q, answer))
     return answer
@@ -441,11 +587,21 @@ def warrant_of(op, key=None, lineage=None):
       * `current` / `asof` on any other key returns `CERTAIN` on the function's
         first line, before the chain is looked at;
       * every other op carries `CERTAIN` by construction.
+
+    `[L8]` adds the one branch that is neither, and it is checked FIRST because a
+    self-descriptive answer also carries `generated` lineage and would otherwise
+    be filed under `README-l6 §4`'s residual: a census answer's `CERTAIN` is
+    EARNED, because the engine answers only where its state determines the answer
+    (`README-l8 §1.4`). Filing it as a fall-through would understate the engine
+    and filing an ordinary composed item as earned would overstate it, so the two
+    are separated rather than merged.
     """
+    if op in SELF_DESCRIPTIVE_OPS:
+        return DETERMINED
     if lineage == GENERATED:
         return NO_CHAIN
     if op in ("current", "asof"):
-        return MEASURED if l7.set_once(key) else NOT_SET_ONCE
+        return MEASURED if set_once(key) else NOT_SET_ONCE
     return NO_MODEL
 
 
@@ -491,6 +647,28 @@ def support_of(answer):
     return tuple(support) if isinstance(support, list) else ()
 
 
+def supply_class(op, tag):
+    """Whether reading (B) can serve an UNTAGGED answer of this op — `[L8]`.
+
+    A CLASSIFICATION and not a tag: the tag itself needs the op's own material
+    and is computed once, in `diagnostic_lines`, where it can be printed with the
+    `t`s that support it. This is what the closing census counts, so that the
+    tally of the debt cannot disagree with the section that discharges it.
+
+    Three outcomes. `None` where the engine already tagged the answer or the
+    answer abstained; `SUPPLIED` where `DIAGNOSTIC_MATERIAL` names `t`-keyed
+    state the fold reads; `BLOCKED` where it does not — which today is `count`
+    alone, and `README-l8 §5` is where the engine says why.
+    """
+    if tag != UNTAGGED:
+        return None
+    if op in BLOCKED_DIAGNOSTICS:
+        return BLOCKED
+    if op in SERVED_DIAGNOSTICS:
+        return SUPPLIED
+    return BLOCKED       # an ordinary verb losing its tag is a DIFFERENT finding
+
+
 def observation(q, answer):
     """One rendered answer, reduced to what the closing census counts."""
     op = q.get("op") if isinstance(q, dict) else None
@@ -498,6 +676,7 @@ def observation(q, answer):
     lineage = answer.get("lineage")
     return {"op": op, "key": key, "status": answer.get("status"),
             "tag": tag_of(answer), "lineage": lineage,
+            "supply": supply_class(op, tag_of(answer)),
             "confidence": answer.get("confidence"),
             "warrant": warrant_of(op, key, lineage),
             "support": support_of(answer)}
@@ -648,7 +827,7 @@ def calibration(state, entity, origin, upto, seen=None):
         now = current_fact(state, entity, key, origin, seen)
         chain = history(state, entity, key, origin, upto, seen)
         rows.append({"key": key,
-                     "set_once": l7.set_once(key),
+                     "set_once": set_once(key),
                      "asserts": len(chain),
                      "claimants": claimants_seen(chain),
                      "value": None if now is None else now[0],
@@ -1029,7 +1208,7 @@ def generation(state, entities, seen=None):
     probes = []
     for name, entity in sorted(entities.items(), key=lambda kv: kv[1]):
         answer = ask(state, {"op": "generate",
-                             "cue": {"kind": l7.PROFILE_KIND, "entity": entity}},
+                             "cue": {"kind": l8.PROFILE_KIND, "entity": entity}},
                      seen)
         probes.append((name, entity, answer))
     return ledger, rows, probes
@@ -1080,6 +1259,426 @@ def generation_lines(state, entities, indent="  ", seen=None):
     return lines
 
 
+# ---- [L8] the self-description, and reading (B) on the diagnostics -----------
+
+def census_class(state, entities, seen=None):
+    """The declared class of census questions this shell asks of its own store.
+
+    A **declared class** in the shape `corpora/l8describe` ships one in: a fixed
+    list of `{"op":"census","of":…}` questions with a label, chosen from this
+    reading's own vocabulary and from the vocabulary it deliberately does NOT
+    have. The second half is the `[L6]` census's rule one layer on — a census
+    that asked only about what this reading writes could never see the state be
+    silent, and `§3.0` pays a correct abstention exactly what it pays a correct
+    answer, so the silences have to be asked for to be worth anything.
+
+    Every subject value is drawn from a declaration or from the store itself, and
+    never from the engine's internals: the kinds are `DECLARED_KINDS` plus the
+    firing kind the engine emits plus the two `COMPOSITION_KINDS` this reading
+    cannot produce, the keys are `CENSUS_KEYS` (which already includes the
+    engine's set-once `origin`), the entities are the reading's own plus the
+    id `0` that `project_entities` never mints, and the chain floor `next_t + 1`
+    is one no chain in a stream of `next_t` events can reach.
+    """
+    total = state.next_t
+    rows = []
+
+    def add(label, q):
+        rows.append((label, q))
+
+    add("reach", {"op": "census", "of": "reach"})
+    for kind in tuple(DECLARED_KINDS) + (FIRING_KIND,) + tuple(COMPOSITION_KINDS):
+        add("kind=%s" % kind, {"op": "census", "of": "kind", "kind": kind})
+    for w in PROBE_WEIGHTS:
+        add("weight=%d" % w, {"op": "census", "of": "weight", "w": w})
+    for key in CENSUS_KEYS:
+        add("key=%s" % key, {"op": "census", "of": "key", "key": key})
+    add("chain>=1", {"op": "census", "of": "chain", "min": 1})
+    add("chain>=%d" % (total + 1),
+        {"op": "census", "of": "chain", "min": total + 1})
+    add("pairs", {"op": "census", "of": "pairs"})
+    for _name, entity in sorted(entities.items(), key=lambda kv: kv[1]):
+        add("entity_pairs=%d" % entity,
+            {"op": "census", "of": "entity_pairs", "entity": entity})
+    add("entity_pairs=0", {"op": "census", "of": "entity_pairs", "entity": 0})
+    add("lost", {"op": "census", "of": "lost"})
+    for kind in tuple(DECLARED_KINDS) + (FIRING_KIND,):
+        add("lost_kind=%s" % kind,
+            {"op": "census", "of": "lost_kind", "kind": kind})
+    for bucket in (0, 1):
+        add("lost_at=%d" % bucket,
+            {"op": "census", "of": "lost_at", "bucket": bucket})
+    for w in PROBE_WEIGHTS[:2]:
+        add("lost_weight=%d" % w, {"op": "census", "of": "lost_weight", "w": w})
+    add("lost_weight_at=(1,0)",
+        {"op": "census", "of": "lost_weight_at", "w": 1, "bucket": 0})
+    return rows
+
+
+def self_description(state, entities, seen=None):
+    """`(rows, ledger)` — the store's own answers about itself, through `§7.1`.
+
+    Each row is `(label, subject, answer)`; nothing is computed here that the
+    engine did not answer, and the abstentions are kept as rows because an
+    abstention is the `§5 L8` capability working (`README-l8 §1.2`) and not a
+    gap in the report.
+    """
+    rows = [(label, q["of"], ask(state, q, seen))
+            for label, q in census_class(state, entities, seen)]
+    return rows, ask(state, {"op": "description"}, seen)
+
+
+def _cite_span(origin, support):
+    """`"N t (store t=a…b)"` for a support set, or `"(none)"`. Never the whole list.
+
+    A census cites the whole reachable set for most subjects, which on this store
+    is hundreds of `t`; printing them would bury the claim the citation is for.
+    The count is the claim and the span is the evidence's shape, and both come off
+    the answer's own support rather than off anything the shell rebuilt.
+    """
+    if not support:
+        return "(none)"
+    stored = sorted({s for s in (_store_t(origin, t) for t in support)
+                     if s is not None})
+    if not stored:
+        return "%d t (none of them a caller write)" % len(support)
+    return "%d t (store t=%d…%d)" % (len(support), stored[0], stored[-1])
+
+
+def self_description_lines(state, entities, origin, indent="  ", seen=None):
+    """The mandatory `[L8]` measurement: what this store says about ITSELF.
+
+    `§5 L8` is *"introspection answered FROM STATE via the ordinary query
+    interface"*, and every row below is one `{"op":"census","of":…}` — no new
+    verb here for the fourth time (`BOUNDARY-HIGH.md §5.2`), the same way `intend`
+    and `generate` were not new verbs.
+
+    Two things the section must do and does:
+
+      * **a grounded claim prints its grounding cites.** `R9` clause 4 rules a
+        self-descriptive answer's support to be the `t`s the fold read (reading
+        (B)) under `§4.2.3`'s closed `aggregate` kind, with `R8` clause 4's
+        `generated` lineage beside it (`R9` clause 5) — so what the report shows
+        is `aggregate+generated` and the cited span, and the reader can see the
+        claim's evidence and not only its number;
+      * **a silence prints as a scored abstention.** `§3.0` pays a correct
+        abstention on an unanswerable question 1000 — exactly what it pays a
+        correct answer — so an abstaining row is the capability working, and the
+        row says which of the two silences it is: the subject is outside this
+        state's own recovered vocabulary, or the record only BOUNDS the answer.
+
+    The second silence is the one this store cannot produce, and that is the
+    finding — see the closing lines.
+    """
+    rows, ledger = self_description(state, entities, seen)
+    lines = ["", "self-description — what this store says about its own state"]
+    lines.append("%s§5 L8 answered through §7.1's ordinary query interface and no "
+                 "new verb; a grounded row is tagged `aggregate` under R9 clause "
+                 "4's reading (B) with R9 clause 5's `generated` lineage beside "
+                 "it, and a silence is a SCORED abstention (§3.0 pays a correct "
+                 "one 1000)." % indent)
+    lines.append("%s%-24s %-10s %-22s %s"
+                 % (indent, "question", "answers", "tag", "grounded in"))
+    grounded = abstained = 0
+    for label, subject, answer in rows:
+        if answer["status"] != "answer":
+            abstained += 1
+            lines.append("%s%-24s %-10s %-22s %s"
+                         % (indent, label, "ABSTAIN", "—",
+                            _silence(subject)))
+            continue
+        grounded += 1
+        lines.append("%s%-24s %-10s %-22s %s"
+                     % (indent, label, answer["value"], tag_text(answer),
+                        _cite_span(origin, support_of(answer))))
+    lines.append("%sgrounded %d of %d declared questions; %d ABSTAIN"
+                 % (indent, grounded, len(rows), abstained))
+
+    body = ledger["value"] if ledger["status"] == "answer" else None
+    if body is not None:
+        lines.append("%sself-description ledger   %d recorded claim%s, %d cells, "
+                     "%d still showable   tag %s"
+                     % (indent, body["described"],
+                        "" if body["described"] == 1 else "s",
+                        body["cells"], body["held"], tag_text(ledger)))
+    if body is not None and body["described"] == 0:
+        lines.append("%s  THE LEDGER IS EMPTY FOR A REASON FIVE LAYERS OLD: it "
+                     "marks a self-description the CALLER wrote back, and nothing "
+                     "derived is ever written back to this store — so `absent` "
+                     "with an empty support is the honest tag, and it is §4.2.3's "
+                     "one bearer used where it actually fits (R9 clause 4 declined "
+                     "that same reading for a CENSUS, and the difference is that a "
+                     "count of reachable events is not a justified negative)."
+                     % indent)
+
+    lines.extend(_lost_kind_divergence(state, rows, indent, seen))
+
+    alphabet = _alphabet_seen(rows)
+    if len(alphabet) < 2:
+        lines.append("%sTHE FORCING REGION IS EMPTY ON THIS FUEL, AND IT IS EMPTY "
+                     "BY ARITHMETIC. README-l8 §1.2's middle branch — the state "
+                     "only BOUNDS the answer, so the engine abstains rather than "
+                     "guess about itself — needs an aggregated (count, mass) "
+                     "record against a weight alphabet of THREE members. "
+                     "`grammar_weight` reads a payload's `w` field and defaults to "
+                     "1; this reading emits no `w` at all, so the alphabet this "
+                     "state recovers from itself is %s and `x = count` is uniquely "
+                     "solvable at every cap. Not one abstention above is the "
+                     "forcing region; every one is a subject this state has never "
+                     "seen. THE THIRD TIME THIS READING'S OWN NARROWING HAS "
+                     "REMOVED A LAYER'S DISCRIMINATING CASE — no key is set-once "
+                     "(L6), the reading cannot compose (L7), the record cannot be "
+                     "underdetermined (L8) — and the third time it is a property "
+                     "of the READING: the same engine abstains on 18 of 21 forced "
+                     "questions on corpora/l8describe (R9 clause 1)."
+                     % (indent, "(%s)" % ", ".join(str(w) for w in alphabet)))
+    return lines
+
+
+def _silence(subject):
+    """Why the state said nothing — the two silences, named apart.
+
+    Both are `§7.3` abstentions and `§3.0` scores them the same, and they are not
+    the same fact about the store: one says the subject is not in this state at
+    all, the other says the record holds it and cannot separate it. The report
+    distinguishes them because `groundedness` exists for the second.
+    """
+    if subject in ("weight", "lost_weight", "lost_weight_at"):
+        return ("outside this state's own weight alphabet — or, for a `lost_` "
+                "subject, the record only BOUNDS it")
+    return "the subject is not in this state at all (§7.3)"
+
+
+def _lost_kind_divergence(state, rows, indent="  ", seen=None):
+    """Where `lost_kind` counts an event `read(t)` can still show — measured.
+
+    A finding nobody went looking for, and one only real fuel could produce.
+    `lost_kind(K)` is `counts[K] − reachable(K)`, and `reachable` spans the
+    Layer-4 row tiers, `verbatim` and the interval table — the three places
+    `read(t)` looks FIRST. It does not span the prospection tiers, which
+    regenerate a fired event from the fired ledger, so on a store that has kept a
+    promise the census reports those firings LOST while `read(t)` returns them
+    byte-exact.
+
+    Nothing here is a defect and nothing is a claim about a gate: `R9` clause 1
+    binds Layer 8 to `corpora/l8describe`, whose stream carries no `intend`
+    payload at all, so the two sets coincide there by construction. It is
+    exactly the shape `R9` clause 6 ruled — **at Layer 8 the properties an
+    artifact must carry are properties of the (artifact, engine, cap) triple** —
+    arriving on a triple nobody chose, which is what this store is for.
+    """
+    claimed = {}
+    for label, subject, answer in rows:
+        if subject == "lost_kind" and answer["status"] == "answer" \
+                and answer["value"] > 0:
+            claimed[label.split("=", 1)[1]] = answer["value"]
+    if not claimed:
+        return []
+    showable = {}
+    for t in range(state.next_t):
+        got = ask(state, {"op": "read", "t": t}, seen)
+        if got["status"] != "answer":
+            continue
+        kind = got["value"]["payload"].get("kind")
+        showable[kind] = showable.get(kind, 0) + 1
+    over = []
+    for kind, lost in sorted(claimed.items()):
+        counted = ask(state, {"op": "count", "kind": kind}, seen)
+        held = counted["value"] - lost if counted["status"] == "answer" else None
+        still = showable.get(kind, 0) - (held or 0)
+        if still > 0:
+            over.append((kind, lost, still))
+    if not over:
+        return []
+    return ["%sAND `lost_kind` COUNTS %s THIS STORE CAN STILL SHOW: %s. "
+            "`reachable` spans the row tiers, `verbatim` and the interval table "
+            "— never the prospection tiers — so a FIRED event is regenerated by "
+            "the fired ledger and returns byte-exact from read(t) while the "
+            "census calls it lost. Not a defect and not a claim about a gate: "
+            "corpora/l8describe carries no `intend` payload, so the two sets "
+            "coincide there by construction, and this is R9 clause 6's "
+            "(artifact, engine, cap) triple arriving on a triple nobody chose."
+            % (indent,
+               "EVENTS" if sum(n for _k, _l, n in over) != 1 else "AN EVENT",
+               ", ".join("%s %d of %d" % (kind, still, lost)
+                         for kind, lost, still in over))]
+
+
+def _alphabet_seen(rows):
+    """The weights this state answered a `weight` census for — its own alphabet."""
+    return tuple(int(label.split("=")[1])
+                 for label, subject, answer in rows
+                 if subject == "weight" and answer["status"] == "answer")
+
+
+def diagnostic_material(state, entities, records, origin, seen=None):
+    """`{op: (kind, support)}` — `R9` clause 4's reading (B), per diagnostic op.
+
+    `iid 3`'s shell half, and the whole of it: the support is computed from the
+    engine's own state **through `§7.1`** — a census answer's support for the
+    folds over the reachable set, the `fired` ledger and the pending set for
+    prospection — so the shell supplies a tag and never invents one. `count` is
+    absent from the result: its fold reads no `t`, so there is nothing to return.
+
+    The kind is `aggregate` where the fold read `t`s and `absent` where it read
+    none AND the answer is a justified negative. Nothing else is emitted, and no
+    schema form is minted (`§9.2`, `README-l7 §5`).
+    """
+    out = {}
+
+    whole = ask(state, {"op": "census", "of": "reach"}, seen)
+    if whole["status"] == "answer":
+        out["consolidation"] = ("aggregate", support_of(whole))
+
+    for _name, entity in sorted(entities.items(), key=lambda kv: kv[1]):
+        answer = ask(state, {"op": "census", "of": "entity_pairs",
+                             "entity": entity}, seen)
+        if answer["status"] == "answer":
+            out["profile"] = ("aggregate", support_of(answer))
+            break
+
+    promised = []
+    for entry in promises(state, records, origin, seen):
+        armed = _replay_t(origin, entry["store_t"])
+        if armed is not None:
+            promised.append(armed)
+        promised.extend(f["replay_t"] for f in entry["fired"])
+    # An empty pending set AND an empty fired ledger is a justified negative —
+    # this store has promised nothing — which `absent` bears for `calibration`'s
+    # reason below. A non-empty one cites the `t`s the two tiers are keyed by.
+    out["prospection"] = (("aggregate", tuple(sorted(set(promised))))
+                          if promised else ("absent", ()))
+
+    tied = []
+    for key in l8.SET_ONCE_KEYS:
+        answer = ask(state, {"op": "census", "of": "key", "key": key}, seen)
+        if answer["status"] == "answer":
+            tied.extend(support_of(answer))
+    out["calibration"] = (("aggregate", tuple(sorted(set(tied)))) if tied
+                          else ("absent", ()))
+
+    ledger = ask(state, {"op": "lineage"}, seen)
+    composed = (ledger["value"]["generated"]
+                if ledger["status"] == "answer" else 0)
+    out["lineage"] = ("absent", ()) if not composed else (BLOCKED, ())
+    return out
+
+
+def diagnostic_lines(state, entities, records, origin, indent="  ", seen=None):
+    """`iid 3`'s shell half, rendered — and the one blocker rendered beside it.
+
+    The promise `iid 3` carried, armed at `[L7] [DOGFOOD]` and fired on this
+    session's own `[L8]` write, asked for exactly this: *at Layer 8 the untagged
+    class and the layer's own subject are the same class, and `§4.2.2` has no
+    exception for a diagnostic.* `R9` clause 4 answered the half a ruling could
+    answer — reading (B) is AVAILABLE to all six and ordered for none — and this
+    is the other half, taken by the shell for the answers the shell renders.
+
+    Two disciplines the section keeps, and each is what stops this being a
+    laundering:
+
+      * the tag is marked `(B)` everywhere it appears and the engine's own column
+        still reads `UNTAGGED`, so no reader can mistake the shell's supply for
+        the engine's claim;
+      * `count` is a ROW and not an omission. It is the op reading (B) cannot
+        serve, its reason is measured rather than quoted, and the row carries the
+        number: how many of the `t`s its counter warrants this state can produce.
+    """
+    material = diagnostic_material(state, entities, records, origin, seen)
+    lines = ["", "diagnostics — R9 clause 4's reading (B), supplied by the SHELL"]
+    lines.append("%sR9 clause 4 makes reading (B) AVAILABLE to the six untagged "
+                 "diagnostics and ORDERS it for none; the engine tags the class "
+                 "§5 L8 makes its subject and no more. The `(B)` tags below are "
+                 "the SHELL's, computed through §7.1 from the t's each fold reads "
+                 "— the engine's own answer still carries provenance: null, and "
+                 "the column says so." % indent)
+    lines.append("%s%-16s %-10s %-16s %s"
+                 % (indent, "op", "engine", "reading (B)", "grounded in"))
+    served = 0
+    for op in DIAGNOSTIC_OPS:
+        got = material.get(op)
+        if got is None or got[0] == BLOCKED:
+            lines.append("%s%-16s %-10s %-16s %s"
+                         % (indent, op, UNTAGGED, BLOCKED,
+                            "the fold reads no t — see below"))
+            continue
+        kind, support = got
+        served += 1
+        lines.append("%s%-16s %-10s %-16s %s"
+                     % (indent, op, UNTAGGED, "%s%s" % (kind, SUPPLIED),
+                        _cite_span(origin, support) if support
+                        else "(empty — a justified negative, §4.2.3's one bearer)"))
+    lines.append("%stagged under reading (B)  %d of %d   (at [L7] [DOGFOOD]: "
+                 "0 of %d — the debt this promise was armed against)"
+                 % (indent, served, len(DIAGNOSTIC_OPS), len(DIAGNOSTIC_OPS)))
+    lines.extend(_count_blocker_lines(state, origin, indent, seen))
+    return lines
+
+
+def _count_blocker_lines(state, origin, indent="  ", seen=None):
+    """The blocked row's reason, MEASURED on this store rather than quoted.
+
+    `README-l8 §5` names `count` the op reading (B) cannot serve and states the
+    reason structurally. This is that reason on real fuel: per grammar kind, what
+    the counter says, how many of those events the reachable fold can still
+    ground, and therefore how many `t` of the counter's warrant this state cannot
+    produce. The shortfall is measured at the cap the report is being rendered
+    at, so `--budget` moves it and a reader can see that it is a measurement.
+    """
+    lines = []
+    rows = []
+    for kind in tuple(DECLARED_KINDS) + (FIRING_KIND,):
+        counted = ask(state, {"op": "count", "kind": kind}, seen)
+        if counted["status"] != "answer":
+            continue
+        reach = ask(state, {"op": "census", "of": "kind", "kind": kind}, seen)
+        held = reach["value"] if reach["status"] == "answer" else 0
+        rows.append((kind, counted["value"], held))
+    total = sum(n for _k, n, _h in rows)
+    grounded = sum(h for _k, _n, h in rows)
+    lines.append("%sBLOCKED, and the row is the finding rather than an omission. "
+                 "`count` answers off §5 L4's per-kind counter, which is NEVER "
+                 "DECREMENTED, so its fold reads no logical time at all — the "
+                 "warrant is a number the state kept the SIZE of and not the "
+                 "MEMBERS of. Reading (B) therefore yields an EMPTY support, and "
+                 "§4.2.3 admits an empty support only for `absent`, which R9 "
+                 "clause 4 examined and DECLINED to identify with a fold's answer."
+                 % indent)
+    for kind, counted, held in rows:
+        lines.append("%s  count(%-16s) %5d   reachable %5d   %d t of its warrant "
+                     "this state cannot ground"
+                     % (indent, kind, counted, held, counted - held))
+    lines.append("%s  %d of %d warranting t are groundable at this cap; the "
+                 "shortfall is what `absent` would have to stand for."
+                 % (indent, grounded, total))
+    lines.append("%sTHE BLOCKER IS A CLASS AND NOT AN OP, which is this shell's "
+                 "finding for a future ruling and NOT a claim about a gate: "
+                 "reading (B) serves exactly the diagnostics whose fold is over "
+                 "t-KEYED state, and §4.1's budget is precisely what turns "
+                 "t-keyed evidence into a summary — the per-kind counter (L4), "
+                 "the aggregated forgetting record (L3), the per-entity rung "
+                 "(L7). `lineage` is served here only because its ledger is "
+                 "EMPTY; a store that composed would meet the same wall, keyed by "
+                 "entity instead of by kind. §4.2.3's support vocabulary has two "
+                 "bearers — an enumeration, and `absent`'s emptiness — and none "
+                 "for a warrant whose size is known and whose members are gone."
+                 % indent)
+    lines.append("%s  Three things would unblock it and this shell rules none of "
+                 "them: (i) a ruling identifying a counter's answer with `absent` "
+                 "— reading (A), which R9 clause 4 declined for a census and "
+                 "which is closer to fitting here, the members being genuinely "
+                 "gone rather than merely unenumerated; (ii) citing the "
+                 "groundable subset with the shortfall declared beside it, in R8 "
+                 "clause 5(a)'s own shape of a weaker claim said out loud and "
+                 "paid for by an ungated rate — the rate above is what that would "
+                 "report; (iii) a schema form for a warrant that is a PREDICATE "
+                 "over ingested t, which is the one option §9.2 forbids and "
+                 "README-l7 §5 calls an amendment wearing a fix's clothes. Named "
+                 "and refused here so a later session inherits the choice rather "
+                 "than the discovery." % indent)
+    return lines
+
+
 def certainty_lines(seen, indent="  "):
     """Where every `‰` above came from: counted evidence, or a fall-through.
 
@@ -1123,12 +1722,25 @@ def certainty_lines(seen, indent="  "):
     lines.append("%s  %-22s %6d   a COMPOSED item: no chain, no claimant count, "
                  "no set-once status (README-l6 §4's residual)"
                  % (indent, NO_CHAIN, tally[NO_CHAIN]))
+    lines.append("%s  %-22s %6d   a SELF-DESCRIPTION: the engine answers only "
+                 "where its state determines the answer (README-l8 §1.4)"
+                 % (indent, DETERMINED, tally[DETERMINED]))
     if not tally[MEASURED]:
-        lines.append("%sNOT ONE ‰ ABOVE IS MEASURED. Every number this surface "
-                     "prints is CERTAIN by fall-through — the residual README-l6 "
-                     "§4 named for a generated item, reached one branch earlier "
-                     "on every ordinary key. README-l7 §4 leaves it OPEN and this "
-                     "is what it looks like on real fuel." % indent)
+        lines.append("%sNOT ONE ‰ ABOVE IS MEASURED — no key of this reading is "
+                     "set-once, so confidence_for returns CERTAIN on its first "
+                     "line every time: the residual README-l6 §4 named for a "
+                     "generated item, reached one branch earlier on every "
+                     "ordinary key, and README-l7 §4 leaves it OPEN." % indent)
+    if tally[DETERMINED]:
+        lines.append("%sAND %d ARE EARNED, WHICH IS NEW AT LAYER 8 and is the "
+                     "first ‰ this surface has ever printed that is neither "
+                     "counted nor defaulted: on the census class the engine "
+                     "answers only where its own state determines the answer, "
+                     "and deciding that is the same computation as deciding "
+                     "whether to answer at all. It does NOT close the residual "
+                     "above — README-l8 §4.3 is explicit that this is a statement "
+                     "about the census class and no evidence either way about a "
+                     "generated item." % (indent, tally[DETERMINED]))
     lines.append("%s§4.2 tags         %s"
                  % (indent, "  ".join("%s %d" % (tag, tags[tag])
                                       for tag in sorted(tags))))
@@ -1140,6 +1752,23 @@ def certainty_lines(seen, indent="  "):
                      "number moves. The surface names them rather than laundering "
                      "them into a kind."
                      % (indent, ", ".join(op for op in untagged_ops if op)))
+
+    # `[L8]`: the same tally, split by whether R9 clause 4's reading (B) reaches
+    # the answer. It is counted off the rows the report RENDERED and not off a
+    # second pass, so the debt reported here and the section that discharges it
+    # cannot disagree — the shape `iid 2`'s certainty census fixed one layer down.
+    supplied = [row for row in answered if row["supply"] == SUPPLIED]
+    blocked = [row for row in answered if row["supply"] == BLOCKED]
+    if supplied or blocked:
+        lines.append("%sreading (B)       %d answer%s the shell can tag over %d "
+                     "op%s; %d it cannot, over %s — every one a `count`, whose "
+                     "fold reads no t (see `diagnostics` above)"
+                     % (indent, len(supplied), "" if len(supplied) == 1 else "s",
+                        len({row["op"] for row in supplied}),
+                        "" if len({row["op"] for row in supplied}) == 1 else "s",
+                        len(blocked),
+                        ", ".join(sorted({str(row["op"]) for row in blocked}))
+                        or "(none)"))
     return lines
 
 
@@ -1158,7 +1787,7 @@ def report(state, origin, sessions, entities, records,
     summaries = [r for r in records if r["payload"].get("kind") == SUMMARY_KIND]
     declared = [r for r in records if r["payload"].get("kind") == INTENTION_KIND]
     lines.append("consolidated view — %s" % ", ".join(sorted(entities)))
-    lines.append("  derived by core/layers/l7_generation.py (Layer 7) from "
+    lines.append("  derived by core/layers/l8_self_description.py (Layer 8) from "
                  "%d stored session summaries and %d declared intentions"
                  % (len(summaries), len(declared)))
     lines.append("  %d derived events, %d / %d work units, "
@@ -1169,6 +1798,9 @@ def report(state, origin, sessions, entities, records,
     lines.append("  every answer below carries its §4.2 provenance tag — `recall` "
                  "held, `derive` regenerated, `+generated` composed — because from "
                  "Layer 7 an untagged answer scores 0 however correct it is")
+    lines.append("  and the store now describes ITSELF: §5 L8's census, its "
+                 "grounding cites and its scored silences, through the same three "
+                 "verbs and no new one (BOUNDARY-HIGH.md §5.2)")
     if refused is not None:
         lines.append("  TRUNCATED — the budget refused an event of store t=%d; "
                      "everything below covers only what was admitted." % refused[0])
@@ -1244,11 +1876,16 @@ def report(state, origin, sessions, entities, records,
 
     if entities:
         lines.extend(generation_lines(state, entities, seen=seen))
+        lines.extend(self_description_lines(state, entities, origin, seen=seen))
 
     if declared:
         lines.append("")
         lines.append("prospection — the promises this store is keeping")
         lines.extend(prospection_lines(state, records, origin, seen=seen))
+
+    if entities:
+        lines.extend(diagnostic_lines(state, entities, records, origin,
+                                      seen=seen))
 
     lines.append("")
     lines.append("what the budget did")
