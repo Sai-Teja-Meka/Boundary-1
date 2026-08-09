@@ -88,6 +88,7 @@ order has got to, never a claim that is quietly dropped.
 
 import hashlib
 import os
+import re
 import subprocess
 
 from _harness import PROJECT_ROOT, require, require_equal, skip
@@ -146,13 +147,38 @@ BINDING_RULINGS = ("R2", "R4", "R5", "R7", "R8")
 # R2's standing step orders every one of these after Stage A's arithmetic, and
 # Stage A has not run. Each is an inventory line, advanced when the order does.
 LAYER_8_9_ABSENT = (
-    "trials/ascension/l9",
     "trials/humility/l9",
     "trials/inheritance/l9",
     "trials/strain/l9",
     "trials/ops/l9",
     "trials/adapters/l9.py",
 )
+
+# Note added 2026-08-09 ([L8] [PULSE] post-L8 survey). THE INVENTORY GAINS A
+# CATEGORY IT COULD NOT EXPRESS, and the earlier tuples are left exactly as they
+# were rather than merged, so the record still says which step put each path
+# where. `trials/ascension/l9` moves OUT of the absence tuple above and into the
+# tuple below, because this PULSE deposited `trials/ascension/l9/PRE-READ.md` —
+# the fourth in the series the [L4], [L5] and [L6] PULSEs deposited at
+# ascension/l5 (in the log), ascension/l6/ and ascension/l7/.
+#
+# WHY THE ABSENCE ASSERTION DID NOT REACH IT, in its own words: it says "R2's
+# standing step orders TRIALS AND ENGINE after the attainability arithmetic",
+# and a pre-read is NEITHER. It binds nothing, names no corpus, applies no gate,
+# declares no constant, and leaves laws/t_rulings.py untouched. What the
+# inventory could not express is the category the file is in, and a category it
+# cannot express is one a session would have to either work around or delete.
+#
+# AND THE REPLACEMENT IS STRICTER THAN THE ABSENCE IT REPLACES, which is what
+# makes this an advance and not a relaxation: a bare absence asserted "no
+# Layer-9 work exists"; the check below asserts that the only Layer-9 artifact is
+# a document that binds nothing AND enumerates what that directory may not
+# contain — no t_*.py (so run.py walks it and finds nothing), no GATE_*/CEILING_*
+# constant, no ATTAINABILITY.md, no adapter, no engine. EVERY OTHER LAYER-9 PATH
+# STAYS ABSENT above, `core/layers/l9_*` stays swept, and the no-number property
+# of BOUNDARY-HIGH.md is untouched and green.
+LAYER_9_PRE_READ_DIR = "trials/ascension/l9"
+LAYER_9_PRE_READ_ALLOWED = ("PRE-READ.md",)
 
 # Note added 2026-08-08 ([L7] [ASCEND] layer-8 stage A). THE INVENTORY IS
 # ADVANCED BY EXACTLY ONE STEP, in the form this trial's own docstring asks for
@@ -438,6 +464,49 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "is advanced by a session that takes the next step, under a "
                 "dated note, rather than by one that quietly finds it stale"
                 % (rel,))
+
+    # The Layer-9 pre-read directory, held to what a pre-read may contain. See
+    # the dated note above LAYER_9_PRE_READ_DIR: this is stricter than the bare
+    # absence it replaced, because R2's concern is trials and engines and a
+    # finding document is neither — so what is asserted is that it stays one.
+    pre_read_dir = os.path.join(PROJECT_ROOT, *LAYER_9_PRE_READ_DIR.split("/"))
+    if os.path.exists(pre_read_dir):
+        entries = sorted(e for e in os.listdir(pre_read_dir)
+                         if not e.startswith(".") and e != "__pycache__")
+        for entry in entries:
+            require(entry in LAYER_9_PRE_READ_ALLOWED,
+                    "%s/%s exists. That directory holds a PULSE finding document "
+                    "and nothing else: R2's standing step orders every Layer-9 "
+                    "trial, ATTAINABILITY.md, adapter and engine AFTER a Layer-9 "
+                    "Stage A, and no Layer-9 Stage A has run. A pre-read binds "
+                    "nothing; anything else here would"
+                    % (LAYER_9_PRE_READ_DIR, entry))
+        for entry in entries:
+            require(not (entry.startswith("t_") and entry.endswith(".py")),
+                    "%s/%s is a trial — run.py walks for t_*.py and this "
+                    "directory must give it nothing to run"
+                    % (LAYER_9_PRE_READ_DIR, entry))
+            path = os.path.join(pre_read_dir, entry)
+            if os.path.isfile(path):
+                body = _read_bytes(path).decode("utf-8")
+                # The DECLARATION form and not the mention. This check's own
+                # first draft matched the bare token and went red on the
+                # pre-read's prose sentence saying it declares no constant,
+                # which is a false positive of the pattern and a true negative
+                # of the purpose — laws/t_rulings.py's completeness check
+                # governs NAMES a trial declares, and a document that names the
+                # discipline it is under is doing the opposite of smuggling one.
+                # Corrected to the assignment form, which still bites inside a
+                # fenced code block, and recorded rather than quietly widened.
+                smuggled = re.findall(r"(?m)^\s*((?:GATE|CEILING)_\w*)\s*=",
+                                      body)
+                require(not smuggled,
+                        "%s/%s declares %s. A pre-read declares no constant: "
+                        "laws/t_rulings.py's registry is what governs a gate "
+                        "constant, and no Layer-9 number exists to register — "
+                        "BOUNDARY-HIGH.md §2.4 clause 2 puts each at Layer 9's "
+                        "own Stage A"
+                        % (LAYER_9_PRE_READ_DIR, entry, ", ".join(smuggled)))
     layers_dir = os.path.join(PROJECT_ROOT, "core", "layers")
     for fname in sorted(os.listdir(layers_dir)):
         # Note added 2026-08-09 ([L7] [ASCEND] layer-8 stages C+D+E). `l8_` is

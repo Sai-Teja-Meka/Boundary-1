@@ -374,6 +374,36 @@ been written. Six rulings already bind it sight-unseen.
 > gate binds, and the seven claimed layers are unaffected.** Recorded under `R6`
 > clause 3; no historical line rewritten, and this note adds no row.
 
+> **Note added 2026-08-09 (`[L8] [PULSE]`).** *"**The two layers still have no
+> thresholds at all**"* is where the note above stops holding, and it is the only
+> sentence in it that moves. `BOUNDARY-RULINGS.md R9` (2026-08-08) **ratified six
+> of Layer 8's seven threshold cells and REFUSED the seventh**, and Layer 8 was
+> then **claimed** (`BOUNDARY.log` line 54), so **eight of nine layers are built
+> and certified** and the paragraph above this appendix — *"Two layers are unbuilt
+> and have NO thresholds at all"* — and the front matter's *"Seven of the nine"*
+> are stale in the same direction and for the same reason. `BOUNDARY-HIGH.md`
+> declares no number still: the six live in `BOUNDARY-RULINGS.md` and in
+> `trials/laws/t_rulings.py`'s registry, where every other gate constant in this
+> project lives, and they are **the first rows in that registry whose whole
+> authority is a ruling** — `§5` states no Layer-8 threshold, so a row citing a
+> `§5` clause would be citing a clause that does not exist.
+>
+> **`L9` is unchanged and still has no thresholds at all.** `R9` clause 7 records
+> in its own text that it does not reach Layer 9, and `BOUNDARY-HIGH.md §2.4`
+> clause 2 puts each of its five deferred cells at Layer 9's own Stage A.
+>
+> **Why a `PULSE` is writing in a `PACKAGE`'s file, stated rather than assumed.**
+> The `L8` scorecard row still reads `unspecified` and the `L8` tier is not
+> published here; both belong to the `PACKAGE` move that owns this document, and
+> this note adds no row and no number rather than publishing one a
+> docs-are-checked trial has not been written against. What move-ownership does
+> not license is a **public file carrying a false sentence across an arc**, and
+> the owning `PACKAGE` is at least a move away — so the correction is sanctioned
+> for this session and the sanction is on the record in `BOUNDARY.log`. Recorded
+> under `R6` clause 3: no historical line is rewritten, every superseded sentence
+> stands exactly as written, and `trials/ops/packaging/t_scorecard.py`'s
+> assertions on those sentences are unchanged and green.
+
 **Ordering is a design commitment, not a finding.** That memory capability is
 ladder-shaped is asserted by this constitution and is established by nothing
 here. An architecture reaching Layer 5 without Layer 3 would not be caught by
