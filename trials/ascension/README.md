@@ -679,3 +679,56 @@ Layers 1–2 predate it and are not retroactively invalidated by it.
   `PRE-READ.md` and nothing else (no `t_*.py`, no `ATTAINABILITY.md`, no adapter,
   no engine, no gate constant), while every other Layer-9 path stays absent and
   `core/layers/l9_*` stays swept.
+
+## `l9/` — Layer 9 (Birth), STAGE A
+
+`ATTAINABILITY.md` + `t_attainability.py` + `RULING-R10-DRAFT.md`, beside the
+`PRE-READ.md` the `[L8] [PULSE]` deposited and which this stage does **not**
+edit — a Stage A supersedes a pre-read's regime and never its document, because
+the pre-read is what the arithmetic is scored against (`§7`, misses included).
+**NO GATE BINDS**: `BOUNDARY-HIGH.md §2.3` defers all five Layer-9 thresholds,
+`§2.4` clause 2 puts each at this Stage A, `R9` clause 7 records that a Layer-8
+ruling does not reach them, and `R2` obligation 4 puts the authority in the
+entry a human appends. Not one module-level `GATE_*` / `CEILING_*` name exists
+here, in `trials/ops/l9/`, or in `_l9tasks.py` / `_l9derive.py` / `_l9build.py`,
+and `t_attainability.py` asserts it of all five.
+
+**The artifact** is `corpora/l9birth`, the second triple and the first whose
+third member SPLITS: a frozen stream (seed 12027, 2 400 events in six declared
+epochs), two frozen declared tables in the same canonical object — the **fuel
+population** (six cumulative prefixes, each with `budget_cap = raw_cells // 3`)
+and the **successor specification** (eight fields, three exhibited
+behaviourally and five structurally) — a frozen **derivation**
+(`trials/_l9derive.py`, hashed) and a frozen **conformance harness**
+(`trials/_l9build.py`, not hashed, because what it produces is a machine).
+
+**All five cells are measured and none is refused** — the first Stage A in four
+that can say so. The witness (class E, reading the emitter's snapshot bytes and
+nothing else) attains conformance 1000 of 24, emission groundedness 1000 of 48,
+tagging 1000, lineage 1000, `B` 1000 with `refused = 0`, and capability 6 of 6;
+`make_engine(8)` **measured** reaches 0 on every one, because *the verb is not
+the vocabulary* and an `emit` op it does not support is a scored abstention
+(`§7.3`). The predicted **HARDCODED CHILD** clears conformance at 1000 exactly
+as `PRE-READ §7.1` said it would and is killed by emission groundedness **by
+construction**: the artifact carries a theorem — the six derived specifications
+are pairwise distinct on a declared varying core — which bounds any
+fuel-independent emitter at 583 by arithmetic, and it measures 479. The
+**DISLOYAL SUCCESSOR** (conforms perfectly, misdescribes what it built) is the
+other half of the artifact's binding and the strongest baseline at 625; the
+**FLATTERER**'s L9 form (right about the world, wrong about the state) is 417.
+
+**Three inherited questions are answered from measurement.** The `lost_kind`
+divergence is reached on a frozen artifact for the first time (0/3/6/9/12/15
+intentions, byte-exact through `read(t)` and reported lost by the census), the
+artifact **declares its reading**, and the rival reading's 562 is the measured
+price of the declaration. *"From the self-model alone"* is satisfied by a
+**VIEW**: `PRE-READ §7.3`'s own refuting condition was tested and does not hold
+— a materialized specification goes stale on the very next write (`reach`
+1 388 → 1 386). And the frozen Layer-8 machinery marks a re-ingested **emission**
+not at all, which is `R9` clause 5's measurement one layer on and what forces
+the draft's emission half.
+
+The one finding nobody predicted: **the gate is one clause wide.** Four of the
+five cells are identities a correct Layer-1 engine attains for free, so the
+entire discriminating burden rests on emission groundedness — where Layer 8 had
+six clauses sharing it.
