@@ -35,7 +35,7 @@ from core.serialize import decode, encode
 from core.layers import l2_recall as ledger
 from core.layers import l5_prospection as l5
 from core.layers import l6_meta_memory as l6
-from core.layers import l7_generation as l7
+from core.layers import l8_self_description as l8
 from shell.dogfood import cli, consolidate as co
 from shell.dogfood import event as ev
 from shell.dogfood import store as st
@@ -123,14 +123,27 @@ def trial_the_derived_replay_carries_layer_6s_zero_state_identity_forward():
     STRICTLY STRONGER statement than the original: it pins Layer 6's zero state
     and Layer 7's zero cost at once. `t_generation.py` owns the Layer-7 half on
     its own terms; this file keeps the Layer-6 one, which is its subject.
+
+    **Note added 2026-08-09 (`[L8] [DOGFOOD]`).** The replay moved again, to
+    `l8_self_description`, and the same advance is made a second time rather than
+    the trial relaxed: `L8State` adds exactly one field — the self-description
+    ledger, keyed by `t` — and it is EMPTY on this store because nothing derived
+    is ever written back, so the comparison now strips TWO empty branches and
+    pins three zero-states at once. Each has a different cause and the trial says
+    so: Layer 6 added no field because `§5.1 L6` said so, Layer 7 added one this
+    reading gives nothing to record, and Layer 8 adds one this shell's own
+    `[L4]` refusal keeps empty. `t_self_description.py` owns the Layer-8 half.
     """
     records = _records()
-    seven, origin, _s, entities, refused = co.derive(records)
+    eight, origin, _s, entities, refused = co.derive(records)
     require(refused is None, "the default cap must admit the whole stream")
-    require_equal(seven.layer_cap, l7.LAYER, "the derived replay must be Layer 7")
-    require_equal(seven.lineage, {},
+    require_equal(eight.layer_cap, l8.LAYER, "the derived replay must be Layer 8")
+    require_equal(eight.lineage, {},
                   "this reading emits no `profile`, so the ledger has nothing to "
                   "record and Layer 7 costs this store nothing (README-l7 §0)")
+    require_equal(eight.described, (),
+                  "nothing derived is written back, so no self-description is "
+                  "ever re-ingested and Layer 8 costs this store nothing too")
 
     five = l5.make_engine(l5.LAYER, budget_cap=co.DERIVED_BUDGET)
     for record in records:
@@ -138,30 +151,35 @@ def trial_the_derived_replay_carries_layer_6s_zero_state_identity_forward():
             five, t = l5.write(five, derived)
             require(t is not None, "the Layer-5 control replay must not refuse")
 
-    body7 = decode(l7.snapshot(seven))["body"]
+    body8 = decode(l8.snapshot(eight))["body"]
     body5 = decode(l5.snapshot(five))["body"]
-    require_equal(body7["layer_cap"], 7, "the Layer-7 body records its own cap")
+    require_equal(body8["layer_cap"], 8, "the Layer-8 body records its own cap")
     require_equal(body5["layer_cap"], 5, "the Layer-5 body records its own cap")
-    require_equal(body7.pop("lineage"), [],
-                  "the serialized ledger must be empty")
-    body7["layer_cap"] = body5["layer_cap"]
-    require_equal(encode(body7), encode(body5),
+    require_equal(body8.pop("lineage"), [],
+                  "the serialized lineage ledger must be empty")
+    require_equal(body8.pop("described"), [],
+                  "the serialized self-description ledger must be empty")
+    body8["layer_cap"] = body5["layer_cap"]
+    require_equal(encode(body8), encode(body5),
                   "the shell's derived state must hold EXACTLY what the Layer-5 "
-                  "replay held — `L6State` adds no field (README-l6 §0) and "
-                  "Layer 7's one field is empty on this fuel (README-l7 §0), so "
-                  "a confidence model that cost a cell would be visible here")
+                  "replay held — `L6State` adds no field (README-l6 §0), "
+                  "Layer 7's one field is empty on this fuel (README-l7 §0) and "
+                  "Layer 8's is too (README-l8 §0.2), so a confidence model, a "
+                  "lineage entry or a self-model that cost a cell would be "
+                  "visible here")
 
     entity = entities["trial-project"]
     for key in co.ASSERTED_KEYS:
-        a7 = l7.query(seven, {"op": "current", "entity": entity, "key": key})
+        a8 = l8.query(eight, {"op": "current", "entity": entity, "key": key})
         a5 = l5.query(five, {"op": "current", "entity": entity, "key": key})
-        require_equal(a7["status"], a5["status"], "status moved at key %r" % key)
-        require_equal(encode(a7["value"]), encode(a5["value"]),
-                      "the ANSWER moved at key %r — Layer 6 attaches a number and "
-                      "Layer 7 a tag; neither answers differently (README-l6 "
-                      "§1.1, README-l7 §1.2)" % key)
-        _permille(a7["confidence"], "current(%s)" % key)
-    require_equal(co.current_fact(seven, entity, "layer", origin)[2], l6.CERTAIN,
+        require_equal(a8["status"], a5["status"], "status moved at key %r" % key)
+        require_equal(encode(a8["value"]), encode(a5["value"]),
+                      "the ANSWER moved at key %r — Layer 6 attaches a number, "
+                      "Layer 7 a tag and Layer 8 a class of question; none of the "
+                      "three answers an OLD question differently (README-l6 "
+                      "§1.1, README-l7 §1.2, README-l8 §3)" % key)
+        _permille(a8["confidence"], "current(%s)" % key)
+    require_equal(co.current_fact(eight, entity, "layer", origin)[2], l6.CERTAIN,
                   "a key that admits updates is answered by its latest "
                   "assertion, and the engine has proved that")
 

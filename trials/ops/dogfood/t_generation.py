@@ -42,6 +42,7 @@ from core.serialize import decode, encode
 from core.layers import l2_recall as ledger
 from core.layers import l6_meta_memory as l6
 from core.layers import l7_generation as l7
+from core.layers import l8_self_description as l8
 from shell.dogfood import consolidate as co
 from shell.dogfood import event as ev
 from shell.dogfood import store as st
@@ -81,7 +82,7 @@ def _rendered():
 
 # ---- 1. the upgrade is zero-cost on this store's fuel ------------------------
 
-def trial_the_derived_replay_is_layer_7_and_costs_this_reading_nothing():
+def trial_the_derived_replay_costs_layers_7_and_8_nothing_on_this_fuel():
     """`README-l7 §0`'s negative, on this project's own fuel.
 
     Layer 7 adds exactly one field — the lineage ledger, written by `ingest`
@@ -96,15 +97,28 @@ def trial_the_derived_replay_is_layer_7_and_costs_this_reading_nothing():
     room with a pending set and a fired ledger `README-l5 §0.1` puts outside
     every eviction phase on purpose, which is what makes this an identity worth
     asserting rather than an observation worth recording.
+
+    **Note added 2026-08-09 (`[L8] [DOGFOOD]`).** The shell's replay moved on to
+    `l8_self_description`, so the trial is ADVANCED rather than relaxed, in the
+    shape `[L7]` used on `t_calibration.py`: the Layer-7 negative is now asserted
+    THROUGH the layer above it, and the assertion is strictly stronger for it.
+    `L8State` adds one field — the self-description ledger, keyed by `t` — and it
+    is empty here because nothing derived is ever written back, so the derived
+    body differs from the Layer-6 body in exactly THREE branches and two of them
+    are empty ledgers. The name loses its layer number because the claim no
+    longer belongs to one.
     """
     records = _records()
-    seven, _origin, _s, entities, refused = co.derive(records)
+    eight, _origin, _s, entities, refused = co.derive(records)
     require(refused is None, "the default cap must admit the whole stream")
-    require_equal(seven.layer_cap, l7.LAYER, "the derived replay must be Layer 7")
-    require_equal(seven.lineage, {},
+    require_equal(eight.layer_cap, l8.LAYER, "the derived replay must be Layer 8")
+    require_equal(eight.lineage, {},
                   "this reading emits no `profile`, so the ledger has nothing to "
                   "record — a non-empty ledger here would mean the engine "
                   "recognised one of its own compositions in session prose")
+    require_equal(eight.described, (),
+                  "and no self-description is ever re-ingested, because nothing "
+                  "derived is written back to this store (README-l8 §0.2)")
 
     six = l6.make_engine(l6.LAYER, budget_cap=co.DERIVED_BUDGET)
     for record in records:
@@ -112,23 +126,25 @@ def trial_the_derived_replay_is_layer_7_and_costs_this_reading_nothing():
             six, t = l6.write(six, derived)
             require(t is not None, "the Layer-6 control replay must not refuse")
 
-    require_equal(seven.occupancy, six.occupancy,
-                  "the Layer-7 replay of this store must occupy exactly what the "
+    require_equal(eight.occupancy, six.occupancy,
+                  "the Layer-8 replay of this store must occupy exactly what the "
                   "Layer-6 replay occupied — README-l7 §0's `where there is "
-                  "nothing to record it costs nothing`, and the 2 cells an entry "
-                  "costs would be visible here")
+                  "nothing to record it costs nothing`, and the 2 cells a lineage "
+                  "entry costs or the 1 cell a described entry costs would be "
+                  "visible here")
 
-    body7 = decode(l7.snapshot(seven))["body"]
+    body8 = decode(l8.snapshot(eight))["body"]
     body6 = decode(l6.snapshot(six))["body"]
-    require_equal(body7["lineage"], [], "the serialized ledger must be empty too")
-    require_equal(body7["layer_cap"], 7, "the Layer-7 body records its own cap")
+    require_equal(body8["lineage"], [], "the serialized ledger must be empty too")
+    require_equal(body8["described"], [], "and so must the Layer-8 one")
+    require_equal(body8["layer_cap"], 8, "the Layer-8 body records its own cap")
     require_equal(body6["layer_cap"], 6, "the Layer-6 body records its own cap")
-    differing = sorted(k for k in set(body7) | set(body6)
-                       if encode(body7.get(k)) != encode(body6.get(k)))
-    require_equal(differing, ["layer_cap", "lineage"],
-                  "a Layer-7 replay of this store must hold EXACTLY what the "
-                  "Layer-6 replay held apart from the cap it records and an empty "
-                  "ledger; these branches differ: %s" % differing)
+    differing = sorted(k for k in set(body8) | set(body6)
+                       if encode(body8.get(k)) != encode(body6.get(k)))
+    require_equal(differing, ["described", "layer_cap", "lineage"],
+                  "a Layer-8 replay of this store must hold EXACTLY what the "
+                  "Layer-6 replay held apart from the cap it records and two "
+                  "empty ledgers; these branches differ: %s" % differing)
 
 
 # ---- 2. every rendered answer carries a tag ---------------------------------

@@ -14,7 +14,7 @@ python3 -m shell.dogfood remember --json -        # a summary as JSON on stdin
 python3 -m shell.dogfood recall graphiti bitemporal
 python3 -m shell.dogfood intend --when-kind attr --when-key layer --when-val-ge 6 \
     --about trials/adapters/INTERFACE.md --surface "…"   # a promise
-python3 -m shell.dogfood consolidate              # the Layer-7 derived view
+python3 -m shell.dogfood consolidate              # the Layer-8 derived view
 python3 -m shell.dogfood consolidate --budget 8000 --cue "graphiti bitemporal"
 python3 -m shell.dogfood status
 ```
@@ -23,7 +23,10 @@ python3 -m shell.dogfood status
 `remember` is `ingest`, `recall` and `consolidate` are `query`, and the state
 file is `snapshot`. `intend` writes an event like `remember` does. Layer 6 adds
 no verb here for the same reason it adds no field to the state — what it adds is
-a number on an answer that already existed.
+a number on an answer that already existed. Layer 8 adds none either, and this
+time it is **ratified** rather than merely observed: `BOUNDARY-HIGH.md §5.2`
+rules introspection a `query` op for the fourth time by the argument `R6`
+clause 2 took for `intend` and `R8` clause 2 for `generate`.
 
 Exit codes: `0` success — **including an abstention**, which is a correct answer
 (§3.0); `1` usage/schema error; `2` the state file failed its integrity check;
@@ -567,6 +570,129 @@ into a kind, and that is what it does. `forgetting`, by contrast, carries a vali
 it is reported as a count and a list of ops rather than as a claim about the
 engine.
 
+## self-description — what the store says about itself (`[L8] [DOGFOOD]`)
+
+`remember` writes, `recall` finds, `consolidate` sums up, `intend` waits, Layer 6
+says how sure the store is and Layer 7 says where the answer came from. Every one
+of those takes the state as its **medium** and returns a fact about the
+**stream**. Layer 8 is the first whose **subject** is the state itself, and the
+derived replay moves to `core/layers/l8_self_description.py`.
+
+**Still three verbs, and the fourth ratification of the same argument.** `§7.1`
+declares three operations, `§1.1` says events are the only fuel, and
+`BOUNDARY-HIGH.md §5.2` rules that whatever Layer 8 asks it asks through
+`query`. So the census is a `query` op exactly as `generate` and `fired` are, and
+`trials/adapters/INTERFACE.md` stays true.
+
+**Zero-cost a third time, and the cause is this shell's own.** `L8State` adds one
+field — a ledger, keyed by `t`, of the self-descriptions the **caller** wrote
+back, which is the only shape available because `§7.1` makes `query` pure and an
+engine cannot record what it *answered* (`README-l8 §0.2`). This shell has never
+written a derivation back — the `[L4]` refusal, made against the `mem0` defect the
+autopsy names — so no census answer is ever re-ingested and the ledger is empty.
+The three zero-states now have three different causes and the trials assert each:
+Layer 6 added no field because `§5.1 L6` said so, Layer 7 added one this reading
+gives nothing to record, and Layer 8 adds one **this shell's own refusal keeps
+empty**.
+
+### The census, its cites, and its silences
+
+A new `self-description` section asks a **declared class** of
+`{"op":"census","of":…}` questions — the twelve subjects
+`core/layers/README-l8.md §1.1` names, over this reading's own vocabulary *and*
+over vocabulary it deliberately does not have. Each row prints one of two things:
+
+* a **grounded claim with its grounding cites** — the value, the tag
+  `aggregate+generated` (`R9` clause 4's reading (B) for the channel, clause 5's
+  item-lineage beside it), and how many store `t` the fold cited;
+* a **scored abstention** — `§3.0` pays a correct abstention exactly what it pays
+  a correct answer, so a silence is the capability working and is printed as a
+  row. The class asks about `part` and `profile`, about `origin`, about weights
+  this reading cannot produce and an entity id it never mints, for the reason the
+  `[L6]` census asked about `origin`: a census that asked only about its own
+  vocabulary could never see the state be silent.
+
+**The mandatory measurement is a negative, and it is the third of its kind.**
+`README-l8 §1.2`'s middle branch — the record only *bounds* the answer, so the
+engine abstains rather than guess about itself — is the one place a
+self-description can be wrong for being confident, and it needs a weight alphabet
+with three members. `grammar_weight` reads a payload's `importance` field and
+defaults to 1; **this reading emits none**, so the alphabet this store recovers
+from itself is a singleton, `x = count` is uniquely solvable at every cap, and
+**not one abstention on this fuel is the forcing region**. The shell narrows and
+never widens: no key is set-once (`[L6]`), the reading cannot compose (`[L7]`),
+the record cannot be underdetermined (`[L8]`). `t_self_description.py` exhibits
+the other direction on a fixture whose alphabet *does* have three members — the
+same surface abstains, and answers again when the record admits one composition.
+
+**And a finding nobody went looking for.** `lost_kind` reports the three fired
+`reminder` events LOST while `read(t)` returns each byte-exact: `reachable` spans
+the row tiers, `verbatim` and the interval table and never the prospection tiers,
+which regenerate a firing from the fired ledger. Nothing is wrong and no gate
+moves — `corpora/l8describe` carries no `intend` payload, so the two sets coincide
+there by construction — and it is exactly `R9` clause 6's *(artifact, engine, cap)
+triple* arriving on a triple nobody chose, which is what this store is for.
+
+### `iid 3`'s shell half: reading (B) on the diagnostics
+
+The promise armed at `[L7] [DOGFOOD]` and fired on this session's own `[L8]`
+write asked for one thing: at Layer 8 the untagged class and the layer's own
+subject are the same class, and `§4.2.2` has no exception for a diagnostic. `R9`
+clause 4 answered the half a ruling could — reading (B) is **available** to all
+six and **ordered for none** — and the engine tags the class `§5 L8` makes its
+subject and no more. The shell takes the other half for the answers **it**
+renders, and `DIAGNOSTIC_MATERIAL` in `consolidate.py` declares, per op, which
+`t`s that op's fold reads:
+
+| op | reading (B) | grounded in |
+|---|---|---|
+| `consolidation` | `aggregate` | the reachable set — the interval table and the row tiers |
+| `profile` | `aggregate` | that entity's reachable events |
+| `prospection` | `aggregate` | each intention's own `t0` and each firing's `t` |
+| `calibration` | `absent` | empty, and a **justified negative**: no set-once chain exists |
+| `lineage` | `absent` | empty, and a justified negative: the ledger holds no generated item |
+| `count` | **BLOCKED** | its fold reads no `t` at all |
+
+**Five of six, against the `[L7]` zero.** Two disciplines keep that from being a
+laundering: the tag is marked `(B)` wherever it appears and the engine's own
+column still reads `UNTAGGED`, and every supplied tag is checked against the
+**frozen** `laws/t_provenance_schema.py` — no schema form is minted (`§9.2`).
+
+**`count` is a row and not an omission.** It answers off `§5 L4`'s per-kind
+counter, which is never decremented, so its fold reads no logical time: the
+warrant is a number the state kept the **size** of and not the **members** of.
+Reading (B) therefore yields an empty support, and `§4.2.3` admits an empty
+support only for `absent` — the identification `R9` clause 4 examined and
+*declined* for a fold's answer. The row carries the measurement rather than the
+quotation: per kind, what the counter says, what the reachable fold can still
+ground, and the shortfall, which `--budget` moves.
+
+> **The finding, for a future ruling and not a claim about a gate.** The blocker
+> is a **class** and not an op: reading (B) serves exactly the diagnostics whose
+> fold is over `t`-keyed state, and `§4.1`'s budget is precisely what turns
+> `t`-keyed evidence into a summary — the per-kind counter (L4), the aggregated
+> forgetting record (L3), the per-entity rung (L7). `lineage` is served here only
+> because its ledger is empty; a store that composed would meet the same wall
+> keyed by entity. `§4.2.3` has two bearers, an enumeration and `absent`'s
+> emptiness, and none for a warrant whose size is known and whose members are
+> gone. Three things would unblock it and this shell rules none: (i) identifying
+> a counter's answer with `absent`; (ii) citing the groundable subset with the
+> shortfall declared beside it, in `R8` clause 5(a)'s own shape; (iii) a schema
+> form for a predicate warrant — which `§9.2` forbids and `README-l7 §5` calls an
+> amendment wearing a fix's clothes. Named and refused here so a later session
+> inherits the choice rather than the discovery.
+
+### A fifth warrant, and the first `‰` this surface ever earned
+
+The certainty census gains `earned:state-determines`. A census answer carries
+`generated` lineage exactly as a composed item does, and its `1000‰` means
+something else entirely: **the engine answers only where its own state determines
+the answer, and deciding that is the same computation as deciding whether to
+answer at all** (`README-l8 §1.4`). Filing it under `README-l6 §4`'s residual
+would understate the engine, so it is not. It does **not** close that residual and
+`README-l8 §4.3` says why: it is a statement about the census class and no
+evidence either way about a generated item. `measured` is still **0**.
+
 ## Backfill
 
 `python3 -m shell.dogfood.backfill` parses `BOUNDARY.log` into one summary per
@@ -598,7 +724,7 @@ store is committed with the move it records.
 |------|------------|
 | `event.py`    | the session-summary schema, the tokenizer, the cue surface |
 | `store.py`    | the budget, the state-file location, load/save, corruption |
-| `consolidate.py` | the declared reading of a session into `attr` assertions, the Layer-7 replay, the confidence census, the provenance / generation / certainty censuses, the derived-view report |
+| `consolidate.py` | the declared reading of a session into `attr` assertions, the Layer-8 replay, the confidence census, the provenance / generation / certainty censuses, the self-description census and reading (B) on the diagnostics, the derived-view report |
 | `intend.py`   | the declared condition vocabulary, the promise's schema, guardedness |
 | `cli.py`      | `remember` / `recall` / `intend` / `consolidate` / `status`, and all rendering |
 | `backfill.py` | `BOUNDARY.log` → session summaries (writes nothing) |
@@ -631,5 +757,14 @@ zero with the reading's inability to compose asserted as a property of the
 reading, a fixture on which the same surface **does** compose and tags the item
 `generated`, the four warrants classified against the engine's own
 `confidence_for`, and the committed store's measured finding that not one `‰` it
-prints is `measured`. Shell code is testable; it is only `core/` that must stay
-pure.
+prints is `measured`; `t_self_description.py` covers the `[L8]` self-description
+surface — the third zero-state and its own cause, a reading-(B) tag on every
+census answer checked against the **frozen** `§4.2` validator, the citing
+sandwich `touched ⊆ support ⊆ reachable` checked from outside the engine, the
+declared class's abstentions kept as rows, the singleton weight alphabet asserted
+as a property of the reading with the forcing region exhibited on a fixture that
+*does* have three weights, `iid 3`'s five-of-six with `count` blocked and its
+shortfall measured at two caps, the `earned` warrant applied to a
+self-description and to nothing else, and the committed store's own census beside
+a prospective ledger that has now closed three times. Shell code is testable; it
+is only `core/` that must stay pure.
