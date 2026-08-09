@@ -165,3 +165,40 @@ sessions ~5k, murk ~10k, l3stream / l3streamb ~10k each):
   fact about this engine and **not gated**: `R8` clause 5(a) demands *ingested*,
   and the support-recoverability rate is reported and binds nothing, so this file
   declares no `§5` constant and says why.
+
+- `l8/t_self_description_strain.py` — self-description under strain, on
+  `corpora/l8describe` and on fixtures whose weight alphabet the trial controls.
+  **Groundedness BINDS to the evidence, in both directions**: on a stream with a
+  two-member alphabet the forgetting record's `(count, mass)` system is uniquely
+  solvable and the engine ANSWERS — correctly, checked against the fixture's own
+  stream — and adding a third weight makes the identical question
+  underdetermined and the same engine ABSTAINS, which is
+  `humility/l4/IMPOSSIBILITY.md §3`'s pigeonhole asked from the inside. The teeth
+  are the **flatterer** (`trials/_l8fixtures.py`, a trial fixture and never
+  engine code), measured on an ENGINE at `coverage` 514 / `F_core` 696 /
+  `groundedness` **514** against the engine's 514 / 711 / **1000** — within 15
+  permille on fidelity and separated by groundedness alone, which is
+  `ATTAINABILITY.md §4.2`'s kill reproduced. **PERSISTENCE in its Layer-8 form**:
+  a description that will not stop being true — the state moves, the census moves
+  with it, the stale stored claim stays byte-exact and is never the answer, and
+  the `StaleReader` policy tells the confident lie with a schema-valid tag. And
+  the finding nobody went looking for, `FIELD.md`'s *observation perturbs the
+  observed* arriving as an ENGINE property: writing a description down changes
+  the thing described, so `reach` moves by exactly the one event the caller
+  wrote. Plus determinism through describing, and the round trip with the ledger
+  inside it.
+
+- `l8/t_self_model_seam.py` — the two seams `BOUNDARY-HIGH.md §5` reserved and
+  `R9` clauses 4 and 5 settled, asserted as settled on an engine. **`§4.2` for
+  support that is a fact about STATE**: every self-description tagged `aggregate`
+  under the FROZEN `laws/t_provenance_schema.py`, its support inside the
+  artifact-bound sandwich `touched ⊆ support ⊆ reachable`, the empty ledger
+  taking `§4.2.3`'s single `absent` bearer where it actually fits, and the decoy
+  `{"support": [0,1,2]}` the schema ACCEPTS caught by the artifact rule alone
+  (`R8` clause 5(b)). **`promotion = 0` reaching an engine's own self-model**:
+  the three-rung re-description ladder, scored at EVERY rung — promoted `0/0/0`
+  where the `LedgerBlind` reference policy (which ingests through the adapter
+  unchanged, so the ledger IS written, and refuses only to READ it) promotes
+  `38/51/50`. Re-ingestion is the CALLER's act, which is what makes it
+  suggestibility in the catalogue's literal sense, exactly as `strain/l7`'s three
+  generations are.

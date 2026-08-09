@@ -149,9 +149,9 @@ LAYER_8_9_ABSENT = (
     "trials/ascension/l9",
     "trials/humility/l9",
     "trials/inheritance/l9",
-    "trials/strain/l8", "trials/strain/l9",
+    "trials/strain/l9",
     "trials/ops/l9",
-    "trials/adapters/l8.py", "trials/adapters/l9.py",
+    "trials/adapters/l9.py",
 )
 
 # Note added 2026-08-08 ([L7] [ASCEND] layer-8 stage A). THE INVENTORY IS
@@ -188,6 +188,28 @@ LAYER_8_9_PRESENT_SINCE_STAGE_A = (
 # says in its own text is not this document.
 LAYER_8_PRESENT_SINCE_STAGE_B = (
     "trials/humility/l8", "trials/inheritance/l8",
+)
+
+# Note added 2026-08-09 ([L7] [ASCEND] layer-8 stages C+D+E). THE INVENTORY IS
+# ADVANCED BY ITS LAST STEP FOR THIS LAYER, and the two earlier tuples are left
+# exactly as they were rather than merged, so the record still says WHICH step
+# put each path there. BOUNDARY-HIGH.md §6.1's Stage-C/D rows authorize exactly
+# these two — the ENGINE and its adapter at Stage C, and §6's strain class at
+# Stage D — and the ENGINE FILE moves with them, which is why the core/layers
+# sweep below now forbids `l9_` alone. Everything Layer 9 is STAYS ABSENT: its
+# ascension, humility, inheritance, ops and strain directories, its adapter and
+# its engine, because R9 clause 7 records in its own text that a Layer-8 ruling
+# does not reach that layer and BOUNDARY-HIGH.md §2.4 clause 2 puts each of its
+# five deferred cells at its own Stage A.
+#
+# THE NO-NUMBER PROPERTY IS UNCHANGED AND IS THE POINT: every threshold cell of
+# BOUNDARY-HIGH.md still reads the deferral token and carries no digit, on the
+# session that CLAIMED the layer those cells defer. The six Layer-8 numbers cite
+# R9, which is where §6.2 puts every deferred number and says in its own text is
+# not this document.
+LAYER_8_PRESENT_SINCE_STAGE_C = (
+    "trials/strain/l8", "trials/adapters/l8.py",
+    "core/layers/l8_self_description.py",
 )
 
 
@@ -391,6 +413,13 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "executed at [L7] [ASCEND] layer-8 stage B, after the ruling "
                 "R9 that §6.2 sends every deferred number to, and this "
                 "inventory records it" % (rel,))
+    for rel in LAYER_8_PRESENT_SINCE_STAGE_C:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s does not exist. BOUNDARY-HIGH.md §6.1's Stage-C and Stage-D "
+                "rows were executed at [L8] [ASCEND] and this inventory records "
+                "it; a path that disappeared is a claimed layer being undone, "
+                "which is not something a later session may do quietly" % (rel,))
     impossibility = os.path.join(PROJECT_ROOT, "trials", "humility", "l8",
                                  "IMPOSSIBILITY.md")
     require(os.path.exists(impossibility),
@@ -411,10 +440,15 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 % (rel,))
     layers_dir = os.path.join(PROJECT_ROOT, "core", "layers")
     for fname in sorted(os.listdir(layers_dir)):
-        require(not (fname.startswith("l8_") or fname.startswith("l9_")),
-                "core/layers/%s exists — a Layer-8 or Layer-9 engine before its "
-                "gate has an attainability arithmetic, which is the ordering R2 "
-                "exists to forbid" % (fname,))
+        # Note added 2026-08-09 ([L7] [ASCEND] layer-8 stages C+D+E). `l8_` is
+        # no longer swept: the Layer-8 engine exists, and it exists in R2's own
+        # order — Stage A's arithmetic, then R9, then the batteries, then the
+        # engine. `l9_` is still swept, and stays swept until Layer 9's own
+        # Stage A has run and its own ruling has been appended (R9 clause 7).
+        require(not fname.startswith("l9_"),
+                "core/layers/%s exists — a Layer-9 engine before its gate has an "
+                "attainability arithmetic, which is the ordering R2 exists to "
+                "forbid" % (fname,))
 
     registry = _read_bytes(RULINGS_REGISTRY).decode("utf-8")
     require(SPEC_NAME not in registry,

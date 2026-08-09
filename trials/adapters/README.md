@@ -144,3 +144,30 @@ does not know whose engine it is holding.
 > see a key they were not written against. A foreign adapter that decorated every
 > Answer would still be lawful here; it would simply be carrying a claim nothing
 > asks it for.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-8 Stages C+D+E).** The portable
+> list gains **no new field** and one **conjunction**, which is a consequence of
+> `R9` clauses 4 and 5 rather than an addition to `§7.2`: a **self-descriptive
+> Answer carries BOTH** a `§4.2` tag under reading (B) — `kind` `aggregate` (or
+> `absent` on a justified negative), `support` the `t`s the fold read, `t_asof`
+> the state's own clock — **and** `lineage == "generated"`, because a
+> self-description is composed content ABOUT the store and `§5 L7`'s
+> `promotion = 0` reaches it. The two claims are orthogonal: one says how the
+> answer reached the caller, the other what the item is, and an Answer carrying
+> only one of them is not a low score but an engine that has answered a Layer-8
+> query without saying what it answered with.
+>
+> Three things a foreign engine should read together with it. **Introspection is
+> a `query` op** and not a fourth verb (`BOUNDARY-HIGH.md §5.2`, ratified — the
+> fourth time by the same argument after `intend` and `generate`), so
+> `INTERFACE.md`'s three doors are unchanged and this document still adds no
+> verb. **`§4.2.2` prices an untagged self-description at 0 however correct it
+> is**, and `BOUNDARY-HIGH.md §5.1` rules that no Layer-8 gate may be cleared
+> that way — so where a Layer-7 Answer's absent `lineage` is a lawful claim
+> nobody made, an absent `provenance` on a Layer-8 answer is a clause failed.
+> And **capping is a construction-time restriction, checked here at its sharpest
+> edge**: `make_engine(7)` must answer **no** census query at all, because an
+> introspective op leaking through the cap would measure a Layer-8 engine's own
+> machinery against a Layer-7 ceiling — the one break `humility/l8` caught in a
+> Stage-B mock (`STAGE-B.md §5.1`) and the one a foreign adapter is likeliest to
+> reproduce.
