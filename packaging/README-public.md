@@ -404,6 +404,43 @@ been written. Six rulings already bind it sight-unseen.
 > stands exactly as written, and `trials/ops/packaging/t_scorecard.py`'s
 > assertions on those sentences are unchanged and green.
 
+> **Note added 2026-08-10 (`[L9] [PULSE]`, the final PULSE) — the last sentence
+> in this chain falls, and the chain ends.** *"**`L9` is unchanged and still has
+> no thresholds at all**"* is where the note above stops holding, and it is the
+> only sentence in it that moves. `BOUNDARY-RULINGS.md R10` (2026-08-09)
+> **ratified all five of Layer 9's threshold cells with NONE REFUSED** — the
+> first entry in four that could say so — and Layer 9 was then **claimed**
+> (`BOUNDARY.log` line 60). So **all nine layers are built and certified**, and
+> every stale sentence this chain has been tracking is now stale in the same
+> direction for the last time:
+>
+> * the front matter's *"Seven of the nine are built and certified"* → **nine**;
+> * the front matter's *"the last two — self-description and birth — receive laws
+>   but **no thresholds at all**"* → both now carry ratified gates;
+> * the paragraph above this appendix, *"Two layers are unbuilt and have NO
+>   thresholds at all"* → **none are unbuilt**;
+> * the note above's `L9` sentence, corrected here.
+>
+> `BOUNDARY-HIGH.md` **still declares no number** — its five Layer-9 threshold
+> cells each read the deferral token and carry no digit **on the session that
+> ratified them**, and `laws/t_boundary_high.py`'s no-number property is green
+> after all of the Layer-9 wiring landed. The eleven live gate cells of Layers 8
+> and 9 are in `BOUNDARY-RULINGS.md` and in `trials/laws/t_rulings.py`'s registry,
+> and **no Layer-9 row cites `§5` at all**, because `§5` states no Layer-9
+> threshold for a row to cite.
+>
+> **Why a `PULSE` is again writing in a `PACKAGE`'s file, and why this is the
+> last time.** The same sanction as the note above and the same restraint: **this
+> note adds no scorecard row and no number.** The `L8` and `L9` tiers, the
+> `unspecified` scorecard cells, and the rewrite that makes the four sentences
+> above read correctly in their own text are the **final `PACKAGE`'s**, which the
+> `[L9] [PULSE]` survey lists as an inherited obligation — and unlike every
+> earlier turn of this loop, that move is the **next** one and not an arc away.
+> Recorded under `R6` clause 3: no historical line is rewritten, every superseded
+> sentence stands exactly as written, and
+> `trials/ops/packaging/t_scorecard.py`'s assertions on those sentences are
+> unchanged and green.
+
 **Ordering is a design commitment, not a finding.** That memory capability is
 ladder-shaped is asserted by this constitution and is established by nothing
 here. An architecture reaching Layer 5 without Layer 3 would not be caught by

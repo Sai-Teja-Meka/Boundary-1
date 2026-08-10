@@ -54,3 +54,15 @@ not a low score. `§4.2`'s provenance law is still dormant and binds at Layer 7.
 > and the Layer-6 confidence sentence are all exactly as written and all still
 > true. Recorded under `R6` clause 3; no historical line rewritten, and no engine
 > file, law, score or ratified number changes because of this note.
+
+> **Note added 2026-08-10 (`[L9] [PULSE]`, the final PULSE) — the count reaches
+> its last value.** The note above reads **eight**; **nine** are claimed, **L9
+> Birth** (`BOUNDARY.log` line 60) joining the list with its own `README-l9.md`,
+> and `core/layers/` now holds **nine** engine files against `§5`'s nine-row
+> ladder. The count cannot move again: `BOUNDARY-HIGH.md §6.1`'s schedule ends
+> with the Layer-9 arc and there is no `l10_`. The provenance sentence corrected
+> above is unaffected — `§4.2` has been binding since `[L7] [ASCEND]` and Layer 9
+> neither un-binds it nor adds a schema form, `laws/t_provenance_schema.py` being
+> **untouched** through the whole Layer-9 arc, which `R10` clause 6(a) makes a
+> finding rather than an omission. Recorded under `R6` clause 3; no historical
+> line rewritten and nothing frozen touched.
