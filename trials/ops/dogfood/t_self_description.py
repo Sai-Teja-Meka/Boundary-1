@@ -51,6 +51,7 @@ from core.serialize import decode, encode
 from core.layers import l2_recall as ledger
 from core.layers import l7_generation as l7
 from core.layers import l8_self_description as l8
+from core.layers import l9_birth as l9
 from shell.dogfood import consolidate as co
 from shell.dogfood import event as ev
 from shell.dogfood import store as st
@@ -103,14 +104,26 @@ def trial_layer_8_costs_this_store_nothing_and_the_reason_is_the_l4_refusal():
     one this shell's own five-layer-old refusal keeps empty. A trial that only
     asserted `occupancy` equal would pass for any of the three reasons, so the
     branch names are asserted too.
+
+    **Note added 2026-08-10 (`[L9] [DOGFOOD]`).** The replay moved on to
+    `l9_birth`, so this trial is ADVANCED rather than relaxed, in the shape
+    `[L7]` and `[L8]` already used twice: the Layer-8 negative is now asserted
+    THROUGH the layer above it. `L9State` adds `born` and it is empty here for
+    the SAME reason `described` is, which is the sentence the fourth zero-state
+    adds to the third — the causes stop being three and become *three and a
+    repeat*, and the repeat is the `[L4]` refusal paying for a second layer.
+    `t_birth.py` owns the Layer-9 half on its own terms.
     """
     records = _records()
     eight, _origin, _s, entities, refused = co.derive(records)
     require(refused is None, "the default cap must admit the whole stream")
-    require_equal(eight.layer_cap, l8.LAYER, "the derived replay must be Layer 8")
+    require_equal(eight.layer_cap, l9.LAYER, "the derived replay must be Layer 9")
     require_equal(eight.described, (),
                   "the self-description ledger must be empty: this shell writes "
                   "no derivation back, so nothing it computes is ever re-ingested")
+    require_equal(eight.born, (),
+                  "and the birth ledger must be empty for the SAME reason, which "
+                  "is the fourth zero-state's whole content (README-l9 §0.2)")
 
     seven = l7.make_engine(l7.LAYER, budget_cap=co.DERIVED_BUDGET)
     for record in records:
@@ -119,19 +132,21 @@ def trial_layer_8_costs_this_store_nothing_and_the_reason_is_the_l4_refusal():
             require(t is not None, "the Layer-7 control replay must not refuse")
 
     require_equal(eight.occupancy, seven.occupancy,
-                  "the Layer-8 replay must occupy exactly what the Layer-7 replay "
-                  "occupied — the 1 cell a described entry costs would be visible "
-                  "here (README-l8 §0.2 prices it under rule P)")
+                  "the Layer-9 replay must occupy exactly what the Layer-7 replay "
+                  "occupied — the 1 cell a described entry costs and the 1 cell a "
+                  "birth entry costs would both be visible here (README-l8 §0.2 "
+                  "and README-l9 §0.2 price them under rule P)")
 
-    body8 = decode(l8.snapshot(eight))["body"]
+    body8 = decode(l9.snapshot(eight))["body"]
     body7 = decode(l7.snapshot(seven))["body"]
     require_equal(body8["described"], [], "the serialized ledger must be empty too")
+    require_equal(body8["born"], [], "and so must the Layer-9 one")
     differing = sorted(k for k in set(body8) | set(body7)
                        if encode(body8.get(k)) != encode(body7.get(k)))
-    require_equal(differing, ["described", "layer_cap"],
-                  "a Layer-8 replay of this store must hold EXACTLY what the "
-                  "Layer-7 replay held apart from the cap it records and an empty "
-                  "ledger; these branches differ: %s" % differing)
+    require_equal(differing, ["born", "described", "layer_cap"],
+                  "a Layer-9 replay of this store must hold EXACTLY what the "
+                  "Layer-7 replay held apart from the cap it records and two "
+                  "empty ledgers; these branches differ: %s" % differing)
 
     # And the engine's own diagnostic says the same thing through §7.1, which is
     # the only channel this shell is allowed to learn it from.
@@ -474,11 +489,24 @@ def trial_a_self_description_is_earned_and_a_composed_item_still_is_not():
     computed. Filing it under `README-l6 §4`'s residual would understate the
     engine; filing an ordinary composed item as earned would overstate it. The
     surface separates them and this trial holds both directions.
+
+    **Note added 2026-08-10 (`[L9] [DOGFOOD]`).** The class gains exactly one
+    member and the trial checks that it gains exactly one: an EMISSION's
+    `CERTAIN` is earned by `README-l9 §1.4`, which is `README-l8 §1.4`'s sentence
+    one layer on — the engine emits only where its own state determines the
+    specification. The ledger diagnostic `birth` is deliberately NOT in the class
+    and is asserted out of it, because it answers for every state there is and a
+    number nothing could have moved is a fall-through however useful it is.
     """
-    require_equal(co.warrant_of(l8.CENSUS_OP, None, co.GENERATED), co.DETERMINED,
+    require_equal(co.warrant_of(co.CENSUS_OP, None, co.GENERATED), co.DETERMINED,
                   "a census answer's ‰ is EARNED, not a fall-through")
-    require_equal(co.warrant_of(l8.DESCRIPTION_OP, None, co.GENERATED),
+    require_equal(co.warrant_of(co.DESCRIPTION_OP, None, co.GENERATED),
                   co.DETERMINED, "and so is the ledger diagnostic's")
+    require_equal(co.warrant_of(co.EMIT_OP, None, co.GENERATED), co.DETERMINED,
+                  "and so is an EMISSION's (README-l9 §1.4)")
+    require_equal(co.warrant_of(co.BIRTH_OP, None, None), co.NO_MODEL,
+                  "but the birth LEDGER's is not: it answers for every state "
+                  "there is, so nothing could have moved its number")
     require_equal(co.warrant_of("generate", None, co.GENERATED), co.NO_CHAIN,
                   "a COMPOSED item is still README-l6 §4's residual and must not "
                   "be promoted to an earned certainty by the layer above it")
@@ -490,13 +518,17 @@ def trial_a_self_description_is_earned_and_a_composed_item_still_is_not():
               if row["status"] == "answer" and row["warrant"] == co.DETERMINED]
     require(earned, "the report must have rendered self-descriptive answers")
     for row in earned:
-        require(row["op"] in (l8.CENSUS_OP, l8.DESCRIPTION_OP),
-                "%r was filed as earned and is not a self-description" % row["op"])
+        require(row["op"] in co.EARNED_OPS,
+                "%r was filed as earned and is neither a self-description nor an "
+                "emission" % row["op"])
+    require(any(row["op"] == co.EMIT_OP for row in earned),
+            "and the emission must actually be among them, or the widening above "
+            "is a claim about a branch the report never reaches")
     require("NOT ONE ‰ ABOVE IS MEASURED" in text,
             "the L6 residual is unchanged: no key of this reading is set-once")
-    require("ARE EARNED, WHICH IS NEW AT LAYER 8" in text,
+    require("ARE EARNED, WHICH WAS NEW AT LAYER 8" in text,
             "and the new warrant must be named rather than folded into the old "
-            "ones, because it is the first ‰ this surface prints that the engine "
+            "ones, because it is the only ‰ this surface prints that the engine "
             "computed a reason for")
 
 

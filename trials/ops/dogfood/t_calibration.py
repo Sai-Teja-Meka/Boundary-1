@@ -35,7 +35,7 @@ from core.serialize import decode, encode
 from core.layers import l2_recall as ledger
 from core.layers import l5_prospection as l5
 from core.layers import l6_meta_memory as l6
-from core.layers import l8_self_description as l8
+from core.layers import l9_birth as l9
 from shell.dogfood import cli, consolidate as co
 from shell.dogfood import event as ev
 from shell.dogfood import store as st
@@ -133,17 +133,30 @@ def trial_the_derived_replay_carries_layer_6s_zero_state_identity_forward():
     so: Layer 6 added no field because `§5.1 L6` said so, Layer 7 added one this
     reading gives nothing to record, and Layer 8 adds one this shell's own
     `[L4]` refusal keeps empty. `t_self_description.py` owns the Layer-8 half.
+
+    **Note added 2026-08-10 (`[L9] [DOGFOOD]`).** The replay moved a third time,
+    to `l9_birth`, and the advance is made a third time rather than the trial
+    relaxed: `L9State` adds exactly one field — `born`, the times at which a
+    CLAIM ABOUT A SUCCESSOR was ingested — and it is EMPTY on this store for the
+    same reason the Layer-8 ledger is, which is worth pinning rather than
+    counting to four. The comparison now strips THREE empty branches and pins
+    four zero-states at once, against a Layer-5 body that has not moved since it
+    was written. `t_birth.py` owns the Layer-9 half.
     """
     records = _records()
     eight, origin, _s, entities, refused = co.derive(records)
     require(refused is None, "the default cap must admit the whole stream")
-    require_equal(eight.layer_cap, l8.LAYER, "the derived replay must be Layer 8")
+    require_equal(eight.layer_cap, l9.LAYER, "the derived replay must be Layer 9")
     require_equal(eight.lineage, {},
                   "this reading emits no `profile`, so the ledger has nothing to "
                   "record and Layer 7 costs this store nothing (README-l7 §0)")
     require_equal(eight.described, (),
                   "nothing derived is written back, so no self-description is "
                   "ever re-ingested and Layer 8 costs this store nothing too")
+    require_equal(eight.born, (),
+                  "nothing derived is written back, so no CLAIM ABOUT A SUCCESSOR "
+                  "is ever re-ingested and Layer 9 costs this store nothing "
+                  "either — the same five-layer-old refusal, twice")
 
     five = l5.make_engine(l5.LAYER, budget_cap=co.DERIVED_BUDGET)
     for record in records:
@@ -151,33 +164,37 @@ def trial_the_derived_replay_carries_layer_6s_zero_state_identity_forward():
             five, t = l5.write(five, derived)
             require(t is not None, "the Layer-5 control replay must not refuse")
 
-    body8 = decode(l8.snapshot(eight))["body"]
+    body8 = decode(l9.snapshot(eight))["body"]
     body5 = decode(l5.snapshot(five))["body"]
-    require_equal(body8["layer_cap"], 8, "the Layer-8 body records its own cap")
+    require_equal(body8["layer_cap"], 9, "the Layer-9 body records its own cap")
     require_equal(body5["layer_cap"], 5, "the Layer-5 body records its own cap")
     require_equal(body8.pop("lineage"), [],
                   "the serialized lineage ledger must be empty")
     require_equal(body8.pop("described"), [],
                   "the serialized self-description ledger must be empty")
+    require_equal(body8.pop("born"), [],
+                  "the serialized birth ledger must be empty")
     body8["layer_cap"] = body5["layer_cap"]
     require_equal(encode(body8), encode(body5),
                   "the shell's derived state must hold EXACTLY what the Layer-5 "
                   "replay held — `L6State` adds no field (README-l6 §0), "
-                  "Layer 7's one field is empty on this fuel (README-l7 §0) and "
-                  "Layer 8's is too (README-l8 §0.2), so a confidence model, a "
-                  "lineage entry or a self-model that cost a cell would be "
-                  "visible here")
+                  "Layer 7's one field is empty on this fuel (README-l7 §0), "
+                  "Layer 8's is too (README-l8 §0.2) and Layer 9's is too "
+                  "(README-l9 §0.2), so a confidence model, a lineage entry, a "
+                  "self-model or a stored successor specification that cost a "
+                  "cell would be visible here")
 
     entity = entities["trial-project"]
     for key in co.ASSERTED_KEYS:
-        a8 = l8.query(eight, {"op": "current", "entity": entity, "key": key})
+        a8 = l9.query(eight, {"op": "current", "entity": entity, "key": key})
         a5 = l5.query(five, {"op": "current", "entity": entity, "key": key})
         require_equal(a8["status"], a5["status"], "status moved at key %r" % key)
         require_equal(encode(a8["value"]), encode(a5["value"]),
                       "the ANSWER moved at key %r — Layer 6 attaches a number, "
-                      "Layer 7 a tag and Layer 8 a class of question; none of the "
-                      "three answers an OLD question differently (README-l6 "
-                      "§1.1, README-l7 §1.2, README-l8 §3)" % key)
+                      "Layer 7 a tag, Layer 8 a class of question and Layer 9 a "
+                      "successor; none of the four answers an OLD question "
+                      "differently (README-l6 §1.1, README-l7 §1.2, README-l8 §3, "
+                      "README-l9 §1)" % key)
         _permille(a8["confidence"], "current(%s)" % key)
     require_equal(co.current_fact(eight, entity, "layer", origin)[2], l6.CERTAIN,
                   "a key that admits updates is answered by its latest "
