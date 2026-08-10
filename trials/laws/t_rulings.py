@@ -1169,6 +1169,91 @@ AUTHORIZED_GATES = (
      "measure nothing; the 1 is slack for the partially capable engine §7.4 does "
      "not produce, loose in exactly the sense R8 clause 7 ruled Layer 7's 50 and "
      "R9 clause 2 Layer 8's 10 to be"),
+
+    # Layer 9, Stage B — the inheritance class extended at layer_cap = 9, added
+    # 2026-08-09 ([L8] [ASCEND] layer-9 stage B). THE LAST EXTENSION THERE WILL
+    # BE: §5's ladder has nine rows, and this class re-applies the gates of the
+    # layers BELOW the current one.
+    #
+    # Every row here is a §5 clause of a LOWER layer, re-applied to a Layer-9
+    # engine: the class introduces no measure and no threshold of its own, which
+    # is its charter. The Layer-3, Layer-4 and Layer-5 rows declare no constant
+    # deliberately -- their inherited clauses become identities when nothing is
+    # under pressure, and an in-budget identity is not a gate this registry
+    # governs -- while the Layer-6 and Layer-7 rows stay THRESHOLDS and are
+    # registered, because neither becomes an identity at any budget.
+    #
+    # AND THE LAYER-8 ROW DECLARES NOTHING EITHER, for a reason that is NOT the
+    # in-budget one: §5 states no Layer-8 threshold at all, so R9's Enforcement
+    # puts those numbers in _l8tasks.py AND NOWHERE ELSE, and the row IMPORTS
+    # the four it applies. A copy here would be a number with two authorities.
+    # The Layer-9 Stage-B ops trial asserts the imported set is exactly those
+    # four. (Its path is deliberately not written out here: the Stage-A trial
+    # trial_the_artifact_is_registered_and_every_layer_9_gate_cites_r10 requires
+    # this file to cite no Layer-9 ascension, ops or humility path at all, since
+    # a directory named in the registry is one that could acquire an authority
+    # sideways. This comment names the check by its own name instead.)
+    #
+    # No Layer-9 clause appears in this file's inheritance rows and none could:
+    # Layer 9's own six are the _l9tasks.py rows above.
+    ("inheritance/l9/t_inheritance.py", "GATE_L2_CUE_C", 900,
+     (_s5("cue-C≥900"),), "§5 L2 cue coverage, re-applied at layer_cap = 9"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L2_F", 950, (_s5("F≥950"),),
+     "§5 L2 fidelity, re-applied at layer_cap = 9"),
+    ("inheritance/l9/t_inheritance.py", "GATE_B", 1000, (_s5("B=1000"),),
+     "the budget law, absolute at every layer (§4.1); asserted in budget on the "
+     "seven §5 rows, where a breach cannot be a pressure consequence, and at the "
+     "DECLARED cap on the Layer-8 row, where R9 clause 1 binds it. The Layer-3, "
+     "Layer-4 and Layer-5 rows declare no constant of their own: their inherited "
+     "clauses are identities in budget"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L6_BRIER", 40,
+     (_s5("Brier≤40"), _ruling("R7")),
+     "§5 L6's Brier bound, re-applied at layer_cap = 9 on corpora/l6batteryb "
+     "(R7 clause 1), read EXACT under R7 clause 4"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L6_ECE", 30,
+     (_s5("ECE≤30"), _ruling("R7")),
+     "§5 L6's ECE bound, re-applied at layer_cap = 9, binned under R7 clause 5"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L6_AUROC", 900,
+     (_s5("AUROC≥900"), _ruling("R7")),
+     "§5 L6's ranking clause, re-applied at layer_cap = 9. THE RANKING "
+     "QUESTION'S ONLY HOME in the suite and asserted to be: §5 L7 keeps ECE "
+     "alone of §3.4's triple and R9 clause 3 REFUSES Layer 8's calibration cell "
+     "outright, so inheritance/l9's own ast scan requires this to be the single "
+     "AUROC constant in that file. n/a DISQUALIFIES here per R7 clause 3(a), "
+     "because this row cites AUROC"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L6_F", 950,
+     (_s5("F≥950"), _ruling("R7")),
+     "§5 L6's fidelity gate over the answerable core, re-applied at "
+     "layer_cap = 9"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_VALIDITY", 1000,
+     (_s5("validity=1000"), _ruling("R8")),
+     "§5 L7's validity identity, re-applied at layer_cap = 9 on corpora/l7compose "
+     "(R8 clause 1) over the denominator R8 clause 3 binds"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_NOVELTY", 1000,
+     (_s5("novelty=1000"), _ruling("R8")),
+     "§5 L7's novelty identity, re-applied at layer_cap = 9. R10 clause 4 "
+     "forbids a LAYER-9 clause to cite novelty in this byte-comparison form and "
+     "expressly does NOT relax Layer 7's, which this class inherits exactly as "
+     "§5 L7 states it — the distinction clause 4 draws, and the reason this row "
+     "is not the forbidden shape arriving sideways"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_TAGGING", 1000,
+     (_s5("tagging=1000"), _ruling("R8")),
+     "§5 L7's tagging identity, re-applied at layer_cap = 9"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_PROMOTION", 0,
+     (_s5("promotion=0"), _ruling("R8")),
+     "§5 L7's self-pollution clause, re-applied at layer_cap = 9 and scored at "
+     "EVERY rung. R10 clause 4 rules an EMISSION generated too, so a Layer-9 "
+     "engine owns more of this clause than a Layer-8 one did, not less"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_F", 950,
+     (_s5("F≥950"), _ruling("R8")),
+     "§5 L7's fidelity gate over the answerable core, re-applied at "
+     "layer_cap = 9"),
+    ("inheritance/l9/t_inheritance.py", "GATE_L7_ECE", 40,
+     (_s5("ECE≤40"), _ruling("R8")),
+     "§5 L7's calibration clause, re-applied at layer_cap = 9 over §3.4's own "
+     "denominator (R8 clause 6), exact under R7 clause 4 and binned under clause "
+     "5. Inherited because it is a ratified clause of a lower layer and for no "
+     "other reason"),
 )
 
 

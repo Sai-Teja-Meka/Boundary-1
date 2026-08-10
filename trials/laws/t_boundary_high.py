@@ -161,8 +161,6 @@ BINDING_RULINGS = ("R2", "R4", "R5", "R7", "R8")
 # R2's standing step orders every one of these after Stage A's arithmetic, and
 # Stage A has not run. Each is an inventory line, advanced when the order does.
 LAYER_8_9_ABSENT = (
-    "trials/humility/l9",
-    "trials/inheritance/l9",
     "trials/strain/l9",
     "trials/adapters/l9.py",
 )
@@ -285,6 +283,54 @@ LAYER_9_PRESENT_SINCE_STAGE_A = (
 LAYER_9_STAGE_A_ALLOWED = (
     "PRE-READ.md", "ATTAINABILITY.md", "RULING-R10-DRAFT.md",
     "t_attainability.py",
+)
+
+# Note added 2026-08-09 ([L8] [ASCEND] layer-9 stage B). THE INVENTORY IS
+# ADVANCED BY EXACTLY ONE STEP, FOR THE LAST TIME — §5's ladder has nine rows and
+# BOUNDARY-HIGH.md §6.1's schedule ends with Layer 9's own arc, so after this
+# there is no further Stage B for any layer. Every earlier tuple is left exactly
+# as it was rather than merged, so the record still says WHICH step put each path
+# where.
+#
+# TWO PATHS MOVE out of the absence tuple above: `trials/humility/l9` and
+# `trials/inheritance/l9`, which are what BOUNDARY-HIGH.md §6.1's Stage-B row
+# authorizes and nothing else — *"the batteries frozen engine-gated — ascension,
+# humility/l9 with its mandatory IMPOSSIBILITY.md, inheritance/l9 — and the
+# standing checkpoint: humility green + ascension skipped"*. `trials/strain/l9`
+# (Stage D), the adapter (Stage C) and the engine STAY ABSENT, and
+# `core/layers/l9_*` stays swept below, so a session that wrote a strain or an
+# engine before its stage still goes red here.
+#
+# AND THE STAGE-A ALLOWANCE IS SUCCEEDED RATHER THAN RELAXED, in the form the
+# pre-read regime was succeeded at Stage A. What the earlier tuple allowed
+# `trials/ascension/l9` to hold was the pre-read, the arithmetic, its drift trial
+# and the ruling draft; what the tuple below allows is that plus EXACTLY the two
+# artifacts a Stage B produces there — the battery and the Stage-B record. The
+# earlier tuple stays as the record of what that directory was allowed to hold
+# before Stage B ran, and the two properties that mattered are unchanged and
+# asserted for the same reason: no `GATE_*` / `CEILING_*` constant is declared
+# anywhere in that directory (`ascension/l9/t_attainability.py` asserts it of the
+# ops directory and of `_l9derive.py` / `_l9build.py` too, and
+# `ops/l9/t_stage_b.py` asserts the batteries IMPORT theirs), and every Layer-9
+# gate constant cites R10 alone.
+#
+# THE NO-NUMBER PROPERTY IS UNCHANGED AND IS THE POINT: every threshold cell of
+# BOUNDARY-HIGH.md still reads the deferral token and carries no digit, and its
+# pinned hash is untouched — this session appends nothing to that document and
+# drafts NO R11 (trials/ascension/l9/STAGE-B.md §7).
+LAYER_9_PRESENT_SINCE_STAGE_B = (
+    "trials/humility/l9", "trials/inheritance/l9",
+)
+LAYER_9_STAGE_B_ALLOWED = LAYER_9_STAGE_A_ALLOWED + ("STAGE-B.md", "t_birth.py")
+
+# §6 requires an `IMPOSSIBILITY.md` of EVERY humility trial, and
+# BOUNDARY-HIGH.md §4.2 makes the Layer-9 one carry a further duty: it says which
+# of the named kinds applies or that it is a new one, and a new one is named at
+# this layer's own Stage B, FROM MEASUREMENT, by the document that measures it.
+# R10 clause 7 reserves exactly that and records that the ruling does not mint it.
+MANDATORY_IMPOSSIBILITY = (
+    "trials/humility/l8/IMPOSSIBILITY.md",
+    "trials/humility/l9/IMPOSSIBILITY.md",
 )
 
 
@@ -495,15 +541,23 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "rows were executed at [L8] [ASCEND] and this inventory records "
                 "it; a path that disappeared is a claimed layer being undone, "
                 "which is not something a later session may do quietly" % (rel,))
-    impossibility = os.path.join(PROJECT_ROOT, "trials", "humility", "l8",
-                                 "IMPOSSIBILITY.md")
-    require(os.path.exists(impossibility),
-            "trials/humility/l8/IMPOSSIBILITY.md is missing. §6 requires EVERY "
-            "humility trial to ship a structural argument, and BOUNDARY-HIGH.md "
-            "§4.2 makes the Layer-8 one carry a further duty: it says which of "
-            "the four kinds applies or that it is a fifth, and a fifth is named "
-            "at this layer's own Stage B, from measurement, by the document "
-            "that measures it")
+    for rel in LAYER_9_PRESENT_SINCE_STAGE_B:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s does not exist. BOUNDARY-HIGH.md §6.1's Stage-B row was "
+                "executed at [L8] [ASCEND] layer-9 stage B, after the ruling "
+                "R10 that §6.2 sends every deferred number to, and this "
+                "inventory records it — for the last time, because §5's ladder "
+                "has nine rows" % (rel,))
+    for rel in MANDATORY_IMPOSSIBILITY:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s is missing. §6 requires EVERY humility trial to ship a "
+                "structural argument, and BOUNDARY-HIGH.md §4.2 makes the "
+                "Layer-8 and Layer-9 ones carry a further duty: each says which "
+                "of the named kinds applies or that it is a new one, and a new "
+                "one is named at its layer's own Stage B, from measurement, by "
+                "the document that measures it" % (rel,))
     for rel in LAYER_8_9_ABSENT:
         path = os.path.join(PROJECT_ROOT, *rel.split("/"))
         require(not os.path.exists(path),
@@ -535,12 +589,12 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "scores this arithmetic against, misses included"
                 % (LAYER_9_PRE_READ_DIR, LAYER_9_PRE_READ_ALLOWED[0]))
         for entry in entries:
-            require(entry in LAYER_9_STAGE_A_ALLOWED,
-                    "%s/%s exists. BOUNDARY-HIGH.md §6.1's Stage-A row "
-                    "authorizes the artifact, the arithmetic with its drift "
-                    "trial and a ruling DRAFT — and orders the batteries, the "
-                    "humility class with its mandatory IMPOSSIBILITY.md, the "
-                    "adapter and the engine AFTER the ruling a human appends"
+            require(entry in LAYER_9_STAGE_B_ALLOWED,
+                    "%s/%s exists. BOUNDARY-HIGH.md §6.1 authorizes the "
+                    "artifact, the arithmetic with its drift trial and a ruling "
+                    "DRAFT at Stage A, and the engine-gated battery with its "
+                    "Stage-B record at Stage B — and orders the adapter, the "
+                    "engine and the strains AFTER both"
                     % (LAYER_9_PRE_READ_DIR, entry))
         for entry in entries:
             path = os.path.join(pre_read_dir, entry)
