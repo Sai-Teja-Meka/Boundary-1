@@ -1,5 +1,49 @@
 # RULING-R10-DRAFT.md — a DRAFT, not an entry
 
+> **RATIFIED — 2026-08-09 (`[L8] [RULING]`).** A `RULING` session appended the
+> draft below to `BOUNDARY-RULINGS.md` as **`R10`**, **as drafted**: all seven
+> clauses, in this order, with their normative text unaltered, and the question,
+> the Stage-A evidence section and the rationale carried across with them —
+> **byte-for-byte by construction**, the entry having been assembled by slicing
+> this file's own bytes rather than retyped, with each of the eleven carried
+> spans (2 684 / 897 / 3 767 / 3 870 / 2 893 / 2 230 / 2 903 / 2 609 / 2 516 /
+> 541 / 1 451 bytes) asserted identical inside the committed entry before it was
+> written and again after. **The frozen entry is the binding text and this file
+> is not**; where the two differ, `R10` governs.
+>
+> **This is the first draft in the series to arrive with its own envelope**, so
+> the adjustments are exactly **two** and both are recorded in the entry's own
+> Enforcement section rather than left in a diff nobody runs: this file's
+> `**Status:** DRAFT. Frozen on commit **if** appended.` becomes the ratified
+> `**Status:** FROZEN on commit.`, and this file's forward-voiced *"Enforcement —
+> If appended…"* paragraph becomes an **Enforcement** section recording what the
+> ratifying session did. Nothing needed normalizing beyond that: the `# R10 — …`
+> heading, the `Binds` / `Authority` / `Holding` block, the `###` clause headings
+> under `## The ruling`, the *Stage-A evidence* section and the *Rationale* are
+> all already in the ratified form, and this file carries no `---` rules between
+> clauses to drop. **Clause 7 is the entry's *what this ruling does not do*
+> element**, in this file's own numbering, so `R10` has no separate section of
+> that name — the second entry after `R9` not to, recorded rather than corrected,
+> because renumbering a ratified clause is an alteration and this session was to
+> alter none.
+>
+> **Two things the ratifying session did NOT do, both because this file told it
+> not to.** Clause 7 says that if a human reads clause 3 as amending
+> `BOUNDARY-HIGH.md §2.3`'s conformance row, *"the correct instrument is a
+> superseding entry that names `§2.3` and says so, and this draft does not
+> presume it"* — and no execution directive asked for it, so **`§2.3` is not
+> amended**; the dated note appended at that document's end records the discharge
+> of its deferral and the reading clause 3 rules, and leaves the row's own
+> instrument sentence standing. And clause 7's fourth bullet leaves
+> `real-sessions/v2` **STOPPED**: `REFUSED_STOCK` is not extended and
+> `corpora/real_sessions.py::VERSIONS` is untouched.
+>
+> Nothing below this note is edited; its forward-looking sentences are **answered
+> rather than rewritten**, including the next blockquote's *"So this file asks; a
+> human answers by appending, editing or refusing"* — which is where this file
+> stops describing the world — and its *"Nothing here binds"*, which is where it
+> stopped being true.
+
 > **THIS IS NOT APPENDED, AND THAT IS THE POINT.** `BOUNDARY-RULINGS.md` is
 > frozen on commit and **appending is what freezes**. `R2` obligation 4 makes a
 > Stage A's arithmetic necessary and never sufficient; `BOUNDARY-HIGH.md §6.1`'s

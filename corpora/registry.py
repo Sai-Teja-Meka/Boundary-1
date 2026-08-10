@@ -298,6 +298,40 @@ the first member whose third member is TWO files.
   clause 2 puts each of Layer 9's five deferred numbers at this Stage A while
   R9 clause 7 records that a Layer-8 ruling does not reach them.
 
+Note added 2026-08-09 ([L8] [RULING] R10 recorded) -- where "NO LAYER-9 GATE
+BINDS ON IT" stops holding, and it stops holding for both sides at once. It is
+the LAST time this sentence is retired for any member of this list.
+
+  BOUNDARY-RULINGS.md R10 clause 1 binds BOTH sides of the Layer-9 gate --
+  ascension AND humility -- on corpora/l9birth, in one clause, for R6 clause 1's
+  reason. AND THREE DECLARED THINGS ARE PART OF WHAT IS BOUND, not context for
+  it: the FUEL POPULATION, the SUCCESSOR SPECIFICATION and the substrate
+  configuration budget_cap = raw_cells // 3 per fuel, ruled by the same clause
+  for R6 clause 4's reason and taken at //3 and not //4 because at //4 the engine
+  sheds chains and all 40 entities are damaged. So the two paragraphs above stop
+  being notes about how this member was built and become terms of the binding.
+
+  All five of Layer 9's cells are ratified by R10 clause 2 in SIX numbers --
+  §2.3's lineage/promotion cell states two -- and they live in trials/_l9tasks.py
+  and laws/t_rulings.py's registry, each row citing R10 and nothing else. NONE IS
+  REFUSED, which is the first ruling in four that can say so, and the entry
+  states the price of that in its own text: the gate is ONE CLAUSE WIDE, four
+  cells being identities any functioning Layer-1 engine attains for free, so the
+  whole discriminating burden falls on emission groundedness -- carried there by
+  the varying-core theorem these bytes were built to make true.
+
+  TWO CLAUSES ARE ABOUT THESE BYTES IN PARTICULAR. Clause 5 rules the DECLARED
+  READING on the `lost_kind` divergence recorded above, which this member is the
+  first frozen artifact to reach, and prices the declaration at the rival
+  reading's 562. Clause 3 rules that the frozen Layer-1 battery reaches a
+  successor AS NUMBERS AND NOT AS TRIAL FUNCTIONS, which is what makes the
+  conformance denominator this artifact declares applicable at all.
+
+  NOTHING IS DEMOTED AND NO BYTE MOVES: no member of this list loses an authority
+  it had, the generator is untouched, the byte-match law over the stream and both
+  declared tables is unchanged, and every trial that scores it keeps running.
+  What l9birth gained is authority.
+
 Nothing is edited; a corpus is retired only by ceasing to gate on it, never by
 changing its bytes.
 

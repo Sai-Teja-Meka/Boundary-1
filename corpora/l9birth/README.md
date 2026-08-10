@@ -1,5 +1,31 @@
 # corpora/l9birth — the Layer-9 birth artifact
 
+> **Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** The sentence below
+> stops holding here. `BOUNDARY-RULINGS.md R10` clause 1 makes this artifact
+> **the binding substrate for BOTH sides of the Layer-9 gate — ascension and
+> humility — in one clause**, for `R6` clause 1's reason (a ceiling measured on
+> one artifact beside a gate cleared on another is two facts about two worlds).
+> **Its declared fuel population, its declared successor specification and its
+> declared substrate configuration are frozen alongside its bytes and are part of
+> what the ruling binds**: six cumulative prefixes, eight specification fields,
+> and `budget_cap = raw_cells // 3` per fuel — ruled rather than left open for
+> `R6` clause 4's reason, and taken at `//3` and not `//4` for the measured
+> reason `ATTAINABILITY.md §2.3` records (at `//4` all 40 entities are damaged,
+> and a state that has lost its own history is not one a specification can
+> honestly be derived from). **And the theorem this artifact carries is what
+> makes the layer measure anything**: clause 1 rests on the six derived
+> specifications being pairwise distinct on the declared varying core, which
+> bounds any fuel-independent emitter at 583 by arithmetic. `R10` clause 2
+> ratifies **all five** of Layer 9's cells and **refuses none** — the first
+> ruling in four that can say so — and records that the gate is **one clause
+> wide**, four cells being identities any functioning Layer-1 engine attains for
+> free. Two further clauses are about these bytes in particular: **clause 5**
+> rules the declared reading on the `lost_kind` divergence this artifact is the
+> first frozen artifact to carry, and **clause 3** rules that the frozen Layer-1
+> battery reaches a successor **as numbers and not as trial functions**. **No
+> byte of this artifact moved and its generator is untouched**; what it gained is
+> authority.
+
 The ladder's last artifact, frozen by the Layer-9 Stage-A session. **No Layer-9
 gate binds on it**: the arithmetic is in `trials/ascension/l9/ATTAINABILITY.md`
 and `RULING-R10-DRAFT.md` awaits human ratification — `R2`'s standing step puts

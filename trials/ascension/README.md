@@ -732,3 +732,51 @@ The one finding nobody predicted: **the gate is one clause wide.** Four of the
 five cells are identities a correct Layer-1 engine attains for free, so the
 entire discriminating burden rests on emission groundedness — where Layer 8 had
 six clauses sharing it.
+
+> **Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** Where the Layer-9
+> block above stops holding, and the last time this note is written for any
+> layer. `BOUNDARY-RULINGS.md R10` was appended from `l9/RULING-R10-DRAFT.md`
+> **as drafted** — all seven clauses, byte-for-byte by construction — so *"no
+> Layer-9 gate binds on anything"* and *"`RULING-R10-DRAFT.md` awaits human
+> ratification"* are both answered:
+>
+> * **the gate binds.** `R10` clause 1 binds **both sides** — ascension and
+>   humility — on `corpora/l9birth`, with its declared fuel population, declared
+>   successor specification and declared substrate configuration
+>   (`budget_cap = raw_cells // 3` per fuel) frozen alongside its bytes and part
+>   of what the ruling binds, and with the **varying-core theorem** as the thing
+>   the substrate rests on.
+> * **all five cells are ratified and none is refused** by clause 2 — the first
+>   ruling in four that can say so — in **six** numbers, because `§2.3`'s
+>   *lineage / promotion* cell states two. They live where every layer's do:
+>   `trials/_l9tasks.py` and the registry, each row citing **`R10` and nothing
+>   else**, because `§5` states no Layer-9 threshold at all. `R9` is cited on no
+>   row: `R10` carries its clauses 4, 5 and 6 by **reasoning and not by
+>   authority**, which `R9` clause 7 requires to be said out loud.
+> * **the gate is ONE CLAUSE WIDE**, and clause 2 says so in its own text rather
+>   than in a footnote. Conformance, tagging, lineage and `B` are attained for
+>   free by any policy that emits a functioning Layer-1 engine, so `R2`
+>   obligation 2 is discharged on **emission groundedness** alone — 375 permille
+>   of daylight over the strongest baseline (the **disloyal successor** at 625)
+>   plus a theorem bounding the family the second-strongest belongs to at 583.
+> * **three reserved seams are settled.** Clause 3 rules the borrowed Layer-1
+>   instrument a **sixth species** of gate clause, with its one lawful discharge
+>   ruled beside it, so *"passes the entire frozen L1 suite"* is applicable **as
+>   numbers and not as trial functions**; clause 4 rules an emission
+>   **`generated`** for promotion purposes and forbids a Layer-9 clause to cite
+>   novelty; clause 5 rules the **declared reading**, and clause 6 takes reading
+>   (B) for `§4.2` on an emission and rules that *"from the self-model alone"* is
+>   satisfied by a **VIEW**, with that reading's cost ruled in the same sentence.
+> * **`l9/` still declares no gate constant of its own**, and
+>   `t_attainability.py`'s closing trials still assert it of this directory, of
+>   `ops/l9`, of `_l9derive.py` and of `_l9build.py` — the constants are in the
+>   tasks module, as Layer 7's and Layer 8's are. Two of those trials are
+>   **advanced one step rather than weakened**, each under a dated note, and each
+>   carries the sentence of its own docstring that stopped holding.
+> * **Layer 9's impossibility kind is NOT minted.** Clause 7 reserves it to Stage
+>   B, *from measurement, by the document that measures it*, and
+>   `packaging/CATALOG.md §3`'s count of **five** may not be advanced by
+>   anticipation. `real-sessions/v2` stays **STOPPED** for its own ruling.
+>
+> No trial was added to `l9/`, no number moved, and no engine exists: `R2`'s
+> standing step still orders Stage B through Stage E **after** this entry.

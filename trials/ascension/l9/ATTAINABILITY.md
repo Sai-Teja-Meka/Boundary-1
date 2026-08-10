@@ -1,5 +1,44 @@
 # ATTAINABILITY.md — Layer 9, Stage A
 
+> **RATIFIED — 2026-08-09 (`[L8] [RULING]`).** The arithmetic below acquired its
+> authority: `BOUNDARY-RULINGS.md R10` was appended from `RULING-R10-DRAFT.md`
+> **as drafted**, byte-for-byte by construction, and **`R10` clause 1 binds both
+> sides of the Layer-9 gate — ascension AND humility — on `corpora/l9birth`**
+> with its declared fuel population, declared successor specification and
+> declared substrate configuration (`§2.3`'s `budget_cap = raw_cells // 3` per
+> fuel) frozen alongside its bytes and part of what the ruling binds. **`R10`
+> clause 2 ratifies all five of Layer 9's cells and refuses none** — the first
+> ruling in four that can say so — and it carries this document's own §4 finding
+> into the entry's normative text rather than a footnote: **the gate is one
+> clause wide**, four cells being identities any functioning Layer-1 engine
+> attains for free, so `R2` obligation 2 is discharged on emission groundedness
+> alone, by 375 permille of daylight plus §3.2's varying-core theorem. **Clause
+> 3** rules the borrowed Layer-1 instrument a **sixth species** of gate clause
+> and its lawful discharge with it, so §3.1's conformance row is applicable **as
+> numbers and not as trial functions**; **clause 4** rules an emission
+> `generated` for promotion purposes on §6.4's measurement and forbids a Layer-9
+> clause to cite novelty; **clause 5** rules the declared reading on §6.1's
+> divergence table, with §6's rival-reading **562** carried in as the measured
+> price; **clause 6** takes reading (B) for `§4.2` on an emission (§6.2) and
+> rules that *"from the self-model alone"* is satisfied by a **VIEW** on §5's
+> staleness measurement, with that reading's stated cost ruled beside it. The
+> five numbers now live where every layer's do — `trials/_l9tasks.py` and
+> `trials/laws/t_rulings.py`'s registry — in six rows, because §2.3's
+> *lineage / promotion* cell states two.
+>
+> **This document is not edited.** Its opening *"NO GATE BINDS"* is where it
+> stops describing the world; its forward-looking sentences — every *"see
+> `RULING-R10-DRAFT.md`"* cell of §3.1, §8's list of what it does not do — are
+> **answered rather than rewritten**. §7's prediction scoring stands exactly as
+> written, misses included. And §8's first bullet stays literally true of the
+> Stage-A directories: not one module-level `GATE_*` / `CEILING_*` name exists
+> under `trials/ascension/l9/` or `trials/ops/l9/`, nor in `_l9derive.py` or
+> `_l9build.py`, and `t_attainability.py` still asserts it — the constants are in
+> the tasks module, as Layer 7's and Layer 8's are. What is **still deferred** is
+> not a threshold: `R10` clause 7 leaves Layer 9's impossibility kind to Stage B,
+> *from measurement, by the document that measures it*, the taxonomy standing at
+> **five**; and `real-sessions/v2` stays **STOPPED** for its own dedicated ruling.
+
 > **NO GATE BINDS.** `BOUNDARY-HIGH.md §2.3` defers all five Layer-9 thresholds
 > by name to *this Stage A plus a ruling*; `§2.4` clause 2 puts each number at
 > this layer's own Stage A; `R9` clause 7 records **in its own text** that a

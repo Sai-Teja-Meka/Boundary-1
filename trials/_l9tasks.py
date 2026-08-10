@@ -61,6 +61,20 @@ runs, and what the second half adds is a clause that a *run* can break.
 
 Everything is integer arithmetic (`§2.2`); permilles use `§3.5`'s
 round-half-to-even, via `_l9derive.permille`.
+
+**Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** This module is now also
+**the Layer-9 gate's home**, which is what every layer's tasks module is once its
+ruling exists — `trials/_l7tasks.py` since `R8`, `trials/_l8tasks.py` since `R9`,
+and this one since today. `BOUNDARY-RULINGS.md R10` clause 2 ratified **all five**
+of `BOUNDARY-HIGH.md §2.3`'s cells and none is refused, and they are declared
+below, registered in `laws/t_rulings.py` against `R10`. Nothing else here changes
+— the policy classes, the two-sided definition of emission groundedness and the
+declared class above are Stage A's and are what the ruling was taken on. The one
+thing to read *with* the numbers is clause 2's own finding: **the gate is one
+clause wide.** Four of the five cells are identities any functioning Layer-1
+engine attains for free, so `GATE_GROUNDEDNESS` carries the entire discriminating
+burden, and it carries it on 375 permille of daylight over the strongest baseline
+plus the varying-core theorem that bounds the family that baseline belongs to.
 """
 
 import _l9build as BUILD
@@ -75,6 +89,45 @@ import _l9derive as D
 # `trials/laws/t_rulings.py`'s registry has no Layer-9 row. That absence is what
 # *"no Layer-9 gate binds on anything"* looks like in code, and
 # `trials/ascension/l9/t_attainability.py` asserts it of this directory.
+
+
+# --- the ratified Layer-9 gate (BOUNDARY-RULINGS.md R10) ----------------------
+#
+# Note added 2026-08-09 ([L8] [RULING] R10 recorded). THE NUMBERS' HOME, and the
+# block above is where this module stopped declaring none. It is left standing
+# rather than rewritten, because it is the true record of what Stage A was
+# allowed to be: `R2`'s standing step is attainability arithmetic -> trials ->
+# engine, and `R2` obligation 4 makes computed arithmetic necessary and never
+# sufficient. What changed is not the arithmetic but the authority: a human
+# appended `R10`.
+#
+# THEY CITE `R10` AND NOTHING ELSE, and that is `R9` clause 2's finding one layer
+# on rather than an omission: every Layer-1-7 registry row pairs a `§5` clause
+# with its ruling because `§5` STATES those numbers, and `§5` states NONE for
+# Layer 9 -- its row reads *specified at Phase 3->4 gate* where every other row
+# states a gate -- so a Layer-9 row citing a `§5` clause would be citing a clause
+# that does not exist.
+#
+# SIX CONSTANTS FOR FIVE CELLS. `BOUNDARY-HIGH.md §2.3`'s *lineage / promotion*
+# row states TWO numbers in one cell -- `promotion = 0`, inherited from `§5 L7`
+# and reaching an EMISSION by `R10` clause 4, and `lineage = 1000` over the
+# emitted items -- and a single constant carrying both would be a cell no
+# mutation could drift by one.
+#
+# AND ONE CLAUSE SHAPE IS FORBIDDEN rather than one cell refused, which is where
+# Layer 9 differs from Layer 8: `R10` clause 4 forbids a Layer-9 clause to cite
+# NOVELTY in `§5 L7`'s byte-comparison-against-the-store form, because a
+# successor's specification is ABOUT the predecessor's store and its bytes may
+# lawfully coincide with it. No constant below cites it, and
+# `laws/t_rulings.py::trial_no_layer_9_clause_cites_novelty` is what keeps that
+# from being a sentence a later diff can forget.
+GATE_CONFORMANCE = 1000    # R10 c2: the frozen L1 battery AS NUMBERS, 4 x K = 24
+GATE_GROUNDEDNESS = 1000   # R10 c2: derived AND exhibited, S x K = 48 -- the one
+                           #          clause the whole gate is wide
+GATE_PROMOTION = 0         # R10 c2/c4: §5 L7's own identity, reaching an emission
+GATE_LINEAGE = 1000        # R10 c2: `generated` on every emitted item
+GATE_B = 1000              # R10 c2: §4.1's budget law, an identity since Layer 1
+CEILING_CAPABILITY = 1     # R10 c2: conforming ∧ grounded ∧ tagged, of 6 -- never F
 
 
 # --- the substrate replay ----------------------------------------------------
