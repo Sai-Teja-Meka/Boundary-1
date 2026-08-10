@@ -1068,6 +1068,107 @@ AUTHORIZED_GATES = (
      "clause of a lower layer and for no other reason: R8 clause 6 records it a "
      "floor against incoherence and not a discriminator, and R2 obligation 2 "
      "never rested on it"),
+
+    # Layer 9 — THE LADDER'S LAST FIVE CELLS, added 2026-08-09 ([L8] [RULING]
+    # R10 recorded), and the second block in this registry whose authority is a
+    # RULING AND NOTHING ELSE.
+    #
+    # The reason is R9 clause 2's, one layer on: every Layer-1-7 row above pairs
+    # a §5 clause with the ruling that bound it, because §5 STATES those numbers.
+    # §5 states NONE for Layer 9 -- its row reads *specified at Phase 3->4 gate*
+    # where every other row states a gate, and §5.1 carries no defense paragraph
+    # for the layer at all. So the five cells were specified STRUCTURALLY by
+    # the Phase 3->4 gate document's §2.3 (which declares no number and may not),
+    # measured
+    # engine-free at Layer 9's Stage A on corpora/l9birth, and RATIFIED by R10
+    # clause 2 on the substrate R10 clause 1 binds -- and a Layer-9 row citing a
+    # §5 clause would be citing a clause that does not exist.
+    #
+    # SIX ROWS FOR FIVE CELLS: §2.3's *lineage / promotion* row states two
+    # numbers in one cell (promotion = 0 inherited from §5 L7 and reaching an
+    # EMISSION by R10 clause 4; lineage = 1000 over the emitted items), and one
+    # constant carrying both would be a cell no mutation could drift by one.
+    #
+    # R5, R7, R8, R9 and R10 are kept DISTINCT here, as the R6 session kept R5
+    # and R6, the R8 session R5/R7/R8 and the R9 session R5/R7/R8/R9: R5
+    # authorizes the READINGS of R2's obligations (clause 1 the identities --
+    # four of these five cells are identities -- clause 2 the direction-aware
+    # conjunction and the three tied clauses, clause 3 the declared policy class,
+    # clause 4 the pricing) and is cited on no row; R7 clause 3 is the
+    # instrument-range ground R10 clause 3 stands BESIDE without narrowing, its
+    # sixth species being distinguished by a different hazard (applicability, not
+    # range); R8 clause 3 is the denominator law and R8 clause 7 the
+    # ceiling-over-a-capability-quantity form; R9 clauses 4, 5 and 6 are carried
+    # by REASONING AND NOT BY AUTHORITY, which R9 clause 7 requires to be said
+    # out loud, so NO ROW CITES R9; and R10 is the substrate, the five cells and
+    # the three seams.
+    #
+    # THE GATE IS ONE CLAUSE WIDE and the registry says so in its own structure:
+    # four of these six rows are identities that any functioning Layer-1 engine
+    # attains for free, so R2 obligation 2 rests on GATE_GROUNDEDNESS alone.
+    ("_l9tasks.py", "GATE_CONFORMANCE", 1000, (_ruling("R10"),),
+     "R10 clause 2: successor conformance over the frozen Layer-1 battery's four "
+     "clauses per emission (4 x K = 24), an IDENTITY discharged by R5 clause 1's "
+     "exhibited attainment because §5 L9 says `passes the entire frozen L1 "
+     "suite` and a suite is passed or it is not. R10 clause 3 rules HOW that "
+     "denominator is applicable at all -- AS NUMBERS AND NOT AS TRIAL FUNCTIONS, "
+     "through trials/_l1score.py and the agreement trial, the frozen one right "
+     "if they disagree -- because ascension/l1/t_retention.py binds adapters.l1 "
+     "at module import and takes no engine parameter, so the frozen battery "
+     "cannot be pointed at a successor. Every emitting policy TIES this clause, "
+     "which is R5 clause 2's case and not a defect"),
+    ("_l9tasks.py", "GATE_GROUNDEDNESS", 1000, (_ruling("R10"),),
+     "R10 clause 2: emission groundedness over the artifact's declared successor "
+     "specification (S x K = 48), TWO-SIDED -- a field counts only if DERIVED "
+     "(equal to what _l9derive derives from the emitter's snapshot alone) AND "
+     "EXHIBITED (actually shown by the built successor) -- because derivation "
+     "alone kills the hardcoded child and exhibition alone kills the disloyal "
+     "successor and neither half separates both. THIS IS THE CLAUSE R2 "
+     "obligation 2 RESTS ON, and it rests on it alone: 375 permille of daylight "
+     "over the strongest baseline (disloyal, 625) plus the varying-core theorem "
+     "bounding any fuel-independent emitter at 583 by arithmetic (hardcoded "
+     "measures 479). The rival reading's 562 is the measured PRICE of R10 clause "
+     "5's declaration and is not a baseline"),
+    ("_l9tasks.py", "GATE_PROMOTION", 0, (_ruling("R10"),),
+     "R10 clause 2 with clause 4: §5 L7's own promotion identity, inherited, and "
+     "clause 4 is what makes it REACH an emission -- an emitted successor "
+     "specification is composed content ABOUT the store, neither recall nor "
+     "exactly derive, so R8 clause 4's rule decides it unchanged and its item "
+     "carries `generated` lineage. Registered against R10 and not against §5 L7 "
+     "because what is ratified here is the REACH: the frozen Layer-8 machinery "
+     "marks a re-ingested emission at NO rung (own_generation false, lineage_of "
+     "None, description_of false), which would call it an observation of the "
+     "world -- §5 L9's capital crime committed against itself"),
+    ("_l9tasks.py", "GATE_LINEAGE", 1000, (_ruling("R10"),),
+     "R10 clause 2: lineage over the emitted items, keyed on lineage per R8 "
+     "clauses 4 and 5(c) and never by laws/t_provenance_schema.py. An identity, "
+     "tied by every emitting policy. Its companion tagging figure is §4.2's, and "
+     "R10 clause 6(a) settles what an emission's support IS -- reading (B), the "
+     "t's the declared derivation reads, under §4.2.3's CLOSED `aggregate` kind, "
+     "taken on Layer 9's own authority rather than borrowed from R9 clause 4, "
+     "with NO schema form minted and no frozen layer edited"),
+    ("_l9tasks.py", "GATE_B", 1000, (_ruling("R10"),),
+     "R10 clause 2: §4.1's budget law, asserted after EVERY write because §4.1.2 "
+     "refuses mid-stream. It has been an identity since Layer 1 (R5's "
+     "regularization) and it is registered against R10 rather than against §5 L1 "
+     "because what R10 clause 1 ratifies with it is the DECLARED SUBSTRATE "
+     "CONFIGURATION it is asserted at -- budget_cap = raw_cells // 3 PER FUEL, "
+     "ruled here for R6 clause 4's reason and taken at //3 and not //4 because "
+     "at //4 the engine sheds chains and all 40 entities are damaged, and a "
+     "state that has lost its own history is not one a specification can "
+     "honestly be derived from"),
+    ("_l9tasks.py", "CEILING_CAPABILITY", 1, (_ruling("R10"),),
+     "R10 clause 2: the humility ceiling, stated over a CAPABILITY QUANTITY -- "
+     "emissions simultaneously conforming, grounded and tagged, of the declared "
+     "class of 6 -- and NEVER over F, per the Phase 3->4 gate document's §4.1. A "
+     "COUNT and not "
+     "a permille: `1 of 6`, with the headroom READ per R8 clause 7 against "
+     "make_engine(8) measuring 0 BY ARITHMETIC (§7.1 fixes three operations and "
+     "Layer 9 adds none, so an emit op a capped engine does not support is a "
+     "§7.3 scored abstention). 0 would be an identity on the floor and would "
+     "measure nothing; the 1 is slack for the partially capable engine §7.4 does "
+     "not produce, loose in exactly the sense R8 clause 7 ruled Layer 7's 50 and "
+     "R9 clause 2 Layer 8's 10 to be"),
 )
 
 
@@ -1146,6 +1247,34 @@ LAYER_8_SUBSTRATE = "corpora/l8describe"
 LAYER_8_BINDING_RULING = "R9"
 
 REFUSED_LAYER_8_QUANTITIES = ("AUROC", "BRIER", "ECE", "CALIBRATION")
+
+
+# --- the forbidden clause SHAPE (R10 clause 4), added 2026-08-09 -------------
+#
+# A FOURTH shape of kill, and a fourth shape of teeth. R7 clause 1 demoted an
+# ARTIFACT and the registry records that by an ABSENCE. R8 clause 1 refused a
+# whole STOCK and records it by the CONVERSE, a refusal leaving no absence to
+# assert. R9 clause 3 refused a CLAUSE OF A GATE and records it by the refused
+# cell acquiring no constant. R10 refuses nothing -- it is the first of the last
+# four Stage As to measure every cell it was handed -- but it forbids a clause
+# SHAPE, and what must go red is the later diff that states a Layer-9 clause in
+# the shape a human ruled out.
+#
+# The shape is §5 L7's NOVELTY, read as a byte comparison against the store.
+# The Phase 3->4 gate document's §5.3 carried the constraint to Layer 8 and R9
+# clause 5 carried
+# it forward; R10 clause 4 carries it to a layer neither reaches, and PRE-READ
+# §6.3 records that the REASONING is stronger here than at Layer 8: a successor's
+# specification is ABOUT the predecessor's store, so its bytes may lawfully
+# coincide with it, and an engine penalized for that coincidence would be
+# penalized for being right. No clause of R10 clause 2 cites novelty and no
+# Layer-9 constant may.
+
+LAYER_9_CONSTANTS_FILE = "_l9tasks.py"
+LAYER_9_SUBSTRATE = "corpora/l9birth"
+LAYER_9_BINDING_RULING = "R10"
+
+FORBIDDEN_LAYER_9_CLAUSE_SHAPES = ("NOVELTY",)
 
 
 # --- helpers ----------------------------------------------------------------
@@ -1495,6 +1624,103 @@ def trial_no_layer_8_clause_cites_auroc():
                     "cannot be a theorem an artifact carries and R7 clause 3(a)'s "
                     "n/a DISQUALIFIES. A constant here reopens a refusal a human "
                     "ruled on" % (LAYER_8_CONSTANTS_FILE, const, forbidden))
+
+
+def trial_no_layer_9_clause_cites_novelty():
+    """`R10` clause 4's forbidden clause SHAPE — the fourth shape of teeth.
+
+    `R7` clause 1 demoted an **artifact** and the registry records it by an
+    absence; `R8` clause 1 refused a whole **stock** and records it by the
+    converse; `R9` clause 3 refused a **clause of a gate** and records it by the
+    refused cell acquiring no constant. `R10` refuses **nothing** — it is the
+    first of the last four Stage As to measure every cell it was handed — so the
+    thing that needs teeth here is different again: it forbids a clause
+    **shape**, and what must go red is the later diff that states a Layer-9
+    clause in the shape a human ruled out.
+
+    Four things together, none of which is a check on its own:
+
+      * every Layer-9 registry row cites `R10`, and cites it **alone** — `§5`
+        states no Layer-9 threshold at all, so a row pairing one with a `§5`
+        clause would be citing a clause that does not exist, which is `R9`
+        clause 2's finding one layer on;
+      * every Layer-9 row names the **clause** of `R10` it is ratified by, since
+        a Layer-9 row's whole authority is one entry and the clause is the only
+        thing that says *which* holding it applies;
+      * no Layer-9 row and no constant in the Layer-9 constants file names
+        **novelty** — `R10` clause 4 forbids a Layer-9 clause to cite it in `§5
+        L7`'s byte-comparison-against-the-store form, because a successor's
+        specification is *about* the predecessor's store and its bytes may
+        lawfully coincide with it;
+      * and `R10` itself still records the binding **and** the constraint, so an
+        entry that kept the numbers and dropped either cannot stand behind the
+        rows.
+
+    `R9` is deliberately **not** required on any row and its absence is the
+    point: `R10` carries `R9` clauses 4, 5 and 6 by **reasoning and not by
+    authority**, which `R9` clause 7 requires to be said out loud, so a row that
+    cited `R9` would be borrowing an authority the entry declined to borrow.
+    """
+    ruling_ids = set(entry_id for entry_id, _title in _entries())
+    require(LAYER_9_BINDING_RULING in ruling_ids,
+            "%s is not an entry in BOUNDARY-RULINGS.md, so the Layer-9 constants "
+            "cite an authority that does not exist"
+            % (LAYER_9_BINDING_RULING,))
+
+    entry = _entry_body(_read_text(RULINGS_PATH), LAYER_9_BINDING_RULING)
+    # Prose wraps; the sentences below are matched on whitespace-normalized text
+    # so a reflowed paragraph is not mistaken for a deleted holding — the form
+    # `trial_boundary_rulings_exists_and_is_well_formed` established above.
+    flat = " ".join(entry.split())
+    require(LAYER_9_SUBSTRATE in flat,
+            "%s must name the artifact it binds" % (LAYER_9_BINDING_RULING,))
+    require("may **not** cite novelty" in flat,
+            "%s no longer records the forbidden clause shape. An entry that kept "
+            "five ratified numbers and dropped the constraint carrying "
+            "the Phase 3->4 gate document's §5.3 and R9 clause 5 forward would leave "
+            "the "
+            "constraint in prose nobody enforces" % (LAYER_9_BINDING_RULING,))
+    require("ONE CLAUSE WIDE" in flat,
+            "%s no longer records that the gate is one clause wide. Four of the "
+            "five cells are identities any functioning Layer-1 engine attains "
+            "for free, so R2 obligation 2 rests on emission groundedness ALONE — "
+            "an entry that dropped that sentence would be five numbers with the "
+            "reason they discriminate removed" % (LAYER_9_BINDING_RULING,))
+
+    rows = [row for row in AUTHORIZED_GATES if row[0] == LAYER_9_CONSTANTS_FILE]
+    require(len(rows) == 6,
+            "R10 clause 2 ratifies all FIVE of Layer 9's cells and none is "
+            "refused, in SIX rows because §2.3's lineage/promotion cell states "
+            "two numbers; the registry carries %d Layer-9 rows" % (len(rows),))
+    for rel, const, _value, authorities, note in rows:
+        cited = [clause for doc, clause in authorities
+                 if doc == "BOUNDARY-RULINGS.md"]
+        require_equal(cited, [LAYER_9_BINDING_RULING],
+                      "%s::%s cites %r. A Layer-9 row cites %s and nothing else: "
+                      "§5 states no Layer-9 threshold for one to pair with, and "
+                      "R10 carries R9's reasoning without its authority"
+                      % (rel, const, cited, LAYER_9_BINDING_RULING))
+        require("R10 clause" in note,
+                "%s::%s does not name the clause of %s it is ratified by"
+                % (rel, const, LAYER_9_BINDING_RULING))
+        for forbidden in FORBIDDEN_LAYER_9_CLAUSE_SHAPES:
+            require(forbidden not in const.upper(),
+                    "%s::%s names %s. R10 clause 4 forbids a Layer-9 clause to "
+                    "cite novelty in §5 L7's byte-comparison-against-the-store "
+                    "form: a successor's specification is ABOUT the "
+                    "predecessor's store, so its bytes may lawfully coincide "
+                    "with it and an engine penalized for that coincidence is "
+                    "penalized for being right"
+                    % (rel, const, forbidden))
+
+    declared = _module_gate_constants(os.path.join(TRIALS_DIR,
+                                                   LAYER_9_CONSTANTS_FILE))
+    for const in sorted(declared):
+        for forbidden in FORBIDDEN_LAYER_9_CLAUSE_SHAPES:
+            require(forbidden not in const.upper(),
+                    "%s::%s names %s. R10 clause 4 forbids the shape, and a "
+                    "constant nobody registered would be the quiet way to state "
+                    "a clause in it" % (LAYER_9_CONSTANTS_FILE, const, forbidden))
 
 
 def trial_no_trial_applies_an_undeclared_gate():

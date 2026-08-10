@@ -943,3 +943,78 @@ supersedes so a reader of `§2.1` can find it from the entry: `R9` clause 3 name
 **And the pin moved in this same commit**, which is `§6.2`'s own sentence — *"the
 pin can only change in a commit that also carries the ruling authorizing the
 change"* — so this append is visible where a reviewer sees it and is never quiet.
+
+---
+
+## Appended note — 2026-08-09 ([L8] [RULING] R10 recorded)
+
+**This is the second append to this document, and it is the last one this
+document's own schedule provides for.** `BOUNDARY-RULINGS.md R10` is the entry
+`§6.1`'s closing sentence — *"Layer 9 repeats the same arc from its own Stage A
+with its own ruling"* — scheduled, and `§6.2` sends every deferred number to. It
+ratifies **all five** of `§2.3`'s Layer-9 threshold cells and **refuses none**,
+which is the first time in four rulings that can be said. **No number is written
+here**, `§2.3`'s rows and every `threshold` cell in this document are
+**untouched**, and `trials/laws/t_boundary_high.py`'s no-number check is
+unchanged and green after all of `R10`'s wiring landed — the deferral surviving
+its own discharge is the property that mutation exists to keep, and it matters
+more today than it did at `R9`, because these are the **last** cells this
+document defers.
+
+**Where `§2.4` clause 4 stops holding.** It says that until each number acquires
+authority *"**no Layer-8 or Layer-9 gate binds on anything**, which is what the
+absence of any Layer-8 row in `trials/laws/t_rulings.py`'s registry says in that
+registry's own structure."* `R9` ended the Layer-8 half. `R10` clause 1 ends the
+Layer-9 half: **both sides of the Layer-9 gate — ascension and humility — bind on
+`corpora/l9birth`**, in one clause, for `R6` clause 1's reason, with the
+artifact's **declared fuel population, declared successor specification and
+declared substrate configuration** (`budget_cap = raw_cells // 3` per fuel)
+frozen alongside its bytes and part of what the ruling binds. The registry now
+carries **six Layer-9 rows** for `§2.3`'s five cells — the *lineage / promotion*
+cell states two numbers — each citing **`R10` alone**, because `§5` states no
+Layer-9 threshold for one to pair with. That sentence of `§2.4` keeps its
+original text; what stops holding is the state of the world it described.
+
+**And where `§2.3`'s deferral stops holding, cell by cell.** Each of its five
+`threshold` cells reads `DEFERRED — Stage A + ruling`; each is now discharged in
+the one place `§6.2` puts it. The numbers are in `R10` clause 2 and in
+`trials/_l9tasks.py`, not here. What `§2.3` settled — the quantities, their
+denominators and their `§7` surfaces — is **unchanged and was not renegotiated**,
+which is `§2.4` clause 1 honoured: the Stage A that measured them took every
+instrument as this document fixed it. One consequence of that fixing is worth
+recording beside the row it belongs to: `§2.3`'s **successor conformance** row
+names *"the frozen Layer-1 battery, **unchanged**"*, and `R10` clause 3 rules
+that the battery is applicable to a successor **as numbers and not as trial
+functions** — `ascension/l1/t_retention.py` binds `adapters.l1` at module import
+and its trials take no engine parameter, so the frozen functions cannot be
+pointed at a successor at all, and the lawful discharge is a **third artifact**
+asserted to agree with the frozen one, the frozen one right if they disagree
+(`trials/_l1score.py`). **`§2.3`'s row is not amended by this note**: `R10`
+clause 7 says that if a human reads clause 3 as amending it, *"the correct
+instrument is a superseding entry that names `§2.3` and says so, and this draft
+does not presume it"* — and this note does not presume it either. The row's
+instrument sentence stands; what is recorded here is where a reader of it will
+find the reading it is applied under.
+
+**What is still deferred, and it is not a threshold.** `§4.2` reserves Layer 9's
+impossibility kind to that layer's **Stage B**, *from measurement, by the
+document that measures it*; `R10` clause 7 records that it does not mint one and
+that the taxonomy stands at **five**. `§6.4`'s three unresolved items are
+unresolved still: the `real-sessions/v2` freeze stays **STOPPED** awaiting its own
+R-numbered ruling, `README-l7 §4`'s `ECE` residual stays open, and no frozen text
+is reinterpreted.
+
+**Why this note is here and not beneath `§2.3`.** For `R9`'s reason, unchanged:
+this document is **append-only against git history** — `trials/laws/t_boundary_high.py`'s
+third check requires every committed version to remain a **byte-exact prefix** of
+the file on disk — so a note inserted beneath the section it supersedes would
+break the discipline the note exists to honour. It is appended at the end, which
+is *below* `§2.3` in the only sense the prefix property permits, and it names the
+sections it speaks to so a reader of `§2.3` or `§2.4` can find it from the entry:
+`R10` clause 1 names `corpora/l9birth`, clause 2 names `§2.3`'s cells, and both
+sections are named here.
+
+**And the pin moved in this same commit**, its second move, which is `§6.2`'s own
+sentence — *"the pin can only change in a commit that also carries the ruling
+authorizing the change"* — so this append is visible where a reviewer sees it and
+is never quiet.

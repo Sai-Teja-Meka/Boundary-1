@@ -24,6 +24,18 @@ not of any policy's score:
   Layer-1 battery binds `adapters.l1` at import and cannot be pointed at a
   successor, so the numbers Layer 9 cites are `_l1score`'s and the citation is
   checked against the frozen trial's own constants.
+
+**Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** Three of the four
+properties above are now **terms of a ruling** rather than findings of a Stage A,
+and each trial below says which: the varying-core theorem is what `R10` clause 1
+rests the substrate on (*"the artifact carries a theorem, which is what makes
+this layer measure anything"*), the borrowed instrument is `R10` clause 3's
+**sixth species of gate clause** together with its one lawful discharge, and the
+two lawful readings are `R10` clause 5's — *where two lawful readings of one
+state disagree, the artifact declares the reading or the answer abstains*.
+Nothing here is weakened and no recorded figure moves: these are properties of
+the artifact, they were true before the entry and they are what the entry was
+taken on. What advances is the citation.
 """
 
 import ast
@@ -143,6 +155,16 @@ def trial_the_derived_specifications_are_pairwise_distinct_on_the_varying_core()
     emitter whose emission does not depend on its fuel matches at most one fuel
     on each varying-core field, so it forfeits at least `d x (K - 1)` of the
     `S x K` denominator whatever else it gets right.
+
+    **Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** `R10` clause 1
+    rests the substrate on this trial **by name** — *"AND THE ARTIFACT CARRIES A
+    THEOREM, which is what makes this layer measure anything"* — and clause 2
+    reads the bound off it as the second half of how `R2` obligation 2 is
+    discharged: 583 by arithmetic over the whole fuel-independent family, 479
+    measured at that family's best available fixed choice, against a strongest
+    baseline of 625 and a gate of 1000. Nothing below changes. `R9` clause 6's
+    reasoning is still carried WITHOUT its authority, which `R9` clause 7
+    requires to be said out loud and clause 1 says again in the entry's own text.
     """
     fixture = T.stage_a()
     artifact = fixture["artifact"]
@@ -277,6 +299,23 @@ def trial_two_lawful_readings_disagree_and_the_artifact_declares_which():
     its key takes — `_l9derive.REACH_READING`, with `UNREAD_TIERS` naming what
     is left out. `PRE-READ §4.2(c)`'s candidate clause is what
     `RULING-R10-DRAFT.md` proposes on the strength of it.
+
+    **Note added 2026-08-09 (`[L8] [RULING]` R10 recorded).** The candidate is
+    now **clause 5**, and it binds every clause of any layer whose answer depends
+    on which of two lawful readings of one state is taken: *where two lawful
+    readings of one state disagree about the same question, an engine may not
+    silently pick one — either the artifact declares the reading, or the answer
+    abstains.* It is `R6` clause 3's instrument one register down. This trial is
+    the measurement the clause was ruled on, and it is unchanged; what the entry
+    adds is the **price**, stated in the clause rather than in a footnote — the
+    rival reading is honest, capable, conforms at 1000 and scores **562**, is
+    scored wrong for reading lawfully, and the ruling accepts that knowingly,
+    against the alternative in which both score 1000 and the cell measures
+    nothing. The consequence for the successor is recorded with it: no fuel's
+    derived specification carries an `intend` shape, so a successor built from
+    this self-model has no codec for a kind its parent can still return
+    byte-exact — a declared reading does not make that false, it makes it
+    **visible**.
     """
     fixture = T.stage_a()
     engine = fixture["engine"]
@@ -437,6 +476,30 @@ def trial_the_frozen_layer_1_battery_cannot_be_pointed_at_a_successor():
     of). So a Layer-9 conformance number is `_l1score`'s and the sentence a
     Stage A may honestly write is the weaker one. What this trial keeps true is
     that the citation cannot drift from the thing it cites.
+
+    **Note added 2026-08-09 (`[L8] [RULING]` R10 recorded) — THIS IS WHERE THE
+    WELD IS CITED, and the conformance trials of Stage B onward are told to look
+    for it here.** `R10` clause 3 rules the borrowed instrument a **sixth species
+    of gate clause** — after `R5` clause 1's identity, `R5` clause 2's minimizing
+    clause, `R7` clause 3's empty domain, `R8` clause 3's self-reported
+    denominator and `R9` clause 3's subject-matter impossibility — distinguished
+    by a hazard that is none of theirs: **applicability**. Nothing here can be
+    emptied and nothing is self-reported; what can go wrong is that an instrument
+    frozen against one subject does not accept another, and this trial is the
+    measurement that it does not.
+
+    **And the discharge is ruled with the species**, because a species with no
+    lawful discharge is a refusal wearing a species's clothes: the two obvious
+    ways are forbidden (editing the frozen trial, `§9.2`; re-implementing it for
+    the successor, the welding defect `autopsy/memoryagentbench` convicted MAB of
+    at #11) and the only lawful one is a **third artifact** — `trials/_l1score.py`
+    with `ops/packaging/t_scorecard.py::trial_the_generic_l1_scorer_agrees_with_the_frozen_ascension_trial`,
+    **the frozen one right if they disagree**. So *"passes the entire frozen L1
+    suite"* is applicable to a successor **as NUMBERS and not as TRIAL
+    FUNCTIONS**, any document reporting a Layer-9 conformance figure says so in
+    its own text, and the assertions below are what keep the citation from
+    drifting: if a future session ever DOES generalize the frozen battery, this
+    goes **red** rather than stale.
     """
     source = open(FROZEN_L1_TRIAL, "r", encoding="utf-8").read()
     require("from adapters import l1" in source,

@@ -113,7 +113,21 @@ RULINGS_REGISTRY = os.path.join(PROJECT_ROOT, "trials", "laws", "t_rulings.py")
 # no table row, no section -- and check 4 below is unchanged and still green,
 # which is the property that matters most on a ratification: the deferral
 # survives its own discharge.
-SPEC_SHA256 = "9062f5fdc455e2dc9f20bdf557023bc563ba5ce718028c2ee8f135487b634c5d"
+#
+# Note added 2026-08-09 ([L8] [RULING] R10 recorded). THE PIN MOVES A SECOND AND
+# LAST TIME, in the commit that appends BOUNDARY-RULINGS.md R10 -- again exactly
+# what §6.2 says the pin is for. What changed is again an APPEND at the end of
+# the document: a dated note recording where §2.4 clause 4's "no Layer-8 or
+# Layer-9 gate binds on anything" stops holding for its remaining half, and where
+# §2.3's five deferred cells are discharged. R10 clause 1 binds both sides of the
+# Layer-9 gate on corpora/l9birth with its declared configuration, and clause 2
+# ratifies all five cells and refuses none. NOTHING ELSE IN THE DOCUMENT MOVED --
+# no threshold cell, no table row, no section -- and check 4 below is unchanged
+# and still green ON THE SESSION THAT RATIFIED THE LAST FIVE CELLS IT DEFERS,
+# which is the strongest form of the property this pin exists to make visible.
+# §2.3's conformance row is NOT amended: R10 clause 7 declines to presume it and
+# no directive asked for it, so the note records the reading and leaves the row.
+SPEC_SHA256 = "113e87b5b776f0039da2b24524d9b6f21ec0abf0fe2590ea17116f40431941fd"
 
 # The one string a threshold cell may carry. No digit, by construction.
 DEFERRAL_TOKEN = "DEFERRED — Stage A + ruling"
