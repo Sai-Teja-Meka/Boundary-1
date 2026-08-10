@@ -74,6 +74,17 @@ Per `CLAUDE.md §1`, every session reads the most recent layer's README
 > `core/layers/`* — so the rule was never wrong and only its worked example was.
 > Recorded under `R6` clause 3; no historical line rewritten.
 
+> **Note added 2026-08-10 (`[L9] [PULSE]`, the final PULSE) — and this is the
+> last time this note is owed.** The note directly above says **`README-l8.md`**;
+> the most recent layer's README is now **`README-l9.md`**, Layer 9 having been
+> claimed at `[L9] [ASCEND]` (`BOUNDARY.log` line 60). `§5`'s ladder has nine
+> rows and `BOUNDARY-HIGH.md §6.1`'s schedule ends with the Layer-9 arc, so
+> **there is no tenth layer to date this parenthetical again** — the worked
+> example is now permanently correct, which is a thing no earlier session could
+> have written. `CLAUDE.md §1.3`'s rule is unchanged and still governs either
+> way. Recorded under `R6` clause 3; no historical line rewritten and nothing
+> frozen touched.
+
 - **Layer 7 — Generation** — `l7_generation.py` (`README-l7.md`). The first layer
   that returns an item **the store never held**, and the first that has to say so
   about itself. `generate(cue)` is a `query` **op** and not a fourth verb (`§7.1`
