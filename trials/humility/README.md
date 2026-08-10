@@ -197,3 +197,39 @@ lower layer to cap against. Its null-engine (`layer_cap = 0`) baseline lives in
 > where the frozen engine reaches 0. `IMPOSSIBILITY.md`'s fifth kind — **absent
 > self-reference** — is unedited, and `README-l8 §4.4` carries the taxonomy in its
 > Phase-4 form.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-9 Stage B — the ladder's last
+> humility trial).** `humility/l9/` is born with `t_birth.py` and its mandatory
+> `IMPOSSIBILITY.md`, and it is **green this session**: pre-Layer-9,
+> `make_engine(8)` *is* the whole engine, so a capped run at **0 of 6** against
+> `R10` clause 2's ceiling of **1 of 6** is the very fact the Layer-9 gate needs
+> Layer 9 for. The measure is `BOUNDARY-HIGH.md §4.1`'s and is **never `F`** —
+> `ATTAINABILITY.md §6.3` records that nothing in Layer 9's arithmetic is
+> `F`-shaped at all — and the denominator is the artifact's declared fuel
+> population **whole**, so no engine can empty it. The `1` is **read**: the witness
+> reaches 6, so the headroom is five and the slack is for the partially capable
+> engine `§7.4` does not produce.
+>
+> **All five ratified cells are measured on the capped ground**, not the
+> flattering subset: conformance **0 of 24** and groundedness **0 of 48** as plain
+> numbers over artifact-owned denominators, `lineage` **n/a** over the one
+> denominator the engine reports about itself — which `R8` clause 3(c)
+> **disqualifies** — and `promotion = 0` and `B = 1000` **tied** by an engine that
+> emits nothing, the tie stated rather than left implicit.
+>
+> Its `IMPOSSIBILITY.md` names the **sixth and last** kind in the ladder, which
+> `R10` clause 7 reserved to exactly this document: after absent bits (L4), absent
+> machinery (L5), absent order (L6), absent generativity (L7) and absent
+> self-reference (L8), **absent instantiation** — *an engine that can specify a
+> successor cannot instantiate one.* The separation from the fifth kind is a
+> **measurement and not an argument**: a bench over the capped engine's whole
+> census vocabulary reaches exactly **one** of the eight declared specification
+> fields (`reach`, correct on all six fuels, tagged and grounded), so **6 of the
+> 48 groundedness cells are sayable and 0 are emitted** — the subject Layer 8 gave
+> it is present, and the capability is still 0. Both closure properties `§4.2`
+> demands are measured: it **survives a perfect state** (0 at `DEFAULT_BUDGET`,
+> where a class-E policy over the same snapshots reaches 1000 / 1000 / 6) and it
+> is **closed under adding readings** — the artifact's own `_l9derive` is a
+> complete reading that derives all 48 cells and is a *different file* from
+> `_l9build`, which is deliberately not hashed *"because what it produces is a
+> machine and not an answer key."*

@@ -326,6 +326,53 @@ to be final full stop.
 > owes is the naming, from measurement, and the record of where the sentence it
 > falsified stood.
 
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-9 Stage B — the sixth kind is
+> named, and the taxonomy COMPLETES).** The note above ends *"what a Stage B owes
+> is the naming"*, and this is the last Stage B there will be: `§5`'s ladder has
+> nine rows and `BOUNDARY-HIGH.md §6.1`'s schedule ends with Layer 9's own arc.
+> `R10` clause 7 reserved Layer 9's kind to that Stage B — *from measurement, by
+> the document that measures it* — and recorded expressly that
+> `packaging/CATALOG.md §3`'s count *"may not be advanced by anticipation"*. The
+> measurement has now been taken.
+>
+> **`trials/humility/l9/IMPOSSIBILITY.md` names the sixth kind: ABSENT
+> INSTANTIATION** — *an engine that can specify a successor cannot instantiate
+> one.* A capped-8 engine has every bit (a class-E policy over its own snapshot
+> reaches all 48 declared cells), every verb (`§7.1`'s three; `BOUNDARY-HIGH.md
+> §5.2` ratifies that Layer 9 adds none), every order, the generation construct,
+> and — the one Layer 8 gave it — **a term that denotes its own state**. What it
+> lacks is a **range**: every operation it owns lands in the answer language, and
+> `§5 L9` asks for an answer that is a *machine*, judged three fields deep by what
+> it **does**.
+>
+> **The measurement that keeps it from being the fifth wearing a new word** is a
+> bench over the capped engine's whole census vocabulary — twelve declared
+> subjects, the five predicated ones asked at every value the frozen stream
+> carries — against all eight declared specification fields on all six fuels:
+> exactly **one** field is reached (`reach`, correct on every fuel, tagged
+> `aggregate` and carrying `generated` lineage) and seven are reached by nothing.
+> So **6 of the 48 emission-groundedness cells are sayable — 125 permille — and 0
+> are emitted**: the subject is present and the capability is still 0. The bench is
+> asserted in **both** directions, because reaching more would mean the engine can
+> pronounce more of its successor than the document says and reaching none would
+> mean `l8`'s kind was being named twice. Both closure properties `§4.2` demands
+> are measured — it **survives a perfect state** (0 at `DEFAULT_BUDGET`, where a
+> policy over the same snapshots reaches 1000 / 1000 / 6) and it is **closed under
+> adding readings**, with the artifact's own file split as the proof rather than
+> the illustration: `trials/_l9derive.py` derives all 48 cells and is hashed, and
+> `trials/_l9build.py` is deliberately **not**, *"because what it produces is a
+> machine and not an answer key."*
+>
+> **What does NOT move.** There are now **eight** `IMPOSSIBILITY.md` files — `l2`
+> through `l9` — against **six** named kinds, and the paragraph above about `l2`
+> and `l3` stands unedited: they predate the naming, they are absences of
+> machinery in the sense `l5` later got the word for, and they are still not
+> re-labelled. The four rows of the table above, their quotations and their
+> sources are untouched, and no number in this document moves. **The full rewrite
+> is still a `PACKAGE` move's** — and it now has a fixed thing to publish, because
+> a taxonomy whose last member has been named by the last Stage B is final in a
+> sense no earlier count could claim.
+
 ---
 
 ## §4. What a competing system would have to show

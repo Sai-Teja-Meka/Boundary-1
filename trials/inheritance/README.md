@@ -133,3 +133,39 @@ passed one.
 > over the registry's own bytes in `ops/l8/t_l8_composition.py`. So nothing was
 > paid for out of a lower layer, and `anchors/l8.json` pins that as a negative
 > against `anchors/l7.json`'s own frozen figures.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-9 Stage B — the class's LAST
+> extension).** `inheritance/l9/` is born with **eight rows**, one per claimed
+> layer below it, and there will be no ninth: `§5`'s ladder has nine rows and this
+> class re-applies the gates of the layers *below* the current one. Engine-gated
+> until Stage C, plus the class's engine-free wiring check, which is green today.
+>
+> The **Layer-8 row is the new one and it is the one this layer could break**.
+> `R10` clause 4 rules an emission `generated` and puts its marker in engine state
+> keyed by `t`, so a Layer-9 engine owes a ledger its predecessor did not, and
+> every cell it takes is one the interval table, the two prospection tiers, the
+> lineage ledger and the `described` ledger were already competing for —
+> `coverage ≥ 450` and `F ≥ 650` are where an engine that paid for its emission
+> machinery out of introspection dies.
+>
+> **It is replayed at its DECLARED cap and not in budget**, which is this class's
+> one declared exception and is a ruling's doing rather than a preference. Every
+> other row inherits a `§5` clause, and `§5` states its numbers without a
+> substrate, so the class supplies the most generous cap it can and reads a
+> shortfall as a regression. `§5` states **no Layer-8 threshold at all**: that
+> gate's whole authority is `R9`, clause 1 binds it *at the declared substrate
+> configuration*, and clause 6 rules the properties it needs to be properties of
+> the `(artifact, engine, cap)` **triple**. Measured on the frozen Layer-8 engine,
+> the generous cap is the **looser** ruler and not the stricter one — `coverage
+> 473` / `F_core 662` in budget against `514` / `711` at the declared cap.
+>
+> **And Layer 8's REFUSED cell is asserted as a refusal, never as a number.** `R9`
+> clause 3 refuses that layer's calibration cell and forbids any Layer-8 clause to
+> cite `AUROC`, so the row gates five quantities and none is a `§3.4` one: `ECE` is
+> computed and **reported ungated**, and `AUROC` is asserted `n/a` as the refusal's
+> own ground rather than compared against anything. The **Layer-6 row stays the
+> ranking question's only home in the file**, asserted by an `ast` scan of the file
+> itself: `GATE_L6_AUROC` is the one `AUROC` constant in it, and a second would be
+> a calibration clause arriving at a layer that refused one. The Layer-8 numbers
+> are **imported** from `trials/_l8tasks.py` and never copied, because `§5` states
+> none and `R9`'s Enforcement gives them one home.

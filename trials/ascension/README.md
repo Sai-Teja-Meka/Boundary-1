@@ -780,3 +780,41 @@ six clauses sharing it.
 >
 > No trial was added to `l9/`, no number moved, and no engine exists: `R2`'s
 > standing step still orders Stage B through Stage E **after** this entry.
+
+> **Note added 2026-08-09 (`[L8] [ASCEND]`, Layer-9 **Stage B** — the ladder's
+> last battery).** `l9/` gains `t_birth.py` and `STAGE-B.md`, and the sentence
+> above that *"no trial was added to `l9/`"* is where the Stage-A record stops
+> describing this directory. `R2`'s standing step is executed at its middle step:
+> the battery applies `R10` clause 2's ratified cells to an **engine that does not
+> exist**, so **ten of its eleven trials are engine-gated skips** and the standing
+> checkpoint is the one Layers 4–8 left at the same point — **humility green +
+> ascension skipped**. The eleventh is `R10` clause 4's forbidden clause **shape**,
+> which binds a *clause* and not a behaviour, so it is engine-free and green from
+> the day it is written.
+>
+> What it carries that Stage A could not: the **key recomputed** from the engine
+> under test with the class-O oracle re-scored against it (`R2` obligation 1
+> re-run rather than quoted); the **varying-core theorem recomputed on that key**
+> and required to bound a fuel-independent emitter strictly below the gate, which
+> a one-clause-wide gate has to check or it is asserting an identity whose
+> discriminating power nobody looked at; **groundedness in both halves**, derived
+> and exhibited; the **promotion ladder with a caller**, three deep; `§4.2` on an
+> emission under clause 6(a)'s reading (B); and the **declared reading** asserted
+> as a property of the *disagreement* between the two lawful folds of the engine's
+> own state.
+>
+> Five things are **not** gated and each is recorded as a restraint rather than
+> discovered later: `tagging` (which `§4.2` binds directly, so no constant is
+> declared for it), any `§3.4` quantity, any `F` clause, a confidence **value**,
+> and an accessor for `R10` clause 4's marking. The batteries were validated
+> **bidirectionally** against mock `§7` engines before being frozen — twelve mocks
+> that must die and four lawful policies that must survive — and the two
+> over-tightenings that caught are fixed and reported in `STAGE-B.md §5.2`.
+>
+> **NO R11 is drafted.** No binding gap surfaced that `R10` does not cover, and
+> the four items that stay open — what a Layer-9 engine must hold in order to
+> emit, the marking's op name, `README-l7 §4`'s `ECE` residual and
+> `real-sessions/v2` — are **named** in `STAGE-B.md §7` so their absence from a
+> ruling is a recorded decision rather than a silence. `l9/` still declares no gate
+> constant: the battery **imports** the five it applies, and `ops/l9/t_stage_b.py`
+> asserts that the imported set is exactly those five.
