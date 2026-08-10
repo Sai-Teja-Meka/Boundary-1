@@ -70,6 +70,32 @@ MANIFEST_FILENAME = "MANIFEST.json"
 #
 # Deterministic, library-light, and stated as data so a reader can audit the
 # whole scrub without reading code. Each entry is (family, pattern, why).
+#
+# 2026-08-10 (`R11` clause 1) — THE INSTRUMENT BELOW IS UNTOUCHED, and the note
+# is here because this is where a later reader will look for the change that was
+# NOT made.
+#
+# `[L7] [PACKAGE]` ran this scrub over a candidate `v2` and it found exactly one
+# thing in 601 257 bytes: family `long_hex`, and the match was `v1`'s own
+# recorded corpus checksum, written in full inside the `[L4] [PACKAGE]` session
+# summary at store `t = 25`. That stopped the freeze
+# (`real-sessions/V2-FREEZE-STOPPED.md`), and one of the three shortcuts a
+# session was refused was *narrowing `long_hex` so it does not match* — relaxing
+# the instrument to admit the finding, against this repository's standing **fix
+# or withdraw, never relax**.
+#
+# `R11` clause 1 disposes of the finding the other way, by POLICY and not by
+# exception: a checksum written into session-summary prose is written at EIGHT
+# hex characters, uniformly and forward-binding on every `remember`, and the one
+# historical lapse is brought under that same decision — the decision at `t = 25`
+# already shortened two of the three checksums it named. So `SCRUB_PATTERNS` is
+# exactly what it was: `long_hex` keeps its 32-character threshold and its stated
+# reason, and every other family is unchanged. The store was brought to where
+# this instrument already pointed; the instrument did not move.
+#
+# `ops/packaging/t_real_sessions_v2.py` holds both halves — that the scrub over
+# the committed store now finds NOTHING, and that this tuple still reads as it
+# does — so neither the policy nor the refusal can lapse quietly.
 
 SCRUB_PATTERNS = (
     ("email",

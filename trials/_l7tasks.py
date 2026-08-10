@@ -1101,7 +1101,27 @@ def _substrate_rows():
                 "composition"))
 
     if real_sessions.real_entries():
-        payloads = real_sessions.payloads()
+        # 2026-08-10 (`R11` clause 2) — the REAL row reads the PINNED version.
+        #
+        # As frozen at `[L6] [RULING]` this line read `real_sessions.payloads()`,
+        # the late-bound `LATEST` default, and that sentence is what this note
+        # amends rather than hides: when it was written there was one version, so
+        # `payloads()` WAS `payloads("v1")` and the two spellings could not be
+        # told apart. `[L7] [PACKAGE]` measured what a `v2` would do to it —
+        # the row would keep the label `real-sessions/v1` while carrying `v2`'s
+        # payloads, and the surveyed answerable population would move from
+        # 85 954 to 85 979, turning `ascension/l7`'s frozen
+        # `require_equal(total, 85954)` red FOR A REASON THAT IS NOT ITS OWN
+        # FINDING (the property is unshaken: the same instrument reads
+        # `absent = 0` on the live store, so a `v2` joins `R8` clause 1's refused
+        # class and forces no composition — what moves is the POPULATION, never
+        # the PROPERTY). `R11` clause 2 rules PIN over supersede, so 85 954 goes
+        # on describing the same 25 events it has always described, BY LAW AND
+        # NOT BY LUCK. Nothing else in this function moves and
+        # `substrate_survey()` returns the same total before and after; the
+        # change is a SHAPE, which is why `ops/packaging/t_real_sessions_v2.py`
+        # reads this call site by `ast` and requires the literal.
+        payloads = real_sessions.payloads("v1")
         out.append(("real-sessions/v1", payloads, list(payloads),
                     "none — there is no answer key",
                     "the REAL corpus is exempt from the byte-match law and "
