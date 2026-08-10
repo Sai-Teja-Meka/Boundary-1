@@ -169,3 +169,24 @@ passed one.
 > a calibration clause arriving at a layer that refused one. The Layer-8 numbers
 > are **imported** from `trials/_l8tasks.py` and never copied, because `§5` states
 > none and `R9`'s Enforcement gives them one home.
+
+> **Note added 2026-08-10 (`[L9] [ASCEND]`, Layer-9 Stages C+D+E — the class's last
+> engagement, and a DEFECT it found).** `inheritance/l9`'s eight rows are engaged
+> and green at cap 9: Layers 1–7 in budget (no pressure, no excuse) and the
+> Layer-8 row at its declared cap, with `§5 L7`'s own gate on `corpora/l7compose`
+> and `R9` clause 2's five on `corpora/l8describe` both holding on an engine that
+> added a ledger neither of them knew about. Layer 8's **refused** cell is
+> asserted as a refusal and never as a number.
+>
+> **And the class found the one defect this arc had.** Six rows passed the engine
+> to their scorers under the bare name `l8`, carried over unrenamed from
+> `inheritance/l8`, whose local for the engine under test *is* `l8`. Every one of
+> those trials calls `_engine()` on its first line, so until the adapter existed
+> each raised `SkipTrial` **before** its body ran and the `NameError` could not
+> fire — **the standing checkpoint *humility green + ascension skipped* is, for
+> this class, also *inheritance unexecuted***. The repair was thirteen
+> `ast`-located Name loads and nothing else moved; the file's own note of
+> 2026-08-10 records it and
+> `ops/l9/t_l9_emission.py::trial_the_inheritance_battery_binds_only_the_engine_under_test`
+> makes it un-widenable. **A future ladder should validate this class against a
+> mock at its own Stage B**, as the ascension battery already is.

@@ -105,6 +105,44 @@ the state it reads; the Layer-7 rows above a **lineage ledger** written by
 ledger**, also outside every eviction phase and also written by `ingest`. A
 Layer-9 engine inherits all of it at once, and whatever it must hold to record
 what it emitted is new state beside all of it.
+
+## Note added 2026-08-10 (`[L9] [ASCEND]` layer-9 stages C+D+E) — A STAGE-B DEFECT, REPAIRED
+
+**Found by Stage C on the first run this file could ever have**, and recorded
+here rather than smoothed over, because it is a finding about the split and not
+only about a file. Six rows — Layers 2, 3, 4, 5, 6 and 7 — passed the engine to
+their scorers under the bare name **`l8`**, carried over unrenamed from
+`inheritance/l8/t_inheritance.py`, whose local for the engine under test *is*
+`l8`. This file binds its engine to `l9` (`l9 = _engine()`), so those thirteen
+loads named nothing at all and every one of the six raised **`NameError`**.
+
+**Why Stage B could not see it, which is the part worth keeping.** Each of those
+trials calls `_engine()` on its first line, and until `trials/adapters/l9.py`
+existed that raised `SkipTrial` **before** the body ran. A skipped trial's body is
+never executed and never imported into a namespace check, so the standing
+checkpoint *humility green + ascension skipped* is, for this class, also
+*inheritance unexecuted* — the batteries `STAGE-B.md §5` validated against twelve
+mock engines were the **ascension** battery's, and §9 of that document records
+that `inheritance/l9` *"is engine-gated and costs nothing until Stage C"*. It
+cost nothing and it also proved nothing.
+
+**The repair is exactly thirteen tokens and nothing else moved.** Every changed
+byte is a bare `l8` **Name load** rewritten to `l9`, located by `ast` rather than
+by text so no string, comment, docstring, import (`_l8score`, `_l8tasks`) or
+constant (`L8_CORPUS`, `GATE_L8_*`, `LAYER_8_CLAUSES_APPLIED`) could be touched:
+13 insertions, 13 deletions, one per load. **No threshold, denominator, corpus
+binding, reading or assertion changed**, and the change is strictly
+score-increasing in the only direction that matters — six rows go from *not
+executable* to *executing and green*.
+
+**And it is not a licence.** `BOUNDARY.md §9.2` freezes *old layers'* trials, and
+Layer 9 was unclaimed when this ran; what `BOUNDARY-HIGH.md §6.1` forbids a
+Stage C is to **move a number**, and a name that resolves to nothing is not a
+number. So the repair is made un-widenable rather than promised to be narrow:
+`ops/l9/t_l9_emission.py::trial_the_inheritance_battery_binds_only_the_engine_under_test`
+asserts by `ast` that this file contains **no** bare `l8` load and that every
+engine argument in it is the name `_engine()` binds — so the defect cannot return
+and a later session cannot widen "repair" into "rewrite" behind the same word.
 """
 
 from fractions import Fraction
@@ -365,8 +403,8 @@ def trial_layer9_inherits_the_layer2_cue_battery():
     l9 = _engine()
     payloads = _l2tasks.store_payloads()
     cap = _inbudget_cap(payloads)
-    state = _l2score.ingest_store(l8, lambda: _fresh(l9, cap))
-    r = _l2score.score(l8, state)
+    state = _l2score.ingest_store(l9, lambda: _fresh(l9, cap))
+    r = _l2score.score(l9, state)
 
     require(r["cue_C"] >= GATE_L2_CUE_C,
             "cue-C=%d at cap 9, below the §5 L2 gate cue-C≥%d (recovered %d/%d)"
@@ -390,8 +428,8 @@ def trial_layer9_inherits_the_layer3_retention_battery_in_budget():
     for name in _l3tasks.STREAMS:
         bundle = _l3tasks.stream(name)
         cap = _inbudget_cap(bundle["payloads"])
-        state, budget = _replay_in_budget(l8, cap, bundle["payloads"], name)
-        r = _l3score.score(l8, state, name)
+        state, budget = _replay_in_budget(l9, cap, bundle["payloads"], name)
+        r = _l3score.score(l9, state, name)
 
         require_equal(budget["refused"], 0,
                       "%s: %d writes were refused at a cap %d× the stream's own "
@@ -419,8 +457,8 @@ def trial_layer9_inherits_the_layer4_consolidation_battery_in_budget():
     l9 = _engine()
     b = _l4tasks.corpus(L4_CORPUS)
     cap = _inbudget_cap(b["payloads"])
-    state, budget = _replay_in_budget(l8, cap, b["payloads"], L4_CORPUS)
-    r = _l4score.score(l8, state, b)
+    state, budget = _replay_in_budget(l9, cap, b["payloads"], L4_CORPUS)
+    r = _l4score.score(l9, state, b)
 
     require_equal(budget["refused"], 0,
                   "%s: %d writes were refused at a cap %d× the corpus's own "
@@ -468,8 +506,8 @@ def trial_layer9_inherits_the_layer5_prospection_battery_in_budget():
     l9 = _engine()
     b = _l5tasks.corpus()
     cap = _inbudget_cap(b["payloads"])
-    state, budget = _l5score.replay(l8, lambda c: _fresh(l9, c), b, cap)
-    r = _l5score.score(l8, state, b)
+    state, budget = _l5score.replay(l9, lambda c: _fresh(l9, c), b, cap)
+    r = _l5score.score(l9, state, b)
 
     require_equal(budget["refused"], 0,
                   "%s: %d writes were refused at a cap %d× the corpus's own "
@@ -527,8 +565,8 @@ def trial_layer9_inherits_the_layer6_calibration_battery_in_budget():
     l9 = _engine()
     b = _l6score.BATTERIES[L6_CORPUS]()
     cap = _inbudget_cap(b["payloads"])
-    state, budget = _l6score.replay(l8, lambda c: _fresh(l9, c), b, cap)
-    rows = _l6score.observe(l8, state, b)
+    state, budget = _l6score.replay(l9, lambda c: _fresh(l9, c), b, cap)
+    rows = _l6score.observe(l9, state, b)
     r = _l6score.score(rows, b)
 
     require_equal(budget["refused"], 0,
@@ -604,8 +642,8 @@ def trial_layer9_inherits_the_layer7_generation_battery_in_budget():
     l9 = _engine()
     b = _l7score.battery()
     cap = _inbudget_cap(b["payloads"])
-    state, budget = _l7score.replay(l8, lambda c: _fresh(l9, c), b, cap)
-    rows = _l7score.observe(l8, state, b)
+    state, budget = _l7score.replay(l9, lambda c: _fresh(l9, c), b, cap)
+    rows = _l7score.observe(l9, state, b)
     r = _l7score.score(rows, b)
 
     require_equal(budget["refused"], 0,
@@ -648,7 +686,7 @@ def trial_layer9_inherits_the_layer7_generation_battery_in_budget():
     _l7score.assert_denominator_declared(r, rows, b)
     _l7score.assert_self_reported_denominators_are_checkable(r, rows, b)
 
-    _after, rungs, _canon = _l7score.promotion_ladder(l8, state, b)
+    _after, rungs, _canon = _l7score.promotion_ladder(l9, state, b)
     require_equal(len(rungs), 3, "the ladder is three deep (§5 L7)")
     for rung in rungs:
         require_equal(rung["promotion"], GATE_L7_PROMOTION,

@@ -323,6 +323,46 @@ LAYER_9_PRESENT_SINCE_STAGE_B = (
 )
 LAYER_9_STAGE_B_ALLOWED = LAYER_9_STAGE_A_ALLOWED + ("STAGE-B.md", "t_birth.py")
 
+# Note added 2026-08-10 ([L9] [ASCEND] layer-9 stages C+D+E). THE INVENTORY IS
+# ADVANCED BY ITS LAST STEP, FOR THE LAST LAYER THERE IS — `§5`'s ladder has nine
+# rows and BOUNDARY-HIGH.md `§6.1`'s schedule ends with Layer 9's own arc, so
+# after this there is no further stage for any layer and this tuple is the end of
+# the record. Every earlier tuple is left exactly as it was rather than merged, so
+# it still says WHICH step put each path where.
+#
+# THE ABSENCE TUPLE EMPTIES. `LAYER_8_9_ABSENT` above held the two remaining
+# Layer-9 paths — `trials/strain/l9` (Stage D) and `trials/adapters/l9.py`
+# (Stage C) — and BOUNDARY-HIGH.md `§6.1`'s Stage-C and Stage-D rows authorize
+# exactly those two, with the ENGINE moving alongside them. It is left in place
+# with its own note rather than deleted, because a tuple that vanished would take
+# the record of what it once forbade with it; what changes is that
+# `LAYER_9_ABSENT_UNTIL_STAGE_C` below now carries those paths as PRESENCES and
+# the absence loop is asserted over what remains, which is nothing. An empty
+# absence assertion is not a weakening here and could not be one anywhere else:
+# `§5` has no tenth row for a later session to skip ahead to.
+#
+# AND THE `core/layers` SWEEP STOPS, which is the one line in this file that had
+# to change rather than grow. It forbade `l9_` — *"a Layer-9 engine before its
+# gate has an attainability arithmetic, which is the ordering R2 exists to
+# forbid"* — and that ordering was kept: the arithmetic ran at Stage A
+# (`BOUNDARY.log` line 57), `R10` was appended by a human (line 58), the
+# batteries were frozen engine-gated at Stage B (line 59), and only then was
+# `core/layers/l9_birth.py` written. The sweep is replaced by a PRESENCE
+# assertion on that file, so what the line now says is *the engine exists and was
+# built in R2's order* rather than *no engine exists yet* — advanced, never
+# dropped.
+#
+# THE NO-NUMBER PROPERTY IS UNCHANGED AND IS THE POINT, for the last time: every
+# threshold cell of BOUNDARY-HIGH.md still reads the deferral token and carries no
+# digit, ON THE SESSION THAT CLAIMED THE LAYER THOSE CELLS DEFER. The six Layer-9
+# numbers cite `R10`, which is where `§6.2` puts every deferred number and says in
+# its own text is not this document; this session appends nothing to it, moves its
+# pin not at all, and drafts no `R11`.
+LAYER_9_PRESENT_SINCE_STAGE_C = (
+    "trials/strain/l9", "trials/adapters/l9.py",
+    "core/layers/l9_birth.py",
+)
+
 # §6 requires an `IMPOSSIBILITY.md` of EVERY humility trial, and
 # BOUNDARY-HIGH.md §4.2 makes the Layer-9 one carry a further duty: it says which
 # of the named kinds applies or that it is a new one, and a new one is named at
@@ -558,15 +598,27 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                 "of the named kinds applies or that it is a new one, and a new "
                 "one is named at its layer's own Stage B, from measurement, by "
                 "the document that measures it" % (rel,))
-    for rel in LAYER_8_9_ABSENT:
+    for rel in LAYER_9_PRESENT_SINCE_STAGE_C:
+        path = os.path.join(PROJECT_ROOT, *rel.split("/"))
+        require(os.path.exists(path),
+                "%s does not exist. BOUNDARY-HIGH.md §6.1's Stage-C and Stage-D "
+                "rows were executed at [L9] [ASCEND] layer-9 stages C+D+E, after "
+                "the ruling R10 and after the engine-gated batteries, and this "
+                "inventory records it — for the last time, because §5's ladder "
+                "has nine rows and this is the ninth" % (rel,))
+    # The absence tuple is EMPTY as of 2026-08-10 and is asserted over what
+    # remains rather than deleted: see the dated note above
+    # LAYER_9_PRESENT_SINCE_STAGE_C. Every path it once held is a presence above.
+    remaining = [rel for rel in LAYER_8_9_ABSENT
+                 if rel not in LAYER_9_PRESENT_SINCE_STAGE_C]
+    for rel in remaining:
         path = os.path.join(PROJECT_ROOT, *rel.split("/"))
         require(not os.path.exists(path),
                 "%s exists. R2's standing step orders trials and engine AFTER "
-                "the attainability arithmetic, and no Layer-8 or Layer-9 Stage A "
-                "has run — so this trial is where that inventory is kept and it "
-                "is advanced by a session that takes the next step, under a "
-                "dated note, rather than by one that quietly finds it stale"
-                % (rel,))
+                "the attainability arithmetic — so this trial is where that "
+                "inventory is kept and it is advanced by a session that takes "
+                "the next step, under a dated note, rather than by one that "
+                "quietly finds it stale" % (rel,))
 
     # The Layer-9 Stage-A directory, held to what a STAGE A may contain. See the
     # dated note above LAYER_9_PRESENT_SINCE_STAGE_A: the pre-read regime is
@@ -618,17 +670,23 @@ def trial_no_layer_8_or_9_gate_exists_anywhere():
                         "BOUNDARY-HIGH.md §2.4 clause 2 puts each at Layer 9's "
                         "own Stage A"
                         % (LAYER_9_PRE_READ_DIR, entry, ", ".join(smuggled)))
+    # Note added 2026-08-10 ([L9] [ASCEND] layer-9 stages C+D+E). THE SWEEP IS
+    # SPENT. It forbade `l8_` until [L7]'s Stage C and `l9_` until this one, and
+    # in both cases what it was policing is R2's order rather than the file: the
+    # arithmetic (BOUNDARY.log line 57), then the human's ruling (line 58), then
+    # the engine-gated batteries (line 59), then the engine. That order was kept,
+    # so the sweep is replaced by the presence assertion above — and there is no
+    # `l10_` to sweep, because §5's ladder has nine rows. What remains checkable
+    # is the shape of the directory itself, and it is asserted rather than
+    # dropped: every engine file in it belongs to a CLAIMED layer.
     layers_dir = os.path.join(PROJECT_ROOT, "core", "layers")
-    for fname in sorted(os.listdir(layers_dir)):
-        # Note added 2026-08-09 ([L7] [ASCEND] layer-8 stages C+D+E). `l8_` is
-        # no longer swept: the Layer-8 engine exists, and it exists in R2's own
-        # order — Stage A's arithmetic, then R9, then the batteries, then the
-        # engine. `l9_` is still swept, and stays swept until Layer 9's own
-        # Stage A has run and its own ruling has been appended (R9 clause 7).
-        require(not fname.startswith("l9_"),
-                "core/layers/%s exists — a Layer-9 engine before its gate has an "
-                "attainability arithmetic, which is the ordering R2 exists to "
-                "forbid" % (fname,))
+    engines = sorted(f for f in os.listdir(layers_dir)
+                     if f.endswith(".py") and f[:1] == "l" and "_" in f)
+    require_equal(len(engines), 9,
+                  "core/layers holds %d engine files against §5's nine-row "
+                  "ladder: %r. A tenth would be a layer this constitution does "
+                  "not have, and a missing one is a claimed layer undone"
+                  % (len(engines), engines))
 
     registry = _read_bytes(RULINGS_REGISTRY).decode("utf-8")
     require(SPEC_NAME not in registry,
