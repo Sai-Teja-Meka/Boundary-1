@@ -100,3 +100,28 @@ layer replays at its own `layer_cap`, so a new layer never perturbs the ones bel
   the fold read and a tag citing a different but equally-sized set clears every
   clause of `R9` clause 2; and a state hash **after** the three rungs, since the
   ledger is what `R9` clause 5 requires and its content is not any rung's number.
+
+- **`l9.json` — Layer 9 (Birth), and the last anchor file this ladder will have.**
+  `sessions`, `murk` and `l5stream` at `DEFAULT_BUDGET` under `make_engine(9)`
+  pin a **negative** for the fourth time: no frozen corpus carries a
+  successor-specification payload — a theorem `ops/l9/t_l9_emission.py` asserts
+  over the whole registry — so the `born` ledger is empty and costs nothing, every
+  shared shape figure equals `anchors/l8.json`'s own frozen figure for the same
+  corpus, and the canonical bodies differ in exactly two branches: the recorded
+  `layer_cap`, and an **empty** `born`. Its `birth` entry carries
+  `corpora/l9birth` at the DECLARED fuel population and substrate configuration
+  `R10` clause 1 freezes alongside the bytes (`budget_cap = raw_cells // 3` per
+  fuel): every `BOUNDARY-HIGH.md §2.3` quantity, the eight declared specification
+  fields per fuel, the varying-core bound recomputed on this engine's own key, the
+  conformance diagnostic per clause and per corpus that `R10` clause 3 pays the
+  weaker sentence with, the three-rung re-emission ladder with the ledger it
+  leaves — and **four hashes**, because at this layer a score cannot stand in for
+  any of them: `key_sha256`, since `groundedness = 1000` is a ratio against a key
+  and **which** key is not (it is `de5a7cc1…`, the figure `ascension/l9 §6`
+  reports and deliberately does **not** require, met here for a contingent reason
+  the entry states); `emission_sha256` over `(fid, spec, codec, lineage,
+  confidence)`, since `48 of 48` says how many fields were right and not **which
+  machine** was emitted; `support_sha256` over `(fid, kind, support, t_asof)`,
+  since `R10` clause 6(a) binds `support` to the `t`s the fold reads; and
+  `ladder.state_sha256`, since the `born` ledger is what clause 4 requires and its
+  content is not any rung's number.

@@ -233,3 +233,17 @@ lower layer to cap against. Its null-engine (`layer_cap = 0`) baseline lives in
 > complete reading that derives all 48 cells and is a *different file* from
 > `_l9build`, which is deliberately not hashed *"because what it produces is a
 > machine and not an answer key."*
+
+> **Note added 2026-08-10 (`[L9] [ASCEND]`, Layer-9 Stages C+D+E — the ceiling
+> holds against an engine that exists).** `humility/l9/t_birth.py` was green from
+> the day it was written, because pre-Layer-9 `make_engine(8)` *was* the whole
+> engine. With `trials/adapters/l9.py` built, its one engine-gated trial —
+> `trial_the_layer9_engine_capped_to_eight_is_identically_incapable` — engages and
+> holds: `l9_birth.new_state` returns the **frozen Layer-8 state** below its own
+> layer, so `make_engine(8)` IS the self-description engine and answers **no**
+> `emit` op at all. That is the leak this layer was most likely to fail by
+> accident, and `§7.4`'s capping is what makes the failure structural rather than
+> careful. The ceiling stands at **0 of 6** against a ratified `≤ 1`, with the
+> witness at 6 and the headroom five, and the sixth kind — **ABSENT
+> INSTANTIATION** — is the last the taxonomy will name, because `§5`'s ladder has
+> nine rows.

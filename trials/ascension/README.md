@@ -818,3 +818,29 @@ six clauses sharing it.
 > ruling is a recorded decision rather than a silence. `l9/` still declares no gate
 > constant: the battery **imports** the five it applies, and `ops/l9/t_stage_b.py`
 > asserts that the imported set is exactly those five.
+
+> **Note added 2026-08-10 (`[L9] [ASCEND]`, Layer-9 Stages C+D+E — THE CLAIM, and
+> the last note this file will carry).** `core/layers/l9_birth.py` and
+> `trials/adapters/l9.py` exist, and the **ten engine-gated skips** of `l9/`'s
+> Stage B are flipped and clear: successor conformance **1000** (24 of 24 frozen
+> Layer-1 clauses, read AS NUMBERS through `_l1score` per `R10` clause 3), emission
+> groundedness **1000** (48 of 48, **derived** 48 and **exhibited** 48 — both
+> halves separately), `promotion 0` at three rungs with `lineage 1000`, and
+> `B 1000` after every write with `refused 0` at each declared cap. The
+> varying-core bound is recomputed on the key **this** engine induces and is
+> **583**, strictly below the gate, so the one clause this gate is wide is still
+> discriminating on the substrate it was applied to.
+>
+> **`l9/` still declares no gate constant**, and nothing in this directory was
+> edited: `t_birth.py`, `STAGE-B.md`, `ATTAINABILITY.md`, `PRE-READ.md`,
+> `RULING-R10-DRAFT.md` and `t_attainability.py` are byte-identical to what Stage
+> A and Stage B left. A Stage C's job is to make a frozen battery pass, not to
+> negotiate with it.
+>
+> **One number was reported and not required, and it is met.** §6 of the battery
+> reports Stage A's derived-key `sha256` `de5a7cc1…` and declines to require it —
+> *"requiring it would be requiring two states to be one state"*. This engine's key
+> hashes to exactly that, and `anchors/l9.json` pins it as a fact about this engine
+> on this artifact. The restraint was still right: the reason it is met is that
+> Layer 9's one new field is **empty on this artifact**, and a stream carrying one
+> specification-shaped payload would move the hash without anything being wrong.

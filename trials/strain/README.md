@@ -202,3 +202,40 @@ sessions ~5k, murk ~10k, l3stream / l3streamb ~10k each):
   `38/51/50`. Re-ingestion is the CALLER's act, which is what makes it
   suggestibility in the catalogue's literal sense, exactly as `strain/l7`'s three
   generations are.
+
+- `l9/t_birth_strain.py` — birth under strain, at the ladder's top. **The stale
+  self-model**, which is `R10` clause 6(b)'s own cost paid on the claimed engine
+  rather than quoted from `ATTAINABILITY.md §5`: on every declared fuel of
+  `corpora/l9birth`, one further `ingest` leaves the derived specification's
+  `reach` no larger and on five of six strictly smaller
+  (`245→245, 540→539, 825→824, 1106→1105, 1388→1387, 1673→1672`), because a write
+  inside a cap this tight buys its own room by evicting — so a materialized
+  self-model is wrong one event later, the successor built from the stale copy
+  declares a `reach` its parent no longer has, and the engine holds no such copy
+  (asserted branch by branch against its own canonical snapshot). **Dirt**, which
+  is this class's own mandate at a layer whose gate binds on 2 400 clean events:
+  a successor emitted from a state built on **murk's 10 000 events at a third of
+  their raw footprint** (`refused = 0`, occupancy 26 480 of 26 482) clears `§5
+  L1`'s numbers through the borrowed instrument — `F = 1000`, `C = 1000`,
+  `B = 1000`, round trip true — with **both** codec branches exercised, 9 869
+  rows and 131 verbatim, the verbatim ones being `§8.7`'s malformed `glorp`
+  family and the shapes the pressured fold never saw. **Determinism**: two
+  independent replays of one frozen prefix emit byte-identical successors and a
+  state that came off disk emits what the state that wrote it does.
+- `l9/t_successor_seam.py` — the settled seam, asserted as settled on an engine,
+  and the last one. **The marker `R10` clause 4 rules a Layer-9 engine owes**,
+  stated as a DIFFERENCE between two engines rather than against a fixture, which
+  is the upgrade this layer had available and `strain/l5`, `l7` and `l8` did not:
+  given the identical writes at the identical declared cap, the **frozen**
+  Layer-8 engine marks nothing (`described` 0, `description_of` false at every
+  `t`, `own_generation` false, `lineage_of` `None`) because the signature that
+  writes one is `DESCRIPTION_FORM`'s, while the Layer-9 engine marks every one
+  and says so through `§7` alone — `ATTAINABILITY.md §6.4`'s measurement, the one
+  the ruling rests on, stopped being an argument. Authorship is **not** verified
+  and the conservative side is measured: a specification-shaped payload this
+  engine never emitted is marked exactly as one it did. **The mark outlives the
+  episode**: forty re-ingested emissions at the largest fuel's declared cap leave
+  **40 marked and 30 still readable**, the ledger outside every eviction phase,
+  so an engine cannot be made to re-promote a claim it has forgotten the content
+  of BY BEING POOR. **`promotion = 0` at every rung** with `still_generated = 6`
+  beside it, so the zero is a guard and not a silence.

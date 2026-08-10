@@ -115,3 +115,31 @@ Per `CLAUDE.md §1`, every session reads the most recent layer's README
   Layer-7 engine (§7.4) and measures the `R9` clause 2 capability quantity at
   **0 of 74** — absent self-reference, the fifth kind of impossibility in the
   ladder.
+
+- **Layer 9 — Birth** — `l9_birth.py` (`README-l9.md`). The last row `§5` has,
+  and the first whose **answer is not a fact**: `§5 L9` asks for *"a functioning
+  L1 successor from the self-model alone"*, so the value an emission carries is a
+  **machine**, judged three fields deep by what it does. The emission is a
+  `query` **op** and not a fourth verb — `BOUNDARY-HIGH.md §5.2` ratifies it BY
+  NAME, the **fifth** ratification of one argument after `intend` (`R6` clause
+  2), `generate` (`R8` clause 2) and introspection twice — so Layer 9 adds no
+  verb either. **The capability is a VIEW and costs no cell**, and at this layer
+  that is RULED rather than chosen: `R10` clause 6(b) settles *"from the
+  self-model alone"* in favour of a view **from measurement**, because a
+  materialized specification goes stale on the very next write (`reach`
+  1 388 → 1 386, *downward*, since the write evicts to pay for itself). **The
+  obligation is a LEDGER and costs one cell an entry** (`README-l7 §0`'s shape
+  for a third clause): `R10` clause 4 rules an emission `generated`, so `§5 L7`'s
+  `promotion = 0` reaches a re-ingested one and the marker is written by
+  `ingest` — 0 cells on any stream carrying no claim about a successor, which is
+  every frozen corpus. An emission's `Answer` carries three orthogonal things: the
+  **pair** (`spec`, `codec`), a `§4.2` tag under `R10` clause 6(a)'s reading (B)
+  (`kind = "aggregate"`, support the `t`s the fold read), and `generated`
+  lineage. `make_engine(8)` **is** the Layer-8 engine (§7.4) and measures the
+  `R10` clause 2 capability quantity at **0 of 6** — absent instantiation, the
+  sixth kind of impossibility and the last the ladder will name. **The gate is
+  ONE CLAUSE WIDE**: conformance, tagging, lineage and `B` are attained for free
+  by anything that emits a functioning Layer-1 engine, so emission groundedness
+  carries the whole discriminating burden — 375 permille of daylight over the
+  strongest baseline, plus the varying-core theorem that bounds the family it
+  belongs to at 583.
