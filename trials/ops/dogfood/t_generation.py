@@ -42,7 +42,7 @@ from core.serialize import decode, encode
 from core.layers import l2_recall as ledger
 from core.layers import l6_meta_memory as l6
 from core.layers import l7_generation as l7
-from core.layers import l8_self_description as l8
+from core.layers import l9_birth as l9
 from shell.dogfood import consolidate as co
 from shell.dogfood import event as ev
 from shell.dogfood import store as st
@@ -107,11 +107,17 @@ def trial_the_derived_replay_costs_layers_7_and_8_nothing_on_this_fuel():
     body differs from the Layer-6 body in exactly THREE branches and two of them
     are empty ledgers. The name loses its layer number because the claim no
     longer belongs to one.
+
+    **Note added 2026-08-10 (`[L9] [DOGFOOD]`).** The replay moved again, to
+    `l9_birth`, and the advance is made once more: `L9State` adds `born`, which
+    is empty here because a CLAIM ABOUT A SUCCESSOR is something the CALLER
+    writes back and this store's caller never does. Four branches now, three of
+    them empty ledgers, against a Layer-6 body that has not moved.
     """
     records = _records()
     eight, _origin, _s, entities, refused = co.derive(records)
     require(refused is None, "the default cap must admit the whole stream")
-    require_equal(eight.layer_cap, l8.LAYER, "the derived replay must be Layer 8")
+    require_equal(eight.layer_cap, l9.LAYER, "the derived replay must be Layer 9")
     require_equal(eight.lineage, {},
                   "this reading emits no `profile`, so the ledger has nothing to "
                   "record — a non-empty ledger here would mean the engine "
@@ -119,6 +125,9 @@ def trial_the_derived_replay_costs_layers_7_and_8_nothing_on_this_fuel():
     require_equal(eight.described, (),
                   "and no self-description is ever re-ingested, because nothing "
                   "derived is written back to this store (README-l8 §0.2)")
+    require_equal(eight.born, (),
+                  "and no successor specification is ever re-ingested either, for "
+                  "the same reason one layer on (README-l9 §0.2)")
 
     six = l6.make_engine(l6.LAYER, budget_cap=co.DERIVED_BUDGET)
     for record in records:
@@ -127,23 +136,24 @@ def trial_the_derived_replay_costs_layers_7_and_8_nothing_on_this_fuel():
             require(t is not None, "the Layer-6 control replay must not refuse")
 
     require_equal(eight.occupancy, six.occupancy,
-                  "the Layer-8 replay of this store must occupy exactly what the "
+                  "the Layer-9 replay of this store must occupy exactly what the "
                   "Layer-6 replay occupied — README-l7 §0's `where there is "
                   "nothing to record it costs nothing`, and the 2 cells a lineage "
-                  "entry costs or the 1 cell a described entry costs would be "
-                  "visible here")
+                  "entry costs, the 1 cell a described entry costs or the 1 cell "
+                  "a birth entry costs would be visible here")
 
-    body8 = decode(l8.snapshot(eight))["body"]
+    body8 = decode(l9.snapshot(eight))["body"]
     body6 = decode(l6.snapshot(six))["body"]
     require_equal(body8["lineage"], [], "the serialized ledger must be empty too")
     require_equal(body8["described"], [], "and so must the Layer-8 one")
-    require_equal(body8["layer_cap"], 8, "the Layer-8 body records its own cap")
+    require_equal(body8["born"], [], "and so must the Layer-9 one")
+    require_equal(body8["layer_cap"], 9, "the Layer-9 body records its own cap")
     require_equal(body6["layer_cap"], 6, "the Layer-6 body records its own cap")
     differing = sorted(k for k in set(body8) | set(body6)
                        if encode(body8.get(k)) != encode(body6.get(k)))
-    require_equal(differing, ["described", "layer_cap", "lineage"],
-                  "a Layer-8 replay of this store must hold EXACTLY what the "
-                  "Layer-6 replay held apart from the cap it records and two "
+    require_equal(differing, ["born", "described", "layer_cap", "lineage"],
+                  "a Layer-9 replay of this store must hold EXACTLY what the "
+                  "Layer-6 replay held apart from the cap it records and three "
                   "empty ledgers; these branches differ: %s" % differing)
 
 
@@ -160,6 +170,15 @@ def trial_every_rendered_answer_carries_a_provenance_tag_or_is_named_untagged():
     ops and from nowhere else, so what the report names is a bounded seam and not
     a blanket property of the engine — `forgetting` carries a valid `absent` tag
     beside them, which is why the finding is reported as a list of ops.
+
+    **Note added 2026-08-10 (`[L9] [DOGFOOD]`).** `birth` joins the untagged
+    class and the admitted set is widened by exactly that one name, from the
+    engine's own vocabulary rather than by a literal: `README-l9 §1.5` records
+    that the engine leaves the ledger's diagnostic untagged deliberately, because
+    `R10` clause 6(a) takes reading (B) on an EMISSION and for nothing else, and
+    `emit` itself is TAGGED — which this trial checks in the same pass, so a
+    Layer-9 surface that lost the emission's tag could not hide behind the
+    ledger's not having one.
     """
     text, seen, _state, _origin, _entities = _rendered()
     require(seen, "the report must have rendered something")
@@ -182,12 +201,30 @@ def trial_every_rendered_answer_carries_a_provenance_tag_or_is_named_untagged():
             "the diagnostic ops answer with `provenance: null`; if that has "
             "changed, this trial and README.md's closing paragraph are stale")
     for op in untagged_ops:
-        require(op in ("consolidation", "prospection", "calibration", "lineage",
-                       "profile", "count"),
+        require(op in co.DIAGNOSTIC_OPS + co.RESERVED_DIAGNOSTICS,
                 "%r answers untagged and is NOT one of the layers' own "
                 "diagnostics — an ordinary verb losing its tag is a different "
                 "finding and must not pass as this one" % (op,))
-    require("UNTAGGED answers come from the diagnostic ops" in text,
+    require_equal(sorted(co.DIAGNOSTIC_OPS),
+                  ["calibration", "consolidation", "count", "lineage",
+                   "profile", "prospection"],
+                  "the six R9 clause 4 named are the six, and a Layer-9 session "
+                  "may not quietly grow that class")
+    require_equal(sorted(co.RESERVED_DIAGNOSTICS), [co.BIRTH_OP],
+                  "`birth` is the one untagged op the shell COULD serve under "
+                  "reading (B) and declines to; a second name here would be a "
+                  "restraint nobody argued for")
+    emitted = [row for row in seen if row["op"] == co.EMIT_OP
+               and row["status"] == "answer"]
+    require(emitted, "the report must have rendered at least one emission")
+    for row in emitted:
+        require_equal(row["tag"], "aggregate",
+                      "an emission carries R10 clause 6(a)'s reading (B) under "
+                      "§4.2.3's CLOSED `aggregate` kind — no fifth kind is minted")
+        require_equal(row["lineage"], co.GENERATED,
+                      "and R10 clause 4's item-lineage beside it: an emission IS "
+                      "generated, which is what §5 L7's promotion = 0 reaches")
+    require("UNTAGGED answers come from the layers' own diagnostic ops" in text,
             "the report must name the untagged answers rather than launder them")
     require("no gated number moves" in text,
             "and it must scope the finding: no §5 L7 denominator contains a "

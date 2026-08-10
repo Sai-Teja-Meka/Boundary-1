@@ -14,7 +14,7 @@ python3 -m shell.dogfood remember --json -        # a summary as JSON on stdin
 python3 -m shell.dogfood recall graphiti bitemporal
 python3 -m shell.dogfood intend --when-kind attr --when-key layer --when-val-ge 6 \
     --about trials/adapters/INTERFACE.md --surface "…"   # a promise
-python3 -m shell.dogfood consolidate              # the Layer-8 derived view
+python3 -m shell.dogfood consolidate              # the Layer-9 derived view
 python3 -m shell.dogfood consolidate --budget 8000 --cue "graphiti bitemporal"
 python3 -m shell.dogfood status
 ```
@@ -26,7 +26,10 @@ no verb here for the same reason it adds no field to the state — what it adds 
 a number on an answer that already existed. Layer 8 adds none either, and this
 time it is **ratified** rather than merely observed: `BOUNDARY-HIGH.md §5.2`
 rules introspection a `query` op for the fourth time by the argument `R6`
-clause 2 took for `intend` and `R8` clause 2 for `generate`.
+clause 2 took for `intend` and `R8` clause 2 for `generate`. Layer 9 adds none
+either, and `§5.2` ratifies its emission a `query` op **by name** — the fifth
+application of that same argument, and the last, because `§5`'s ladder ends
+there.
 
 Exit codes: `0` success — **including an abstention**, which is a correct answer
 (§3.0); `1` usage/schema error; `2` the state file failed its integrity check;
@@ -693,6 +696,157 @@ would understate the engine, so it is not. It does **not** close that residual a
 `README-l8 §4.3` says why: it is a statement about the census class and no
 evidence either way about a generated item. `measured` is still **0**.
 
+## birth — the successor this store specifies (`[L9] [DOGFOOD]`)
+
+`remember` writes, `recall` finds, `consolidate` sums up, `intend` waits, Layer 6
+says how sure the store is, Layer 7 says where the answer came from and Layer 8
+says what the store is. Layer 9 is the first whose answer is a **machine**, and
+the derived replay moves to `core/layers/l9_birth.py`. It is the last of these
+sections: `§5`'s ladder has nine rows.
+
+**Still three verbs, and the FIFTH ratification of one argument.** `§7.1`
+declares three operations, `§1.1` says events are the only fuel, and
+`BOUNDARY-HIGH.md §5.2` rules Layer 9's emission a `query` op *by name*. So
+`{"op":"emit"}` is asked exactly as `census` and `generate` are, and
+`trials/adapters/INTERFACE.md` stays true.
+
+**Zero-cost a fourth time, and the first time the cause is a REPEAT.** `L9State`
+adds one field — `born`, the times at which a **claim about a successor** was
+ingested, written by `ingest` because `query` is pure and an engine that emits a
+successor never learns that it did. The capability itself is a **view** and costs
+nothing at any store (`R10` clause 6(b)); what costs is one cell per *re-ingested*
+claim, and this shell re-ingests nothing. The four zero-states no longer have four
+causes: Layer 6 added no field because `§5.1 L6` said so, Layer 7 added one this
+reading gives nothing to record, and **the last two are both kept empty by one
+decision five layers old** — the `[L4]` refusal to write derivations back. That is
+worth saying rather than counting to four: a store that had ever polluted itself
+would have been charged at both of the last two layers.
+
+### The section, and the price it is obliged to print
+
+```
+birth — the Layer-1 successor this store's own state specifies
+  emit             aggregate+generated   1000‰   grounded in 654 t (store t=0…62)
+    entities 1   header 27   keys 8   kinds attr, intend, session_summary
+    mean_cost_pm 5451   reach 654   weights 1   shapes …
+    codec          shapes + keys — the LOYAL codec
+  birth ledger     0 recorded claims, 0 cells, 0 still showable   tag UNTAGGED
+```
+
+Four things the section does, each a clause rather than a rendering choice:
+
+* **the value is a PAIR** — the specification the emitter declares and the codec
+  its successor runs. `R10` clause 2's groundedness is two-sided because the pair
+  is: grading only the first would make loyalty a tautology, grading only the
+  second would make a misdescription invisible;
+* **the view's cost is in the caption.** `R10` clause 6(b) rules that *"from the
+  self-model alone"* is satisfied by a view — from measurement, a materialized
+  copy goes stale one `ingest` later — and rules the price in the same sentence:
+  *"alone"* is a property of the emitter's **committed source**, and **a source
+  restriction is checkable and is NOT falsifiable by replay.** Every other clause
+  in this ladder can be broken by a run. That sentence is printed where a reader
+  of the number will see it, not in a footnote;
+* **the ledger is UNTAGGED and stays that way.** Clause 6(a) takes reading (B) on
+  an **emission** and for nothing else, so a `(B)` tag here would be the shell
+  taking a reading no ruling gave — the laundering `UNTAGGED` exists to prevent,
+  pointing the other way. `README-l9 §1.5` chose identically for the engine and
+  named the precedent. The certainty census therefore reports a **third** supply
+  class beside *served* and *blocked*: `RESERVED`, because *may not* and *cannot*
+  are different facts about a surface;
+* **`lost_kind` propagates into the child**, and the section measures which kinds.
+
+### What the declared reading costs the successor
+
+`R10` clause 5 rules that where two lawful readings of one state disagree about
+the same question, either the artifact declares the reading or the answer
+abstains — and it records the consequence rather than hiding it: *a successor
+built from this self-model has no codec for a kind its parent can still return
+byte-exact.* The `[L8]` census found that divergence here first, as `lost_kind`
+counting fired `reminder` events `read(t)` returns byte-exact, because `reachable`
+spans the row tiers, `verbatim` and the interval table and **never** the Layer-5
+prospection tiers. One layer on it lands in the child: this store's successor has
+no `reminder` in its `shapes`, and `t_birth.py` checks the two sets are **equal**
+rather than merely overlapping. Nothing is wrong and no gate moves; a declared
+reading does not make the divergence false, it makes it visible.
+
+### The mandatory measurement is a PREDICTION, and it is REFUTED
+
+The post-L8 `PULSE` proposed a catalog entry — THE NARROWING PATTERN, this
+reading's own conservatism having removed the discriminating case of three
+consecutive layers — and staked a testable fourth instance on this one:
+*"IT PREDICTS ITS OWN FOURTH INSTANCE — at Layer 9 the same shape reads `the
+reading cannot emit`"* (`BOUNDARY.log` line 56).
+
+Layer 9's discriminating case is `R10` clause 2's: the gate is **one clause
+wide**, conformance, tagging, lineage and `B` being free to any policy that emits
+a functioning Layer-1 engine, so **emission groundedness carries the entire
+discriminating burden** — and what discriminates inside it is clause 1's theorem,
+that the derived specifications are **pairwise distinct**. Measured on six
+cumulative prefixes of this store:
+
+```
+fuel  emits  reach  header  mean_cost_pm  keys
+10    yes    80     22      5625          7
+21    yes    201    23      5522          8
+31    yes    321    23      5483          8
+42    yes    418    27      5478          8
+52    yes    530    27      5462          8
+63    yes    654    27      5451          8
+distinct 6 of 6, and 6 of 6 on the declared varying core
+bound    a fuel-independent emitter scores at most 28 of 48 = 583‰   (gate 1000‰)
+```
+
+**REFUTED.** Every declared fuel emits, the six specifications are pairwise
+distinct, and a fuel-independent emitter is bounded strictly below the gate: the
+discriminating case is *reached* on this store's own fuel.
+
+**And the half that is true is priced rather than conceded.** Two of the eight
+declared fields are degenerate here — `weights`, which is the `[L8]` singleton
+alphabet verbatim, and `entities`, which is one because this store holds one
+project — so a constant emitter gets 12 of the 48 cells for free. The pattern's
+fourth instance is **present in the arithmetic and absent from the verdict**: it
+shrinks the daylight and does not remove the case.
+
+The census is exhibited in **both** directions so the finding is not a property of
+its own shape. `t_birth.py` scores the same functions CONFIRMED on a state that
+reaches nothing (the prediction's own words) and CONFIRMED again on a fuel
+population whose specifications collapse under budget pressure onto one — where a
+fuel-independent emitter meets the gate exactly, which is `README-l9 §3`'s *gate
+that had quietly stopped discriminating*.
+
+### The prospective ledger, CLOSED
+
+`prospection` gains three lines and the last of them is a row this section owes
+rather than an omission:
+
+```
+  R6 clause 2, as an identity on this replay: next_t 658 − 654 caller writes = 4
+  firings, and the engine's own fired ledger holds 4.
+  the take-back … 4 of 4 fired intentions come back BYTE-EXACT tagged `recall` …
+  THE LEDGER IS CLOSED — 4 fired / 0 pending — AND NOTHING IS ARMED IN ITS PLACE
+```
+
+`iid 1` fired at store `t=39`, `iid 2` at `t=46`, `iid 3` at `t=55` and `iid 4` at
+`t=62`. Every one of the four watched for the same kind of fact — **a layer being
+claimed** — because that is the kind of fact a session summary asserts and this
+reading can read. `§5`'s ladder has nine rows and `BOUNDARY-HIGH.md §6.1`'s
+schedule ends with the Layer-9 arc, so there is no tenth claim to condition on.
+The rule that decided all four arming choices — *a promise worth arming is one
+whose right moment is a fact this reading can assert, and its payload must be the
+half that arrives with the fact* — is exactly what refuses a fifth: the schedule
+has run out of moments, not the shell out of questions.
+
+### Carried forward, unchanged and restated
+
+Reading (B) still serves **five of the six** diagnostics `R9` clause 4 named, and
+`count` is still **BLOCKED as a class and not as an op** — its fold reads no
+logical time, `§4.2.3` admits an empty support only for `absent`, and the three
+things that would unblock it are named and none is ruled. Nothing about that
+moved at Layer 9 and nothing is presumed about it. The `earned:state-determines`
+warrant now covers the emission beside the census class, and `measured` is still
+**0**: no key of this reading is set-once, so `README-l7 §4`'s residual stays
+open, which `README-l9 §4.3` records Layer 9 has no bearing on either way.
+
 ## Backfill
 
 `python3 -m shell.dogfood.backfill` parses `BOUNDARY.log` into one summary per
@@ -724,7 +878,7 @@ store is committed with the move it records.
 |------|------------|
 | `event.py`    | the session-summary schema, the tokenizer, the cue surface |
 | `store.py`    | the budget, the state-file location, load/save, corruption |
-| `consolidate.py` | the declared reading of a session into `attr` assertions, the Layer-8 replay, the confidence census, the provenance / generation / certainty censuses, the self-description census and reading (B) on the diagnostics, the derived-view report |
+| `consolidate.py` | the declared reading of a session into `attr` assertions, the Layer-9 replay, the confidence census, the provenance / generation / certainty censuses, the self-description census and reading (B) on the diagnostics, the birth section and the successor census, the derived-view report |
 | `intend.py`   | the declared condition vocabulary, the promise's schema, guardedness |
 | `cli.py`      | `remember` / `recall` / `intend` / `consolidate` / `status`, and all rendering |
 | `backfill.py` | `BOUNDARY.log` → session summaries (writes nothing) |
@@ -766,5 +920,15 @@ as a property of the reading with the forcing region exhibited on a fixture that
 *does* have three weights, `iid 3`'s five-of-six with `count` blocked and its
 shortfall measured at two caps, the `earned` warrant applied to a
 self-description and to nothing else, and the committed store's own census beside
-a prospective ledger that has now closed three times. Shell code is testable; it
-is only `core/` that must stay pure.
+a prospective ledger that has now closed three times; `t_birth.py` covers the
+`[L9]` birth surface — the fourth zero-state and the fact that its cause is the
+third one's, the emission's reading-(B) tag and `generated` lineage checked
+against the **frozen** `§4.2` validator with its support inside the reachable set
+it declares, the ledger's UNTAGGED row pinned as a RESTRAINT rather than a
+blocker (and `birth` kept out of `R9` clause 4's six), the declared reading's cost
+to the child as a **set equality** against the tiers the fold does not span, the
+census scored in all three directions on the real engine (a state that cannot
+emit, a fuel population that collapses under pressure, and this reading's own
+population that separates), the census's denominators read off the engine, and the
+committed store's closed ledger with `R6` clause 2 restated as an identity.
+Shell code is testable; it is only `core/` that must stay pure.
