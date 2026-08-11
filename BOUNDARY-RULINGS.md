@@ -4567,3 +4567,521 @@ the entry carried without a keystroke.
   until `R10` has a committed version the walk has nothing to compare against,
   which is the `R4`, `R5`, `R6`, `R7`, `R8` and `R9` lesson restated: the prefix
   walk polices committed history only.
+
+---
+
+# R11 — The `real-sessions/v2` freeze is UNBLOCKED: the checksum-in-summary policy, the pinned `v1` reference, and the stop ratified as correct conduct
+
+**Status:** FROZEN on commit.
+**Binds:** the disposition of the one scrub finding
+`corpora/real-sessions/V2-FREEZE-STOPPED.md §2` records, and every future
+`shell/dogfood` `remember` that writes a checksum into summary prose (clause 1);
+`trials/_l7tasks.py::_substrate_rows`'s REAL row and, through it, the population
+`trials/ascension/l7/t_attainability.py` asserts as `require_equal(total, 85954)`
+(clause 2); the three shortcuts that document refused (clause 3); the freeze
+procedure `corpora/real-sessions/v1/README.md` states, as conduct (clause 4); the
+`count` diagnostic's blocked class as `shell/dogfood/FIELD.md`'s 2026-08-09 note
+records it (clause 5); and the authority under which a **later** `PACKAGE` may cut
+`corpora/real-sessions/v2` (clause 6).
+**Authority:** `BOUNDARY.md §8.8` (the real-data rule, whose checksum branch `v1`
+is still the single exercise of), `§9.1`'s `PACKAGE` move, `§9.2`'s immutability
+of a frozen artifact, `§4.2.3`'s **closed** `kind` vocabulary and its single
+empty-`support` bearer, `§4.1`, `§3.0` and `§7.1`; `BOUNDARY-RULINGS.md` `R4`
+clause 5 (exhibit, do not argue), `R6` clause 1 (a seam belongs to the layer whose
+business it is), `R6` clause 3 (a reading that supersedes another must show the
+one it replaced), `R8` clause 1 (the fifth substrate kill and its 85 954-query
+refused stock), `R8` clause 5(a) (a weaker claim said out loud and paid for by an
+ungated rate), `R9` clause 4 (reading (B), and the identification it examined and
+**declined**), and `R10` clause 7's fourth bullet, which left both blockers to *"a
+dedicated, R-numbered ruling"* and is the entry this one is; and the evidence
+document `corpora/real-sessions/V2-FREEZE-STOPPED.md`, human-merged at the
+`[L7] [PACKAGE]` PR, whose §2 and §3 this entry **carries verbatim** rather than
+restates.
+**Holding:** the **stop was correct conduct** and is ratified as the precedent it
+is. The finding is disposed of by **policy and not by exception**: a checksum
+written into session-summary prose is written at **eight hex characters**,
+uniformly and forward-binding on every `remember`, and the one historical lapse is
+brought under that same decision — the decision at store `t = 25` already shortens
+two of the three checksums it names, and the third now reads the same way.
+`trials/_l7tasks.py::_substrate_rows`'s late-bound `LATEST` is **replaced by the
+pinned `v1` reference**, so `R8` clause 1's **85 954** goes on describing the same
+25 events it has always described **by law and not by luck**. The three shortcuts
+`V2-FREEZE-STOPPED.md §2` refused **stay refused**, recorded as refused *in this
+entry* rather than in a document the entry points at. `count` stays **BLOCKED**,
+and the two unblockings that would touch a frozen artifact are refused here; the
+third needs no authority and is left where it already lay. And this entry
+**UNBLOCKS** the `v2` freeze and does **NOT EXECUTE** it: the cut is the final
+`PACKAGE`'s, as the sixth deliverable that move already owes, under this ruling's
+authority and not under a session's.
+
+## The question
+
+`[L7] [PACKAGE]` repeated `v1`'s freeze procedure at current scale and **stopped**,
+because the procedure told it to. `corpora/real-sessions/V2-FREEZE-STOPPED.md` is
+the record: no `v2/` directory exists, `corpora/real_sessions.py::VERSIONS` still
+reads `("v1",)`, `corpora/registry.py::REAL` still carries one entry, and `v1`'s
+bytes, its manifest and its checksum are untouched. Two things block the freeze and
+**neither is about `v2`'s bytes**, which is why both are decidable before it is cut:
+
+1. **the scrub finding** — one hit in 601 257 bytes, family `long_hex`, and the
+   match is `v1`'s own recorded corpus checksum written in full inside the
+   `[L4] [PACKAGE]` session summary at store `t = 25`; and
+2. **the late-bound survey population** — `trials/_l7tasks.py::_substrate_rows` is
+   Stage-A code frozen at `[L6] [RULING]` that reads the REAL corpus through
+   `LATEST`, so a `v2` would move a **frozen** Layer-7 trial's asserted total from
+   **85 954** to **85 979** for a reason that is not that trial's own finding.
+
+Each has a resolution a session is expressly forbidden to take: one authorizes an
+**irreversible** freeze, the other chooses between pinning a frozen fixture and
+superseding a frozen assertion. The `[L9] [PULSE]` routed both here and named the
+procedural fact that shapes this entry: **`R11` has no draft on disk.** Every entry
+since `R4` was appended from a `RULING-R<N>-DRAFT.md` a previous session deposited,
+and there is no Layer-11 arc to deposit one. So this entry is **drafted and appended
+in one session**, on the `R1`–`R3` precedent (`BOUNDARY.log` line 16) — never
+withdrawn, and what the two-step grew out of rather than what replaced it — with the
+human's review at this entry's own PR, which is the property the two-step exists to
+protect.
+
+## The ruling
+
+### Clause 1 — THE CHECKSUM-IN-SUMMARY POLICY: eight hex characters, uniformly, and the lapsed line brought under it
+
+**The forward convention, ruled:**
+
+> A checksum, key or commit `sha` written into **session-summary prose** is written
+> **shortened to its first EIGHT hexadecimal characters**, never in full. What the
+> policy governs is a full-length hex run — anything `SCRUB_PATTERNS`'s `long_hex`
+> family matches, 32 or more hex characters — and the form it prescribes is eight.
+> References already written short are untouched: they are what the policy is
+> modelled on.
+
+**The rule is the store's own habit, made a rule.** The evidence document found the
+inconsistency before it found anything else, and the inconsistency is the argument:
+
+> *The sharpest detail is the inconsistency, not the string.* That one decision
+> names three checksums and **shortens two of them** — `be595ec1` (8 chars) and
+> `595851e` (7) — and writes the third in full. So the corpus does not carry a
+> habit; it carries one line where a habit lapsed. And the session that wrote that
+> line is the session that wrote the scrub.
+
+Eight is therefore not a number this entry invents. It is the length `be595ec1`
+already uses **in the same sentence**, for the same kind of object — a `sha256`
+shortened for prose — written by the same session. The seven-character `595851e` is
+git's own short form of a commit `sha` and is not a full-length checksum; the policy
+does not reach it and does not need to.
+
+**The one historical lapse is brought under the same decision.** The `[L4] [PACKAGE]`
+summary at store `t = 25` carries one decision naming three checksums; two are
+already short; the third — `v1`'s own corpus checksum — is written in full. Under
+this policy it reads `ee9529c5`. Nothing else in that decision moves, no other
+decision moves, no event is dropped, no `t` moves, and the number itself is removed
+from nothing: it is printed in full in `v1/MANIFEST.json`, in `v1/README.md`, in
+`packaging/README-public.md` and in `BOUNDARY.log`, and this clause moves none of
+them.
+
+**WHY THIS IS NOT THE REFUSED SHORTCUT, and the distinction carries the clause.**
+`V2-FREEZE-STOPPED.md §2` refuses *"drop or redact the event"* on two grounds —
+*"the scrub reports; it never edits"*, and that *"a corpus that dropped an event
+would not be the snapshot the whole transfer tier's honesty rests on"*. Neither
+ground reaches what this clause does, and the difference is stated rather than
+assumed:
+
+* **The subject is the STORE, not the corpus copy.** What a session was refused was
+  editing the **corpus** — cutting a snapshot that differs from the thing it
+  snapshots. Here the **store** is brought under the policy and the corpus is then
+  cut from the store as it then stands, so `corpus == store` holds **exactly** and
+  `trial_the_corpus_is_fuel_by_construction_not_by_conversion` is *preserved* rather
+  than broken. That trial is the property the refusal existed to protect, and this
+  clause leaves it green. A `v2` cut under this ruling is still a copy and not a
+  conversion.
+* **No event is dropped and no claim changes.** What changes is a **length**, not a
+  fact: the same number, in the same sentence, at the same `t`, under the same
+  decision, at the length its own sibling already uses.
+* **The authority is a human's and the form is a POLICY.** A session may not choose
+  a disposition for a live finding — that is the whole reason the freeze stopped.
+  What is ruled here is not an excision carved for one string but a **uniform rule**
+  governing all three checksums in that line and every checksum any future
+  `remember` writes.
+* **And the instrument is UNTOUCHED.** `long_hex` keeps its 32-character threshold
+  and its stated reason verbatim. The scrub is not relaxed to admit the finding; the
+  store is brought to where the instrument already pointed. That is *fix*, in this
+  repository's own **fix or withdraw, never relax**, and clause 3 keeps the third
+  shortcut refused for exactly that reason.
+
+**THE COST, RECORDED AND NOT SOFTENED**, because `R6` clause 3's discipline applies
+to a remedy as much as to a reading. This is the **first time in this project's
+history that a committed store event's payload changes after the fact** — and
+that is measured rather than assumed: across the **49 commits** that have touched
+`shell/dogfood/store/store.json`, every committed version's event list is a
+**strict prefix extension** of the one before it, so until this entry the store
+had only ever grown. A memory
+that can be edited is a weaker artifact than one that cannot; that sentence is true
+and this clause does not deny it. Three things bound the cost and none of them
+cancels it: the change is a **length and not a claim**; it is authorized by a
+**human at this entry's PR** and by nothing a session decided; and it is **checked
+forever after** rather than promised — `trials/ops/packaging/t_real_sessions_v2.py`
+asserts that the scrub over the committed store now finds **nothing**, so a later
+session that writes a full checksum into a summary turns the suite red instead of
+quietly reopening the blocker this entry cleared. What is **not** claimed is that
+the dogfood store is append-only in the sense `BOUNDARY.log` and this document are.
+It never was: `§9.2` names old layers, frozen trials, frozen corpora, anchors and
+`BOUNDARY.md`, and the live store is none of them. `corpora/real-sessions/v1` **is**
+one of them, and it is untouched.
+
+### Clause 2 — THE PINNED `v1` REFERENCE: `LATEST` leaves task derivation, and 85 954 stays 85 954 BY LAW
+
+The second blocker, carried verbatim from `V2-FREEZE-STOPPED.md §3` rather than
+paraphrased, because the arithmetic is the whole of it. The call site, as that
+document names it — *"`trials/_l7tasks.py::_substrate_rows` — Stage-A code, frozen
+at `[L6] [RULING]` — reads the REAL corpus through a **late-bound default**:"* —
+and then, contiguously, what follows the code block it quotes:
+
+> When it was written there was one version, so `payloads()` *was* `payloads("v1")`.
+> Add a `v2` and `LATEST` moves, and two things happen at once:
+>
+> * the row keeps the label `real-sessions/v1` while carrying `v2`'s payloads;
+> * `trial_no_frozen_artifact_carries_a_generation_required_query` asserts
+>   `require_equal(total, 85954)` on the surveyed answerable population, and the
+>   total becomes `85954 − 25 + |v2|`. At the 50 events measured above that is
+>   **85 979**, and the suite goes red.
+
+**Ruled: PIN.** `_substrate_rows` reads the REAL corpus through the **explicit
+version** — `real_sessions.payloads("v1")` — and not through the late-bound default.
+The choice was exactly two and the record named both; this is the one the record
+recommended, and the reasons are its own:
+
+* **the frozen measurement is preserved precisely.** 85 954 goes on describing the
+  same 25 events it always described, and a frozen assertion that goes on meaning
+  what it meant when it was frozen is the weaker and more honest of the two
+  resolutions;
+* **a reader of Layer 7 must be able to find, from Layer 7,** whether that fixture's
+  number is about `v1` or about whatever is latest. `R6` clause 1 points the same
+  way: the seam is Layer 7's business, and it is settled at Layer 7's own call site;
+* **and the PROPERTY was never in doubt** — measured rather than assumed. *"The
+  finding it would go red on is not the finding it is measuring"*: the same
+  instrument reads `absent = 0` on the live store, so a `v2` falls squarely inside
+  `R8` clause 1's refused class and forces no composition. **What a freeze moves is
+  the POPULATION and never the PROPERTY**, and the fifth substrate kill is unshaken.
+
+**BY LAW AND NOT BY LUCK, which is why the repair is a shape and not a value.**
+Today `VERSIONS == ("v1",)`, so `LATEST` *is* `"v1"` and the pinned call and the
+late-bound one return the same list. That coincidence is exactly what made the seam
+invisible when the fixture was written, and a repair that rests on it is not a
+repair. `trials/ops/packaging/t_real_sessions_v2.py` therefore reads the call site
+**by `ast`** and requires the literal `"v1"`, so a later diff that restores the
+default goes red **on the shape**, in the session that writes it, and not later on a
+number that has not moved yet.
+
+**And `REFUSED_STOCK` is extended by nothing here.** `R8` clause 1's stock names
+`real-sessions/v1`; a `v2` is not added to it by this entry, because a ruling
+extends its holding to an artifact that **exists**, and `v2` does not.
+`t_real_sessions_v2.py`'s `absent = 0` measurement stays exactly what
+`[L7] [PACKAGE]` built it to be — *the evidence such a ruling would be taken on*,
+and not the ruling.
+
+### Clause 3 — THE THREE REFUSED SHORTCUTS, refused IN this entry
+
+`V2-FREEZE-STOPPED.md §2` records three things a session could have done and refuses
+each with its reason. **All three stay refused**, and they are written into this
+entry rather than cited from it, because the road not taken is part of what a
+ruling holds:
+
+| what a session could do | why it is not a session's to do | status under R11 |
+|---|---|---|
+| freeze anyway | a frozen corpus is immutable forever (§9.2). Freezing over a live scrub finding is the one irreversible move on this list | **REFUSED, and this entry does not do it** — clause 6 unblocks the freeze *after* clause 1 clears the finding, and never over it |
+| drop or redact the event | *"the scrub reports; it never edits"*, and a corpus that dropped an event would not be the snapshot the whole transfer tier's honesty rests on | **REFUSED** — no event is dropped, and clause 1 states in four bullets why a uniform policy over the store is not this |
+| narrow `long_hex` so it does not match | relaxing the instrument to admit the finding. This repository's whole discipline is the other way round: **fix or withdraw, never relax** — `BOUNDARY.log` counts twenty-two engine-breaking findings under that rule | **REFUSED** — `SCRUB_PATTERNS` is untouched, its 32-character threshold and its stated reason unchanged |
+
+The middle column is quoted **verbatim** from that table, including its count of
+*twenty-two* engine-breaking findings — a figure the `[L9] [PULSE]` has since
+measured at **thirty-three** under the same inclusion rule. The historical number
+stands inside the quotation because that is what the document says; the current one
+is stated here because a reader should not have to choose between a faithful quote
+and a true count.
+
+The middle row is the one this entry comes closest to and therefore the one it must
+be most precise about; clause 1's four bullets are that precision, and a reader who
+thinks they fail should read the second row as **unrefused**, which would make this
+entry wrong in the way an entry is allowed to be wrong: on the record, forever,
+superseded by a later entry that says so.
+
+### Clause 4 — THE STOP IS RATIFIED AS CORRECT CONDUCT, and it is the precedent
+
+`v1`'s own README states the procedure, and the `[L7] [PACKAGE]` session followed it
+exactly:
+
+> *"The scrub **reports**; it never edits. A finding stops a freeze and a human
+> decides — the same discipline §9 applies to a frozen artifact anywhere else. Had
+> it found something, this file would say what was removed and the event count would
+> not be 25."*
+
+**Ruled: the stop was correct**, and is the precedent for every freeze this project
+ever runs. Four things about it are ratified by name:
+
+1. **A freeze that halts on its own instrument is a deliverable and not a
+   shortfall.** `[L7] [PACKAGE]` listed it as the first of six and the log line says
+   so — *"one of them a REFUSAL, and the refusal is the finding."*
+2. **A stop must leave a record a human can decide from, and the record's obligation
+   is the FULL finding** — the family, the match, the event, the byte count it was
+   found in, the shortcuts that existed, and the *second cost* found while preparing
+   the freeze and recorded *because the human deciding needs it and could not
+   otherwise know*. `V2-FREEZE-STOPPED.md` is what that looks like.
+3. **A procedure may meet a case it has no branch for, and saying so is part of
+   stopping.** The record's own third bullet is ratified with the rest: *"`v1`'s
+   README anticipated a finding and anticipated the wrong shape of one. It says
+   'this file would say what was removed'. Removal is not available here … So the
+   procedure has a case it did not have a branch for."* This entry is that branch,
+   written by the party the procedure sends the case to.
+4. **A stop is kept true by a trial, or it is a paragraph somebody walks past.**
+   `trials/ops/packaging/t_real_sessions_v2.py` re-measured the finding on every
+   suite run for the whole span between the stop and this entry, over **properties
+   and not counts**, so the decision a human takes here is taken against a figure
+   that could not go stale. That is the part of the conduct most worth ratifying,
+   because it is the part that had no precedent to copy.
+
+Nothing in this clause is a criticism of `v1`'s README, and it is not amended: its
+sentence stands exactly as written, and clause 4(3) is the dated answer to it in
+`R6` clause 3's form.
+
+### Clause 5 — `count` STAYS BLOCKED: two unblockings refused, the third needing no authority
+
+The `[L9] [PULSE]` routed a second item here, and it arrives with its reasoning
+already measured rather than argued. `shell/dogfood/FIELD.md`'s 2026-08-09 note
+records that reading (B) serves five of the six untagged diagnostics `R9` clause 4
+named and that `count` cannot be served, **and that the blocker is a CLASS and not
+an op**: reading (B) serves exactly the diagnostics whose fold is over `t`-**keyed**
+state, and `§4.1`'s budget is precisely what turns `t`-keyed evidence into a summary
+— the per-kind counter (L4), the aggregated forgetting record (L3), the per-entity
+rung (L7). `lineage` is served today **only** because its ledger is empty; a store
+that composed would meet the same wall keyed by entity instead of by kind. `§4.2.3`
+has two bearers — an enumeration, and `absent`'s emptiness — and **none for a
+warrant whose SIZE the state kept and whose MEMBERS it did not**. The shortfall is a
+measurement: **4 warranting `t` at the roomy cap, 53 at 12 000 and 59 at 3 000**.
+
+The note named three things that would unblock it and ruled none, *"so a later
+session inherits the choice rather than the discovery."* Here is the choice, and it
+is settled the only way the record leaves open:
+
+* **(i) identifying a counter's answer with `absent` — REFUSED.** `R9` clause 4
+  examined this identification for a fold's answer and **declined** it, on the
+  ground that `§4.2.3` glosses `absent` as *justified negative /
+  abstention-as-answer* and a census answer is neither. Nothing the shell measured
+  disturbs that ground. The note's own strongest point for (i) — that here *"the
+  members are genuinely gone"* — is a fact about **recoverability**, and `R8` clause
+  5(a) already ruled that provenance certifies *that* an answer had a source and not
+  *that the source can be shown*; so gone members do not make a positive claim about
+  a population into an absence. **A count of seven is not a negative.**
+* **(iii) a schema form for a warrant that is a PREDICATE over ingested `t` —
+  REFUSED, and it is refused as VOID rather than as unwise.** `§4.2.3`'s `kind`
+  vocabulary is closed and its single empty-`support` bearer is named in frozen
+  constitutional text. **This document does not amend `BOUNDARY.md` and cannot**; an
+  entry minting a third bearer would be void on its face, and the constitutional
+  procedure for a rule that seems wrong remains `CLAUDE.md §5`. `README-l7 §5`
+  already named the shape: *an amendment wearing a fix's clothes.*
+* **(ii) citing the groundable subset with the shortfall declared beside it —
+  AVAILABLE, and it needs no ruling.** It touches nothing frozen. It is `R8` clause
+  5(a)'s existing shape exactly — *a weaker claim said out loud and paid for by an
+  ungated rate* — and the rate it would report is the one already measured above.
+  This entry does not order it, because ordering a shell change is not what a ruling
+  is for, and `§9.1` gives a session one move.
+
+**So `count` stays BLOCKED, and the census's own claim survives**: every blocked
+answer is a `count`, and the blocked class is now blocked *by ruling* rather than by
+a shell declining to choose. What the human's call actually settles is the pair that
+required one — the two that reach a frozen artifact — and the third was never a
+human's to take.
+
+### Clause 6 — SCOPE: this entry UNBLOCKS the freeze; it does NOT execute it
+
+**No `v2` is cut here.** After this entry, `corpora/real_sessions.py::VERSIONS`
+still reads `("v1",)`, `corpora/registry.py::REAL` still holds one entry, no
+`corpora/real-sessions/v2/` directory exists, and `v1`'s bytes, manifest and
+checksum are exactly what they have been since `[L4] [PACKAGE]`.
+
+**What this entry does is remove both blockers and grant the authority.** The cut
+belongs to the **final `PACKAGE`**, and it is the **sixth deliverable** that move
+already owes — the ordinal is this entry's, and it is arithmetic rather than a
+flourish. `BOUNDARY.log` line 49 records `[L7] [PACKAGE]` as *"six deliverables,
+one of them a REFUSAL, and the refusal is the finding"*, and the refusal is
+deliverable **(1)**: what that session shipped in the freeze's place was the
+**record of not freezing**. Five landed as themselves. **The freeze is the sixth,
+and it has been owed since 2026-08-07.** `packaging/CLOSE-OUT.md §3`'s checklist
+carries it as its last item — *"Conditional on `R11`: cut
+`corpora/real-sessions/v2` under the authority `R11` gives, or record that it
+stays stopped. **Not before.**"* — and that checklist states no ordinal of its own.
+The condition is now met and the authority is this entry. Three things bind that session and are stated here so it inherits
+them rather than deriving them:
+
+1. **The freeze runs `v1`'s procedure again, unchanged, and the scrub must find
+   nothing.** Clause 1 is a policy and not a dispensation: if the scrub finds
+   something on the store as that session finds it, the freeze **stops again**, and
+   clause 4 is the conduct it stops under. A ruling that pre-authorized a freeze
+   past a *future* finding would be the first refused shortcut with a later date on
+   it.
+2. **The order is not invertible.** A `PACKAGE` that cut `v2` before this entry
+   would have frozen over a live scrub finding, which the evidence document names as
+   *the one irreversible move on this list*. That is why `R11` precedes the final
+   `PACKAGE` and not the other way round.
+3. **What that session may extend and what it may not.** It may cut `v2`, add its
+   manifest, its checksum and its README, extend `VERSIONS` and `REAL`, and publish
+   the transfer numbers a bound-to-bytes corpus finally supports above Layer 4. It
+   may **not** add `real-sessions/v2` to `R8` clause 1's `REFUSED_STOCK` — clause 2's
+   last paragraph — nor move `85 954`, which clause 2 has now pinned to the artifact
+   it was always about.
+
+### Clause 7 — what this ruling does not do
+
+- It does **not** amend `BOUNDARY.md`. `§4.2.3`'s vocabulary and its single
+  empty-`support` bearer are untouched, and clause 5(iii) refuses the one item on
+  this entry's docket that would have required otherwise.
+- It does **not** declare a gate constant, move a threshold, a ceiling, a corpus
+  binding or a score, at any layer. **No measurement in this repository changes
+  because this entry exists**, with the single, stated exception of the surveyed
+  REAL row's provenance — which is now pinned to the version it already read.
+- It does **not** edit a frozen artifact. `corpora/real-sessions/v1` is untouched;
+  `BOUNDARY.md`, `BOUNDARY-HIGH.md` and every earlier entry of this document are
+  untouched; `laws/t_provenance_schema.py` is untouched; and the one-token change
+  clause 2 authorizes is authorized **by this entry**, at the site, under a dated
+  note, with the superseded reading left standing in `R6` clause 3's form.
+- It does **not** relax `SCRUB_PATTERNS`. Not the `long_hex` family, not its
+  threshold, not any other family.
+- It does **not** cut `corpora/real-sessions/v2`, publish anything, or touch the
+  four items the `[L9] [PULSE]` routed to the final `PACKAGE` — the RESERVED supply
+  class, `R10` clause 5 arriving in the child, the narrowing pattern with its
+  measured boundary, and the catalog extensions. Those are that move's, and this
+  entry deliberately says nothing about them.
+- It does **not** close `README-l7 §4`'s `ECE` residual, and it does not discharge
+  `R10` clause 7's *"permanently"* obligation. Both remain the final `PACKAGE`'s.
+- It does **not** claim the dogfood store is append-only, and it does not license a
+  second edit of it. Clause 1's policy is the only thing that reaches the store, and
+  what it authorizes is a **length**.
+
+## The evidence, carried verbatim from `V2-FREEZE-STOPPED.md`
+
+Three findings, quoted rather than restated so that a reader of this entry never has
+to take a later session's summary of them. Each fragment below occurs **byte-for-byte**
+in `corpora/real-sessions/V2-FREEZE-STOPPED.md`, and
+`trials/ops/packaging/t_real_sessions_v2.py` asserts the carriage on every run, in
+both directions, so the two documents cannot drift apart.
+
+**One match in 601 257 bytes.**
+
+> **The match is `v1`'s own corpus checksum.** It is not a credential, not a host,
+> not a path, not a person: it is this repository's own published number, printed
+> in `v1/MANIFEST.json`, in `v1/README.md`, in `packaging/README-public.md` and in
+> `BOUNDARY.log`. It is a **true positive of the pattern and a false positive of
+> the purpose**, and it is exactly one of them in 601 257 bytes.
+
+**The lapsed line.**
+
+> **The sharpest detail is the inconsistency, not the string.** That one
+> decision names three checksums and **shortens two of them** — `be595ec1` (8
+> chars) and `595851e` (7) — and writes the third in full. So the corpus does
+> not carry a habit; it carries one line where a habit lapsed. And the session
+> that wrote that line is the session that wrote the scrub.
+
+**The 85 954-to-85 979 drift.**
+
+> **The finding it would go red on is not the finding it is measuring.** The same
+> instrument reads `absent = 0` on the live 50-event store — measured, not assumed
+> — so `v2` falls squarely inside `R8` clause 1's refused class and forces no
+> composition. What would move is the *population*, not the *property*: the fifth
+> substrate kill is unshaken and the trial that guards it would fail for a reason
+> its own docstring does not name.
+
+## Rationale
+
+**The stop is the reason this entry can be short about the hard part.** Everything
+a human needs to decide clause 1 was measured by the session that could not decide
+it, and kept true by a trial for every session since. That is `R4` clause 5's
+*exhibit, do not argue* applied to a decision record rather than to a ceiling, and
+it is why the disposition here can be a policy: the alternative — a session
+discovering the finding, weighing it, and resolving it in the same move — is exactly
+the shape this repository has refused nine times on the ladder and refuses again
+here.
+
+**Why a policy and not a disposition.** The three shortcuts all share a defect: each
+resolves **one string**. A ruling that removed one checksum from one event would
+leave the next session free to write another, and the freeze would stop again on a
+finding nobody had ruled on — the blocker reproduced rather than cleared. What makes
+clause 1 a repair is that it governs the class: the line, its two siblings, and every
+checksum any future `remember` writes, with a trial over the whole committed store
+standing behind it. **The store's own habit made the rule**, which means the rule was
+already being followed twice out of three times by the session that broke it.
+
+**Why pin and not supersede.** Superseding `require_equal(total, 85954)` would move
+a frozen number for a reason that is not the frozen trial's own finding — the
+population moved, the property did not — and `R8` clause 1's kill needs nothing from
+the change. Pinning costs one token and buys the stronger property: the frozen
+assertion goes on meaning what it meant. The general principle is `R6` clause 1's, and
+it is worth stating in its own right: **when a late binding makes a frozen
+measurement depend on a fact that arrives later, the repair belongs at the binding.**
+That is `R1`'s shape — *move the binding, never the number* — arriving five entries
+later at a fixture instead of at a gate.
+
+**And what this entry is careful NOT to be.** It is not a Layer-10 ruling; there is
+no Layer 10. It declares no gate, discharges no deferral, and adds no cell to any
+scorecard. `BOUNDARY.md §5`'s ladder has nine rows and all nine are claimed with
+every threshold cell ratified. What is left after `R10` is not capability but
+**housekeeping with authority attached** — two decisions a session was forbidden to
+take, one diagnostic's blocked class, and a freeze somebody has to be allowed to run.
+This entry is that, and it should not be read as more.
+
+## Enforcement
+
+- `trials/laws/t_rulings.py` — a registry block for `R11`, in the shape the four
+  earlier non-gate holdings use (`DEMOTED_DIAGNOSTICS` for `R7`'s demotion,
+  `REFUSED_STOCK` for `R8`'s refusal, `REFUSED_LAYER_8_QUANTITIES` for `R9`'s refused
+  cell, `FORBIDDEN_LAYER_9_CLAUSE_SHAPES` for `R10`'s forbidden shape) and for the
+  same reason each of those exists: **a holding with no teeth is a paragraph.**
+  `R11` declares no gate constant, so nothing enters `AUTHORIZED_GATES` and the
+  no-constant-escapes check is unchanged; what enters is the fifth shape —
+  a holding whose teeth are that the **remedies stay applied**. The block requires
+  `R11` to exist, to be the entry that unblocks the freeze without executing it, and
+  to carry each of clause 3's three refusals in its own text.
+- `trials/ops/packaging/t_real_sessions_v2.py` — advanced **one step and not
+  weakened**, in the form `R10`'s Stage-A trials were, each assertion that is still
+  true kept and each advance under a dated note. `trial_the_scrub_over_the_committed_store_still_finds_exactly_the_recorded_thing`
+  becomes the policy's teeth: the scrub over the committed store finds **nothing**,
+  the `[L4] [PACKAGE]` decision still names three checksums and now carries **none**
+  at full length, and the historical finding is still recorded in
+  `V2-FREEZE-STOPPED.md` so the lapse is not erased from the record by being repaired
+  in the store. `trial_the_frozen_survey_still_reads_v1_and_the_delta_is_arithmetic`
+  keeps its arithmetic and gains the `ast` check that the call site names `"v1"`
+  literally. `trial_no_v2_was_frozen_and_the_record_says_why` is kept **exactly as it
+  is** — clause 6 does not cut `v2`, so the trial that says none was cut is still
+  true, and the session that cuts one is the session that advances it.
+  `trial_the_record_states_the_three_refusals_a_session_could_have_taken` and
+  `trial_the_live_store_falls_inside_the_refused_class_by_the_same_instrument` are
+  untouched.
+- `trials/_l7tasks.py` — the one-token change clause 2 authorizes, at line 1104,
+  under a dated note that leaves the superseded reading standing and says which entry
+  authorizes the change. It is the **only** frozen-fixture change this entry makes and
+  it moves no number: `substrate_survey()` returns the same 85 954 before and after,
+  which is the point.
+- `corpora/real_sessions.py` — a dated note at the scrub, recording that `R11`
+  clause 1 declares the checksum-in-summary policy and that `SCRUB_PATTERNS` is
+  **untouched** by it. The instrument's own text, including `long_hex`'s threshold and
+  its stated reason, is unchanged, and the note says so where a later reader will look
+  for the change that was not made.
+- `corpora/real-sessions/V2-FREEZE-STOPPED.md` — a dated note **above** the body,
+  never inside it, recording that `R11` disposes of §2's finding and §3's seam, that
+  the document's historical text stands unedited and is what the ruling is measured
+  against, and that its §2 refusal table is carried into `R11` clause 3 rather than
+  superseded by it.
+- **The mutation discipline at the current bar**, each red on the trial named and
+  each file byte-restored with `sha256` asserted before and after: **the lapsed line
+  restored to full length** in the committed store, red on the scrub-finds-nothing
+  check and on the full-length check beside it; **a second full-length checksum
+  written into a different summary**, red on the same check, which is the mutation
+  that proves the policy is forward-binding and not a one-line fix; **the `LATEST`
+  binding reintroduced** at `_l7tasks.py:1104`, red on the `ast` shape check —
+  *while the surveyed total is still 85 954*, which is the whole reason the check
+  reads the shape and not the value; **`SCRUB_PATTERNS`'s `long_hex` threshold
+  widened from 32**, red, so clause 3's third refusal has teeth and not only a
+  sentence; **`R11` deleted**, red because the registry block requires the entry and
+  because the trials that apply its remedies require the holding they apply; and **a
+  rewritten `R11` line**, red on the append-only prefix walk — that last one re-run
+  **after** the commit, because until `R11` has a committed version the walk has
+  nothing to compare against, which is the `R4` through `R10` lesson restated: the
+  prefix walk polices committed history only.

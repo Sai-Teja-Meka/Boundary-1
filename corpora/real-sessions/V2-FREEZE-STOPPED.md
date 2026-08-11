@@ -1,5 +1,37 @@
 # `real-sessions/v2` — the freeze was ATTEMPTED and STOPPED
 
+> **Dated note, 2026-08-10 — `BOUNDARY-RULINGS.md R11`. Appended ABOVE the body
+> and never inside it; every sentence below stands exactly as written on
+> 2026-08-07 and is what the ruling is measured against.**
+>
+> **This document's stop has been RULED ON, and the freeze is UNBLOCKED.**
+> `R11` clause 4 ratifies the stop itself as correct conduct and names it the
+> precedent for every freeze this project runs. §2's finding is disposed of by
+> `R11` clause 1 — the **checksum-in-summary policy**, eight hex characters
+> uniformly, with the one lapsed line brought under the same decision that
+> already governed its two siblings — so the scrub over the committed store now
+> finds **nothing**, and §2's *"The scrub found something"* is where this
+> document stops holding. §3's seam is disposed of by `R11` clause 2, which rules
+> **PIN**: `trials/_l7tasks.py::_substrate_rows` reads `payloads("v1")` and
+> `85 954` goes on describing the same 25 events it always described.
+>
+> **§2's refusal table is CARRIED INTO `R11` clause 3, not superseded by it** —
+> all three shortcuts stay refused, in the ruling's own text, and clause 1 states
+> in four bullets why a uniform policy over the *store* is not the second row's
+> *"drop or redact the event"*. `SCRUB_PATTERNS` is untouched.
+>
+> **What is still true below, and unchanged by the ruling:** no `v2/` directory
+> exists, `VERSIONS` still reads `("v1",)`, `REAL` still holds one entry, and
+> `v1`'s bytes, manifest and checksum are untouched. `R11` clause 6 **unblocks
+> the freeze and does not execute it** — the cut is the final `PACKAGE`'s, as the
+> sixth deliverable it already owes, and if the scrub finds something on the
+> store as that session finds it the freeze **stops again**, under clause 4.
+>
+> §1's measurements are as of a 50-event store and are historical; the store has
+> grown since. `trials/ops/packaging/t_real_sessions_v2.py` carries both the
+> historical record and the applied remedies, and asserts that `R11` carries
+> §2's and §3's findings **verbatim**.
+
 `[L7] [PACKAGE]`, 2026-08-07. **No `v2/` directory exists, and this file is why.**
 `corpora/real_sessions.py::VERSIONS` still reads `("v1",)`; `corpora/registry.py::REAL`
 still carries one entry; `v1`'s bytes, its manifest and its checksum are untouched.

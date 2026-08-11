@@ -1362,6 +1362,67 @@ LAYER_9_BINDING_RULING = "R10"
 FORBIDDEN_LAYER_9_CLAUSE_SHAPES = ("NOVELTY",)
 
 
+# --- the applied REMEDIES (R11), added 2026-08-10 ---------------------------
+#
+# A FIFTH shape of holding, and a fifth shape of teeth. R7 clause 1 DEMOTED an
+# artifact and the registry records that by an ABSENCE. R8 clause 1 REFUSED a
+# whole stock and records it by the CONVERSE, a refusal leaving no absence to
+# assert. R9 clause 3 refused a CLAUSE OF A GATE and records it by the refused
+# cell acquiring no constant. R10 clause 4 forbade a clause SHAPE. R11 demotes
+# nothing, refuses no substrate and forbids no shape: it is the first entry in
+# this document whose holding is a pair of REMEDIES ALREADY APPLIED TO THE TREE,
+# so what must go red is the later diff that UN-APPLIES one -- and, because a
+# remedy can also be un-applied by deleting the authority for it, the diff that
+# removes the entry.
+#
+# R11 DECLARES NO GATE CONSTANT. R2 is the only other entry in this document
+# that authorizes none -- the discrimination principle binds a PROCEDURE and not
+# a number -- so R11 is the first since R2 to declare none, and every entry
+# between them (R3 through R10) carries rows above. Nothing enters
+# AUTHORIZED_GATES, no §5 threshold or humility ceiling
+# anywhere moves, and the no-constant-escapes check above is unchanged by it.
+# That is asserted rather than assumed below: a later session that registered a
+# gate against R11 would be applying a threshold under an entry that ratified
+# none, and it goes red here.
+#
+# Each row is (clause, the holding phrase that must occur VERBATIM in the entry,
+# the file where the remedy is enforced, the trial that enforces it). The row is
+# not the check -- the trial named in it is. What this registry adds is that the
+# HOLDING and its ENFORCEMENT cannot come apart: a trial that quietly lost its
+# authority would still pass, and an entry whose remedy nothing enforces is a
+# paragraph.
+
+R11_ENTRY = "R11"
+
+R11_REMEDIES = (
+    ("clause 1",
+     "shortened to its first EIGHT hexadecimal characters",
+     "ops/packaging/t_real_sessions_v2.py",
+     "trial_the_scrub_over_the_committed_store_finds_nothing_under_r11_clause_1"),
+    ("clause 1",
+     "`long_hex` keeps its 32-character threshold",
+     "ops/packaging/t_real_sessions_v2.py",
+     "trial_the_scrub_instrument_is_untouched_by_r11_clause_1"),
+    ("clause 2",
+     "reads the REAL corpus through the **explicit\nversion**",
+     "ops/packaging/t_real_sessions_v2.py",
+     "trial_the_survey_reads_the_pinned_v1_and_the_delta_is_arithmetic"),
+)
+
+# Clause 3's three refusals, which the entry must carry IN ITS OWN TEXT. The
+# evidence document states them and R11 clause 3 says why they are restated
+# rather than cited: the road not taken is part of what a ruling holds.
+R11_REFUSALS = ("freeze anyway",
+                "the scrub reports; it never edits",
+                "fix or withdraw, never relax")
+
+# Clause 6's scope. The freeze is UNBLOCKED and NOT EXECUTED, and an entry that
+# lost this sentence would be an entry a later session could read as authorizing
+# the cut it deliberately did not take.
+R11_SCOPE = ("**No `v2` is cut here.**",
+             "sixth deliverable")
+
+
 # --- helpers ----------------------------------------------------------------
 
 def _read_text(path):
@@ -1806,6 +1867,90 @@ def trial_no_layer_9_clause_cites_novelty():
                     "%s::%s names %s. R10 clause 4 forbids the shape, and a "
                     "constant nobody registered would be the quiet way to state "
                     "a clause in it" % (LAYER_9_CONSTANTS_FILE, const, forbidden))
+
+
+def trial_the_r11_remedies_stay_applied_and_r11_declares_no_gate():
+    """`R11`'s holding, machine-checked — the FIFTH shape of teeth.
+
+    The four shapes before this one all guard something a later diff could
+    *add*: a rebound substrate, a refused artifact acquiring an authority, a
+    refused cell acquiring a number, a forbidden clause shape acquiring a
+    constant. `R11` guards the opposite — two remedies that are already applied
+    to the tree, and whose failure mode is a later diff that quietly takes one
+    back and reopens a freeze a human unblocked.
+
+    Four things are checked together and none is a check on its own:
+
+      * the entry **exists**, so the remedies applied at its authority still have
+        one. Deleting `R11` goes red here, and separately on the append-only
+        prefix walk once the entry has a committed version;
+      * each holding **occurs verbatim in the entry**, so a remedy cannot be left
+        standing in the tree with the sentence that authorized it gone;
+      * each remedy's **enforcing trial exists, by name, in the file the row
+        names** — read by `ast` and never imported, like every other check in
+        this file. A holding whose enforcement was renamed away would otherwise
+        pass silently, which is the exact failure the registry exists to catch;
+      * and **no registry row cites `R11`**, because `R11` ratifies no threshold
+        and no ceiling. A gate registered against it would be a number applied
+        under an entry that declares none.
+
+    Clause 3's three refusals and clause 6's scope are required in the entry's
+    own text for the same reason the clauses state them there: an entry that lost
+    *"No `v2` is cut here"* is an entry a later session could read as authorizing
+    the cut this one deliberately did not take.
+    """
+    ruling_ids = set(entry_id for entry_id, _title in _entries())
+    require(R11_ENTRY in ruling_ids,
+            "%s is not an entry in BOUNDARY-RULINGS.md. The checksum-in-summary "
+            "policy and the pinned v1 reference are applied to this tree under "
+            "its authority, and an applied remedy whose ruling has been deleted "
+            "is a change nobody authorized" % (R11_ENTRY,))
+
+    entry = _entry_body(_read_text(RULINGS_PATH), R11_ENTRY)
+    flat = " ".join(entry.split())
+
+    for clause, holding, rel, trial_name in R11_REMEDIES:
+        require(" ".join(holding.split()) in flat,
+                "%s %s no longer states its holding (%r) — the remedy is applied "
+                "in %s and the sentence authorizing it is gone"
+                % (R11_ENTRY, clause, holding, rel))
+        path = os.path.join(TRIALS_DIR, rel)
+        require(os.path.exists(path),
+                "%s %s names %s as where its remedy is enforced, and that file "
+                "does not exist" % (R11_ENTRY, clause, rel))
+        tree = ast.parse(_read_bytes(path), filename=path)
+        names = set(node.name for node in tree.body
+                    if isinstance(node, ast.FunctionDef))
+        require(trial_name in names,
+                "%s::%s does not exist, so %s %s's remedy is applied to the tree "
+                "and checked by nothing. A renamed trial is how an enforced "
+                "holding becomes an unenforced one without a diff that says so"
+                % (rel, trial_name, R11_ENTRY, clause))
+
+    for refusal in R11_REFUSALS:
+        require(refusal in flat,
+                "%s clause 3 no longer carries the refusal %r in its own text. "
+                "All three shortcuts the evidence document refused stay refused, "
+                "and the clause states them here rather than citing them because "
+                "the road not taken is part of what the ruling holds"
+                % (R11_ENTRY, refusal))
+
+    for sentence in R11_SCOPE:
+        require(" ".join(sentence.split()) in flat,
+                "%s clause 6 no longer states %r. The entry UNBLOCKS the v2 "
+                "freeze and does not EXECUTE it; an entry that lost its scope "
+                "sentence is one a later session could read as authorizing the "
+                "cut it deliberately did not take" % (R11_ENTRY, sentence))
+
+    for rel, const, _value, authorities, _note in AUTHORIZED_GATES:
+        cited = [clause for doc, clause in authorities
+                 if doc == "BOUNDARY-RULINGS.md"]
+        require(R11_ENTRY not in cited,
+                "%s::%s cites %s. That entry ratifies NO threshold and NO "
+                "ceiling — R2 is the only other entry that authorizes none — so "
+                "a gate "
+                "registered against it would be a number applied under an entry "
+                "that never stated one" % (rel, const, R11_ENTRY))
 
 
 def trial_no_trial_applies_an_undeclared_gate():
