@@ -33,6 +33,12 @@ from corpora import real_sessions, registry
 from core.state import event_cost
 from shell.dogfood import event as ev
 
+# The kinds a REAL corpus may carry, each with a grammar that can rebuild it.
+# `session_summary` is `v1`'s only kind and is checked below; `intend` arrived
+# with `v2` and is checked by its own grammar in `t_real_sessions_v2.py`. A kind
+# outside this tuple has no rebuild path and is refused at the freeze.
+DECLARED_KINDS = (ev.KIND, "intend")
+
 
 def _bundle(version):
     return real_sessions.frozen_bytes(version), real_sessions.manifest(version)
@@ -61,12 +67,38 @@ def trial_the_corpus_is_fuel_by_construction_not_by_conversion():
     events are *already* in fuel format (`shell/dogfood/event.build_payload`),
     so freezing them is a copy. If it were a conversion, the transfer scores
     would be about the conversion.
+
+    > **Dated note, 2026-08-11 (`[L9] [PACKAGE]`) — the loop is now PER KIND, and
+    > the `session_summary` check below is unchanged.** As written at
+    > `[L4] [PACKAGE]` this trial required *every* payload of *every* version to
+    > be a `session_summary`, which was exactly right while `v1` was the only
+    > version and one kind was the only kind. `corpora/real-sessions/v2` carries a
+    > **second** declared kind — 4 `intend` payloads, the first promises any REAL
+    > corpus has held — so a loop that demanded one kind would have made a true
+    > corpus fail a true trial.
+    >
+    > **What changed is the dispatch and nothing else.** A `session_summary` is
+    > checked by the same three assertions, in the same order, with the same
+    > message. An `intend` is checked by *its* grammar's round trip in
+    > `t_real_sessions_v2.py::trial_the_second_declared_kind_is_fuel_by_construction`,
+    > and this trial refuses any kind that has no grammar at all — so the class of
+    > payloads nobody checks is **empty by construction** rather than by
+    > inspection. The two halves are asserted in different files because the
+    > second kind arrived with the second version; neither is optional.
     """
     for version in real_sessions.VERSIONS:
         payloads = real_sessions.payloads(version)
         require_equal(len(payloads), real_sessions.manifest(version)["events"],
                       "%s: manifest event count disagrees with the file" % (version,))
         for i, payload in enumerate(payloads):
+            kind = payload.get("kind")
+            require(kind in DECLARED_KINDS,
+                    "%s[%d]: kind %r has no declared grammar. Every kind a REAL "
+                    "corpus carries must be rebuildable by the code that wrote "
+                    "it, or the fuel-by-construction claim covers only part of "
+                    "the file" % (version, i, kind))
+            if kind != ev.KIND:
+                continue                       # checked by its own grammar; see note
             require_equal(sorted(payload.keys()), sorted(ev.PAYLOAD_KEYS),
                           "%s[%d]: not a session_summary payload" % (version, i))
             require_equal(payload["kind"], ev.KIND,
@@ -77,6 +109,33 @@ def trial_the_corpus_is_fuel_by_construction_not_by_conversion():
                           "own summary — this corpus is a conversion, not a "
                           "snapshot, and every transfer score computed on it is "
                           "about the conversion" % (version, i))
+
+
+def trial_every_frozen_version_declares_its_kinds_in_its_own_manifest():
+    """A manifest that named one grammar for a two-grammar corpus would mislead.
+
+    `§8.8` requires a real-data corpus to ship a checksum manifest and says
+    nothing about what else it records. What `v1`'s manifest recorded — a
+    `grammar` field naming the code that produced its payloads — is the field a
+    reader uses to find out how to rebuild an event, and it is the field that
+    goes quietly wrong first when a corpus grows a kind. So it is checked:
+    every kind present in the file is named in the manifest's `grammar`, and
+    every kind named is present.
+    """
+    for version in real_sessions.VERSIONS:
+        payloads = real_sessions.payloads(version)
+        grammar = real_sessions.manifest(version)["grammar"]
+        present = sorted(set(p.get("kind") for p in payloads))
+        for kind in present:
+            require(kind in grammar,
+                    "%s: the file carries %r payloads and the manifest's grammar "
+                    "field does not name that kind — a reader would go looking "
+                    "for the wrong builder" % (version, kind))
+        for kind in DECLARED_KINDS:
+            if kind in grammar:
+                require(kind in present,
+                        "%s: the manifest names the %r grammar and the file "
+                        "carries no such payload" % (version, kind))
 
 
 def trial_the_corpus_is_canonical_jsonl_with_no_stray_bytes():

@@ -6,6 +6,42 @@ this file is what the ladder produced that a reader cannot get from
 every entry**, and — separately, because it is a different kind of claim — **the
 four ways a memory can be shown to be unable to do a thing at all.**
 
+> **Extended 2026-08-11 (`[L9] [PACKAGE]`, the final `PACKAGE`) — the ladder is
+> COMPLETE and the counts in the sentence above are the ones that move.** Phase 3
+> is over, Phase 4 closes with this session, and **nine of nine** layers are
+> claimed. Two counts in this file were written as final-for-now and both were
+> written honestly enough to say what would falsify them; both have now been
+> falsified in exactly the way they predicted:
+>
+> * **§2's three catalog extensions are FOUR.** The fourth is the **narrowing
+>   pattern** (§2.4), and it arrives with something none of the three had: a
+>   *measured boundary condition*, and a **pre-registered prediction that was
+>   scored REFUTED**.
+> * **§3's four-kind taxonomy is SIX**, and its *"why the taxonomy stops at four"*
+>   argument is replaced by the one the ladder earned. The two dated notes at the
+>   end of §3 named the fifth and sixth kinds as they were measured and each said
+>   in its own text that *the full rewrite is a `PACKAGE` move's*. This is that
+>   move, and the notes stand.
+>
+> **§4 is new** and carries what the final `PULSE` routed here that has no home in
+> either list: the six **species of gate clause**, the three **supply classes** a
+> surface can be in, the successor's **codec blindness**, one residual that is now
+> **permanently** open, and one sentence about this project's own store that the
+> record says before a reader can. Old §4 and §5 are renumbered §5 and §6 and are
+> otherwise untouched.
+>
+> **What moves and what does not, stated precisely, because this is a rewrite and
+> not an annotation.** `packaging/CLOSE-OUT.md §3` scopes it: *"The section
+> heading, the 'why the taxonomy stops at four' argument, the four-row table and
+> `t_catalog.py`'s four-way quotation match all move together; the `l2`/`l3`
+> paragraph does not."* So §2's and §3's **headings**, §3's **table** and §3's
+> closure argument are rewritten; the front matter above is **not**, and is what
+> this note amends. **Every dated note, every quotation, every trial name and
+> every measured number already in this file stands exactly as written**,
+> including the `l2`/`l3` paragraph and both naming notes — a reader who wants the
+> four-kind reading will find it in them and in the front matter, rather than in a
+> diff (`R6` clause 3).
+
 Two rules govern the whole file, and both are the reason it is in `packaging/`
 rather than anywhere else.
 
@@ -61,7 +97,7 @@ seven layers of doing it taught and none of them was in the plan:
 
 ---
 
-## §2. The catalog extensions — three failures Schacter has no room for
+## §2. The catalog extensions — four failures Schacter has no room for
 
 These are not sins the catalog forgot. They are failures of a **benchmark**
 rather than of a memory, and the ladder minted them because it kept measuring
@@ -193,9 +229,84 @@ theorem governs is which conditions are worth writing. The catalog has no room
 for it because absent-mindedness is *the intention not acted on*, and this is the
 intention acted on exactly as written and one stage too late.
 
+### 2.4 THE NARROWING PATTERN, and the boundary condition that makes it a claim
+
+> A **declared reading** that narrows can remove a layer's discriminating case
+> without removing anything the layer is about — and the narrowing is a property
+> of the READING, never of the layer.
+
+**Three confirmed instances, one refuted, and the refutation is the reason this
+entry is worth publishing at all.** Like §2.2 it is a failure of an
+**instrument** and not of an engine, which is why it is here and not in §1: in
+every instance below the engine is correct, the layer is correct, and what
+collapses is the *case the instrument was going to discriminate on*.
+
+The instrument is this project's own dogfood surface — the declared reading by
+which `shell/dogfood/` turns session summaries into fuel — measured against its
+own store, layer by layer, as each layer was claimed:
+
+| # | layer | the narrowing | verdict | recorded |
+|---|---|---|---|---|
+| 1 | **L6** Meta-memory | no key of this reading is set-once, so the declared set-once set is **empty** and `permille(1/d)` has nothing to price | **CONFIRMED** | `FIELD.md` 2026-08-02 |
+| 2 | **L7** Generation | the reading's vocabulary and `COMPOSITION_FORM`'s are **disjoint**, so `generate` abstains everywhere and validity / novelty / tagging read `n/a` on empty denominators | **CONFIRMED** | `FIELD.md` 2026-08-03 |
+| 3 | **L8** Self-description | the reading emits no weight field, so the recovered alphabet is `(1)`, `x = count` is uniquely solvable and the forcing region is **unreachable** | **CONFIRMED** | `FIELD.md` 2026-08-09 |
+| 4 | **L9** Birth | *predicted in advance, tested, and* **REFUTED** | **REFUTED** | `FIELD.md` 2026-08-10 |
+
+**The fourth instance was staked before it was measured, which is what makes this
+a scored prediction and not a pattern fitted after the fact.** The post-L8
+`PULSE` wrote, of a layer that did not yet have an engine: *"IT PREDICTS ITS OWN
+FOURTH INSTANCE — at Layer 9 the same shape reads `the reading cannot emit`."*
+The final `DOGFOOD` asked the store in Layer 9's own terms and the prediction
+**failed**: on six cumulative prefixes of this store every fuel **emits**, the
+six derived specifications are pairwise distinct and distinct on `R10`'s declared
+varying core, and a fuel-independent emitter is bounded at **28 of 48 cells =
+583‰**, strictly below a gate of 1000.
+
+**THE BOUNDARY CONDITION**, which is the part a later reader should take and the
+part that could not have been written before a layer of the second kind arrived:
+
+> The narrowing removes a layer's discriminating case when the case needs
+> **DIVERSITY WITHIN A SINGLE STATE** — two values on one set-once key, a second
+> vocabulary the reading does not emit, a third member in a weight alphabet. It
+> does **not** remove the case when the case needs **DISTINCTNESS ACROSS STATES
+> GROWN FROM DIFFERENT AMOUNTS OF FUEL** — which is what `R10` clause 1's
+> pairwise-distinctness theorem asks for, and which a monotone narrowing cannot
+> touch, because narrowing the reading narrows every prefix equally and leaves
+> the prefixes different from each other.
+
+L6, L7 and L8 each ask a question **inside** one state; L9 asks a question
+**between** six. That is the whole difference.
+
+**The half of the prediction that is true is priced and not conceded.** Two of
+the eight declared specification fields are degenerate on this store — `weights`
+is the `[L8]` singleton alphabet verbatim and `entities` is 1 because the store
+holds one project — worth **12 of the 48 cells to a constant emitter for free**.
+So the pattern is **present in the arithmetic and absent from the verdict**: it
+shrinks the daylight and does not remove the case. And the verdict is robust to
+the census being taken at a tighter budget: at `--budget 12000` and `3000` four
+fields go degenerate and the bound moves to **750‰**, and the verdict does not
+move, because `reach` and `mean_cost_pm` still separate all six.
+
+**Published as a REFUTATION and not as a caveat.** A pattern was proposed by one
+session, staked on a named future layer by that same session, and killed by a
+later session's measurement on the same store. Each of the four instances is
+already machine-checked layer by layer **as a cause**, in
+`trials/ops/dogfood/` — `t_calibration.py::trial_the_shell_declares_a_narrowing_of_the_engines_set_once_reading`,
+`t_generation.py::trial_the_generation_census_is_a_row_at_zero_and_the_reading_cannot_compose`,
+`t_self_description.py::trial_the_forcing_region_is_empty_on_this_fuel_by_arithmetic`,
+and, for the refutation, `t_birth.py::trial_the_census_scores_the_prediction_and_could_have_scored_it_the_other_way`
+— whose name is the whole point: the trial that scores the prediction is written
+so that it **would have gone the other way** had the store emitted nothing. So
+what this entry adds is the **pattern**, the **boundary** and the **scored
+prediction**, not a new check.
+
+*A competing system would have to show*: any benchmark that predicted, in
+writing and in advance, that its own instrument would fail to discriminate at a
+named future layer, then measured that layer and **published the miss**.
+
 ---
 
-## §3. The four-kind impossibility taxonomy — FINAL, and adjacent
+## §3. The six-kind impossibility taxonomy — FINAL, and this time full stop
 
 **This is a humility axis and it is stated beside the strain catalog, not inside
 it.** The distinction is not editorial. A strain is a way an engine that has a
@@ -205,18 +316,26 @@ ceiling. One is measured against an engine under test; the other is measured
 against `make_engine(layer_cap = N−1)` and argued from the constitution.
 
 `§6` requires **every** humility trial to ship an `IMPOSSIBILITY.md` giving a
-*"structural argument (not an empirical observation)"*. Six exist — `l2` through
-`l7` — and **four distinct kinds** have been named across them (see the note on
-`l2` and `l3` below). With Layer 7 the taxonomy has **all four kinds it will have
-below `BOUNDARY-HIGH.md`**, which
-is why it is frozen here and was deliberately not written at three — the post-L6
-PULSE deferred this deliverable in as many words, *"writing it at three is
-writing a document a single session will date."*
+*"structural argument (not an empirical observation)"*. **Eight** exist — `l2`
+through `l9` — and **six distinct kinds** have been named across them (see the
+note on `l2` and `l3` below).
+
+**The count is final in a sense no earlier count could claim.**
+`BOUNDARY-HIGH.md §4.2` makes the naming a **rule** — *a kind is named at its
+layer's own Stage B, from measurement, by the document that measures it* — and
+`§5`'s ladder has nine rows, so **Layer 9's was the last Stage B there will
+be.** Where the four-kind version could only call itself final *below*
+`BOUNDARY-HIGH.md`, and said so rather than claiming more than it had earned,
+this one has no such hedge available and needs none: there is no tenth layer, and
+therefore no seventh kind, and this sentence is the first in the file's history
+that can be written without a reservation.
 
 Naming the kind is the point. **An `IMPOSSIBILITY.md` that could be any of the
-four is a template; one that says which it is has done the work.**
+six is a template; one that says which it is has done the work.** And a candidate
+that fails the two closure properties `BOUNDARY-HIGH.md §4.2` demands is, in that
+document's own words, *"one of the four wearing a new word"*.
 
-### The four kinds
+### The six kinds
 
 | | layer | the kind | the one-sentence form, quoted from the document that named it |
 |---|---|---|---|
@@ -224,16 +343,56 @@ four is a template; one that says which it is has done the work.**
 | 2 | **L5** Prospection | **ABSENT MACHINERY** | *"in budget the capped engine holds every intention **byte-exact** and still fires nothing: nothing is missing from the state, and what is missing is a verb"* |
 | 3 | **L6** Meta-memory | **ABSENT ORDER** | *"a constant assigns one confidence, every correct×incorrect pair ties, `§3.4` counts a tie as ½, so `AUROC = 1/2` **exactly**. Confidence emitted is not confidence calibrated"* |
 | 4 | **L7** Generation | **ABSENT GENERATIVITY** | *"an engine that can only **find** cannot **make** … **no reading of held state produces an item the store never contained**"* |
+| 5 | **L8** Self-description | **ABSENT SELF-REFERENCE** | *"an engine that can answer about everything it holds cannot answer about its holding."* Every question it can answer is about the **stream**, read through some tier; `§5 L8` asks about the **state**. *"It holds the medium and has no term that denotes it"* |
+| 6 | **L9** Birth | **ABSENT INSTANTIATION** | *"an engine that can specify a successor cannot instantiate one."* Every operation it owns lands in the answer language, and *"`§5 L9` asks for an answer that is a **machine**"* |
 
-**Each one-sentence form above is quoted from
+**The first four one-sentence forms are quoted from
 `trials/humility/l7/IMPOSSIBILITY.md §3`** — the document that *named* the four
 kinds and gave the words, in the table that sets all four side by side inside the
 repository (*"The four words are **absent bits (L4)**, **absent machinery (L5)**,
 **absent order (L6)**, **absent generativity (L7)**"*). Two of them are verbatim in their own
 layer's document as well: L6's closing line is `humility/l6/IMPOSSIBILITY.md §4`'s
 own, and L4's pigeonhole is `humility/l4/IMPOSSIBILITY.md §3`'s argument in the
-words `l7` gave it. This file is where the four are set beside the strain catalog
-rather than beside each other.
+words `l7` gave it. **The fifth and sixth are quoted from
+`trials/humility/l9/IMPOSSIBILITY.md §3`**, the last Stage B, whose own table is
+the only place in the repository where all six stand together — and each is
+verbatim in its own layer's document too, `l8`'s in `humility/l8/IMPOSSIBILITY.md §3`
+and `l9`'s in its own. This file is where the six are set beside the strain
+catalog rather than beside each other.
+
+### The arithmetic that makes each one a kind and not a word
+
+`BOUNDARY-HIGH.md §4.2` demands of any new kind that it **survive a perfect
+state** and be **closed under adding readings**, and it demands the separation be
+*measured* rather than argued. Every row below is the measurement that does the
+separating — the one number a later reader should ask for if they suspect a kind
+of being an older one renamed:
+
+| | kind | the arithmetic that separates it | what the capped engine reaches |
+|---|---|---|---|
+| 1 | **absent bits** | a **pigeonhole**: thousands of distinct evicted payloads into an aggregated record of **at most 35 integer cells** — no injective map exists, so the answers are unreachable in principle | reconstruction **F 302**, coverage **C 0** (all 18 993 coverage queries abstained) |
+| 2 | **absent machinery** | the content is **held byte-exact** and no operation on the write path consults it: **945 of 945** intentions returned in budget with nothing fired, **30 of 945** at the ratified cap | **trigger-recall 0** either way, and `next_t` ends at exactly **20 000** — the clock says it emitted nothing without trusting a score |
+| 3 | **absent order** | a constant assigns one confidence, so **every** correct×incorrect pair **ties**, and `§3.4` counts a tie as ½ | **AUROC 500 exactly**, at `n_pos 2100 / n_neg 100` with no pair resolved — sat at by arithmetic, not approached |
+| 4 | **absent generativity** | the operations' **closure**: each maps stored content to stored content, and novelty demands a value outside that image | **0 of 160**; three clauses disqualified on empty denominators, three tied, one failed (`F 883` against 950) |
+| 5 | **absent self-reference** | the **subject**: a class-E policy over the capped engine's *own snapshot* reaches coverage **514** and capability **38**, where the engine holding those very bytes reaches 0 — the information is present and the reader is absent | **0 of 74** against a ceiling of 10; still **0** at `DEFAULT_BUDGET`, where the same-snapshot policy reaches **473 / 35** |
+| 6 | **absent instantiation** | the **range**: a bench over the capped engine's whole census vocabulary reaches **exactly one** of the eight declared specification fields, on all six fuels — so **6 of the 48 emission-groundedness cells are SAYABLE (125‰) and 0 are emitted** | **0 of 6** against a ceiling of 1, witness 6, headroom five; still **0** at `DEFAULT_BUDGET`, where the same-snapshot policy reaches **1000 / 1000 / 6** |
+
+Two things about that table are worth stating rather than leaving to be inferred.
+
+* **Rows 5 and 6 are asserted in BOTH directions, and rows 1–4 are not.** Once
+  the taxonomy had five members, a new kind could fail by reaching *too much* as
+  easily as by reaching too little: the `l8` bench must reach 38 and not 74, and
+  the `l9` bench must reach exactly **one** declared field and not zero —
+  *"reaching more would mean the capped engine can pronounce more of its
+  successor than the document says, and reaching none would mean Layer 8's kind
+  is being named twice."* A one-sided measurement cannot separate a sixth kind
+  from a fifth.
+* **The question each kind asks changes twice across the six**, and that is the
+  taxonomy's own shape rather than a gloss on it. Kinds 1–3 ask *what is missing
+  from the **state**?* Kind 4 asks *what is missing from the **closure** of the
+  operations?* Kind 5 asks *what is missing from the **subject**?* Kind 6 asks
+  *what is missing from the **range**?* — and the answer there *"is the thing the
+  specification is a specification of."*
 
 ### The measured prongs, by trial name
 
@@ -248,8 +407,10 @@ mandatory measurement.
 | **L5** | capped `trigger-recall ≤ 50` | **0**, and *both* conditions: **945 of 945** intentions returned byte-exact in budget with nothing fired, **30 of 945** held at the ratified cap — `trigger-recall` 0 either way. Sharpest form needs no score: `next_t` ends at exactly 20 000 | `humility/l5/t_prospection.py`, incl. `trial_the_capped_engines_own_clock_proves_it_fired_nothing` and `trial_the_intention_is_recorded_and_never_binding_and_under_pressure_not_even_recorded` |
 | **L6** | capped `AUROC ≤ 600` | **500**, sat at by arithmetic and not approached; the confidence vocabulary read off `§7.2` **itself** is exactly `{0, 1000}` — so no convention is supplied and none is needed | `humility/l6/t_meta_memory.py` — the constant pair, the three-failed/two-cleared split, `n_pos 2100` / `n_neg 100`, no pair resolved |
 | **L7** | capped `(novel ∧ valid ∧ tagged) ≤ 50` | **0 of 160**; three clauses **DISQUALIFIED** on empty denominators, three **TIED** (`promotion`, `B`, `ECE`), one **FAILED** (`F` 883 against 950) | `humility/l7/t_generation.py` — the conjunction `R8` clause 7 defines over the artifact's own 160, and `trial_the_three_capability_ratios_report_n_a_and_n_a_disqualifies` |
+| **L8** | capped `capability ≤ 10` (`R9`) | **0 of 74**, at a witness of **38** — the ceiling is *not* the near miss, and the gap between 0 and 38 is the measurement: the same bytes answer 38 for a reader that is not this engine | `humility/l8/t_self_description.py` — `trial_the_capped_generation_engine_cannot_reach_the_capability_ceiling`, `trial_the_failure_survives_a_perfect_state_and_the_bytes_still_answer`, and `trial_the_layer8_engine_capped_to_seven_is_identically_incapable` |
+| **L9** | capped `capability ≤ 1` (`R10`) | **0 of 6**, witness **6**, headroom **five** — the tightest ceiling in the ladder and the only one whose gate is **one clause wide** from both sides | `humility/l9/t_birth.py` — `trial_the_capped_self_description_engine_cannot_reach_the_capability_ceiling`, `trial_the_near_miss_is_one_declared_field_and_the_count_is_still_zero`, and `trial_the_layer9_engine_capped_to_eight_is_identically_incapable` |
 
-### What makes the fourth kind different, and why the taxonomy stops at four
+### What made the fourth kind different, and what the fifth and sixth added
 
 The first three all fail on something the capped engine lacks **about what it
 holds** — the bits are gone, no verb reaches them, or nothing orders them. The
@@ -284,13 +445,39 @@ there was a word, and neither was re-labelled — a taxonomy applied backwards t
 documents that did not claim it would be this file redefining rather than
 describing.
 
-**Why four and not five.** Layers 8 and 9 receive laws but no thresholds until
-`BOUNDARY-HIGH.md` is written at the Phase 3→4 gate, and `core/layers/README-l7.md §5`
-records that the Layer-8 humility side *has nowhere obvious to stand* — `§6` caps
-at `N − 1` and a capped-7 engine has every verb Layer 8 will use, because `query`
-is `query`. So a fifth kind is possible and no session may guess it: this
+**Why six and not four, and why not seven.** The four-kind version of this
+section said *"a fifth kind is possible and no session may guess it: this
 taxonomy is final **below** `BOUNDARY-HIGH.md`, and says so rather than claiming
-to be final full stop.
+to be final full stop"* — and that hedge was right twice over. Two more kinds
+arrived, each at its own Stage B, each named by the document that measured it,
+and neither by this file:
+
+* **The fifth needed a SUBJECT to be missing.** `core/layers/README-l7.md §5`
+  had recorded that the Layer-8 humility side *"has nowhere obvious to stand"* —
+  `§6` caps at `N − 1` and a capped-7 engine has every verb Layer 8 uses, because
+  `query` is `query`. What it lacks turned out not to be a verb at all: every
+  question it can answer is about the **stream**, and `§5 L8` asks one about the
+  **state**.
+* **The sixth needed a RANGE to be missing**, and Layer 8 is precisely why it
+  could not be the fifth: the capped-8 engine **has** a term denoting its own
+  state, answers `reach` correctly on every fuel, and that answer *is* one of the
+  eight fields of the specification it cannot emit. The subject is present and
+  the capability is still 0.
+
+**And the count stops at six because the LADDER stops at nine.** `§5` has nine
+rows, `BOUNDARY-HIGH.md §6.1`'s schedule ends with the Layer-9 arc, and `§4.2`
+forbids naming a kind anywhere but at a layer's own Stage B. There is no tenth
+Stage B, so there is no seventh kind — not *"none has been found"*, but *none can
+be named*. That is the difference between this count and every earlier one, and
+it is the only sense in which a taxonomy in this repository is allowed to say
+**final full stop**.
+
+**One restraint is worth recording because it was kept twice.** `R10` clause 7
+ruled that a ruling does **not** mint Layer 9's kind and that this section's
+count *"may not be advanced by anticipation"*; `trials/ascension/README.md`
+carries the same prohibition at the count of five. So the sixth kind was named at
+Layer 9's Stage B — from measurement, by `trials/humility/l9/IMPOSSIBILITY.md` —
+and this file, which is where anticipating would have been easiest, waited for it.
 
 > **Note added 2026-08-08 (`[L7] [ASCEND]`, Layer-8 Stage B — the fifth kind is
 > named, and this section anticipated it).** *"So a fifth kind is possible and no
@@ -375,7 +562,186 @@ to be final full stop.
 
 ---
 
-## §4. What a competing system would have to show
+## §4. What the ladder learned about its own instruments — added at the close
+
+`[L9] [PACKAGE]`, 2026-08-11. Five findings the final `PULSE` routed to this
+move, none of which is a failure of a memory (§1) or of a benchmark's measures
+(§2) or a humility argument (§3). They are what a **record** owes about itself,
+and the reason they are published rather than logged is that four of the five are
+things a hostile reader would otherwise find first.
+
+### 4.1 THE SIX SPECIES OF GATE CLAUSE
+
+A gate clause is not one shape. Six were met, each at the layer that forced it,
+each ruled rather than adopted, and the sixth is the one worth reading:
+
+| | species | what it is | the hazard it carries | ruled by |
+|---|---|---|---|---|
+| 1 | **identity** | the gate *is* the oracle ceiling (`precision = recall = 1000`) | `R2`'s *strictly below* is undischargeable; the burden becomes an **exhibited witness that attains**, which is stronger and not weaker | `R5` clause 1 |
+| 2 | **minimizing clause** | lower is better (`dup-fire = 0`, `miss = 0`) | `R2` is written for measures where higher is better, and a do-nothing baseline **ties**; read direction-aware and over the **conjunction** | `R5` clause 2 |
+| 3 | **empty domain** | the measure is undefined on the artifact (`AUROC` at `n_neg = 0`) | a balance reading `----` under an out-of-range load has not weighed the object; `n/a` **disqualifies** | `R7` clause 3 |
+| 4 | **self-reported denominator** | the engine supplies the denominator of its own ratio | a system exempts itself by declaring itself incapable; checkable against the artifact or it does not count (§2.1) | `R8` clause 3 |
+| 5 | **subject-matter impossibility** | the cell cannot be stated at this layer at all | Layer 8's calibration cell was **REFUSED** — a non-empty negative class there is a property of a bad engine and never of the artifact | `R9` clause 3 |
+| 6 | **the BORROWED INSTRUMENT** | the denominator is **another layer's frozen instrument** rather than a class of items | **APPLICABILITY** — an instrument frozen against one subject may not accept another | `R10` clause 3 |
+
+**The sixth belongs here because it is the first whose hazard is neither
+emptiness nor self-report, and because a species with no discharge is a refusal
+wearing a species's clothes.** `R10` clause 3 rules the discharge in the same
+clause it names the species:
+
+> Its only lawful discharge is a **third artifact**: a generic scorer asserted to
+> agree with the frozen one, **the frozen one right if they disagree.**
+
+The two obvious discharges are forbidden — editing the frozen trial (`§9.2`) and
+re-implementing it, which is the welding defect `autopsy/memoryagentbench`
+convicts MAB of at defect #11 — and the third artifact, `trials/_l1score.py`, was
+built at `[L4] [PACKAGE]` for reasons that had nothing to do with Layer 9. It is
+held by `ops/packaging::trial_the_generic_l1_scorer_agrees_with_the_frozen_ascension_trial`,
+which is the one trial in this repository whose failure message names which of
+two instruments is right.
+
+### 4.2 THE THREE SUPPLY CLASSES — `may not` and `cannot` are different facts
+
+A surface that can answer a question, a surface that is walled off from it, and a
+surface that declines to answer it are three states, and a vocabulary with two
+words merges the last two:
+
+| class | what it means | on this project's own store |
+|---|---|---|
+| **SUPPLIED** | the shell tags the answer and the tag is a `§4.2` tag a frozen validator accepts | **8 answers over 5 ops** |
+| **BLOCKED — as a CLASS, not an op** | reading (B) serves exactly the diagnostics whose fold is over `t`-**keyed** state, and `§4.1`'s budget is what turns `t`-keyed evidence into a summary | **7, all over `count`** |
+| **RESERVED** | it *could* be tagged and deliberately is **not** | **1, over `birth`** |
+
+**Why `RESERVED` had to exist as its own word.** `R10` clause 6(a) takes reading
+(B) *on an EMISSION and for nothing else*, so tagging `{"op":"birth"}` would be
+taking a reading no ruling gave. With two classes it fell through to BLOCKED —
+which would have counted a **restraint** as a **wall**, and broken the census's
+own claim that every blocked answer is a `count`.
+
+> **`may not` and `cannot` are different facts about a surface**, and a reader who
+> cannot tell them apart cannot tell a shell that ran out of warrant from a shell
+> that ran out of nerve.
+
+**And `count` is blocked BY RULING and not by a shell declining to choose.**
+`R11` clause 5 settled the pair that reached a frozen artifact and refused both:
+identifying a counter's answer with `absent` is refused because *"a count of
+seven is not a negative"*, and a schema form for a predicate-shaped warrant is
+refused **as void rather than as unwise**, `§4.2.3`'s vocabulary being closed and
+frozen and a ruling having no power to amend `BOUNDARY.md`. The third — citing
+the groundable subset with the shortfall declared beside it, measured at **4
+warranting `t` at the roomy cap, 53 at 12 000, 59 at 3 000** — needs no
+authority and is left where it lay.
+
+### 4.3 THE SUCCESSOR IS LOYAL AND IT IS BLIND TO ONE KIND, AND BOTH ARE PUBLISHED
+
+`R10` clause 5 rules that where two lawful readings of a state disagree, the
+artifact declares the reading or the answer abstains — and records the
+consequence: *a successor built from this self-model has no codec for a kind its
+parent can still return byte-exact.* On this project's own store that consequence
+is a **row and not a clause**:
+
+* the emitted successor's declared `shapes` carry `attr`, `intend` and
+  `session_summary`, and **no `reminder`**;
+* the four events it cannot code are **exactly the four firings** this store
+  still returns byte-exact from `read(t)`.
+
+It is asserted as a **set equality in both directions** — every blind kind is
+outside the declared fold and every coded kind is inside it — so a session that
+widened the fold or narrowed the codec goes red rather than quietly changing what
+the row means.
+
+**A public document must not call a successor loyal without saying which kinds it
+is blind to**, which is the whole reason this is a published row. Nothing is
+wrong: `corpora/l9birth` carries both readings by construction and the gate is
+measured there. And the instance is the clause's own example arriving on the
+*opposite tier* — the clause names `intend`, this store's blindness is
+`reminder`, because a store whose promises have all been **kept** holds its
+`intend` events in the row tiers and its firings only in the fired ledger. **The
+same clause, reached by having closed the ledger rather than by having filled
+it.**
+
+### 4.4 ONE RESIDUAL IS NOW PERMANENTLY OPEN, AND SAYING SO IS AN OBLIGATION
+
+`core/layers/README-l7.md §4` records an **`ECE` fall-through residual**: a
+composed item has no chain, no distinct-value count and no set-once status, so
+`confidence_for` falls through to `CERTAIN` on it, and the calibration measure
+cannot see the difference. `BOUNDARY-HIGH.md §2.2` closes it only on an artifact
+where a **composed answer can be WRONG**, and `R10` clause 7 requires a final
+`PACKAGE` to say the residual stays open **permanently** if Layer 9 produces no
+such artifact.
+
+**Layer 9 produced none.** `corpora/l9birth` carries `n_neg = 0` throughout and
+its emission class has no forced region, so no composed answer on it can be
+wrong. `§5`'s ladder has nine rows and there is no tenth layer to produce one.
+**So the condition is met and the sentence is owed here: the residual is open,
+and on this ladder it is open permanently.** It is not a defect of the engine and
+not a gap in a gate — every ratified cell of Layers 6, 7, 8 and 9 cleared on
+artifacts that are frozen and checked — it is a measure that would need a fuel
+this project will not now build.
+
+### 4.5 THE STORE'S OWN HISTORY, SAID BEFORE A READER SAYS IT
+
+This project's dogfood store is a memory about a memory, and a memory that can be
+edited is a weaker artifact than one that cannot. So the record states the fact
+rather than waiting to be asked:
+
+> **Exactly once in this project's life has a committed store event's payload
+> changed after the fact.** Measured at `R11`: across the 49 commits that had
+> touched `shell/dogfood/store/store.json`, every committed version's event list
+> was a **strict prefix extension** of the one before — until `R11` clause 1, and
+> that one change was a **length and not a claim**.
+
+Four things bound it and none of them cancels it. It was a **human's decision**
+at that entry's own PR and nothing a session took. It went **through the engine
+and not through the file** — the payload was rebuilt by
+`build_payload(summary_of_payload(p))` and the whole store replayed, with a pure
+replay of the unmodified payloads checked byte-identical to the committed bytes
+first, so `tok` is re-derived rather than string-edited and fuel-by-construction
+holds for the repaired event. Occupancy did not move (**101 974**, `next_t` 65):
+a length is not a cell, which is rule P arriving at a remedy. And it is **checked
+forever after rather than promised** — the scrub over the committed store must
+find nothing on every suite run, so a later session that writes a full-length
+checksum into a summary turns the suite red.
+
+**What is NOT claimed is that the dogfood store is append-only in the sense
+`BOUNDARY.log` and `BOUNDARY-RULINGS.md` are.** It never was: `§9.2` names old
+layers, frozen trials, frozen corpora, anchors and `BOUNDARY.md`, and a live
+store is none of them. `corpora/real-sessions/v1` **is** one of them, and it is
+untouched — which is the point of freezing a snapshot rather than citing a store.
+
+### 4.6 THE ROUTING TABLE, AND WHERE EACH ITEM LANDED
+
+The final `DOGFOOD` produced five ruling-shaped items, the final `PULSE` routed
+each one with a sentence of reasoning and ruled on none, and `R11` and this move
+between them discharged all five. The table is published rather than left in
+`packaging/CLOSE-OUT.md` for the reason every other row of this file exists: a
+routing nobody can audit is a routing that has already started to rot.
+
+| # | item | routed to | where it landed |
+|---|---|---|---|
+| 1 | **RESERVED**, the third supply class — the shell declines to tag `{"op":"birth"}` although it could | PACKAGE | **§4.2 above.** Nothing was contested; what was owed was publication of a distinction the surface already makes |
+| 2 | **`count` BLOCKED as a class**, with its three named unblockings | R11 | **`R11` clause 5.** Two of the three touch a frozen artifact; both are **refused**, one as unsound and one as **void** (a ruling cannot amend `BOUNDARY.md`). The third needs no authority and is left where it lay |
+| 3 | **`R10` clause 5 arriving in the child** — the successor's codec blindness | PACKAGE | **§4.3 above**, as a published row with its set equality |
+| 4 | **The narrowing pattern** with its measured boundary | PACKAGE | **§2.4 above**, as the fourth catalog extension, published as a **scored refutation**; and in `packaging/HONESTY.md §4`, as the one thing this project predicted about itself and got wrong |
+| 5 | **`corpora/real-sessions/v2`**, still STOPPED, and its two blockers | R11 | **`R11` clauses 1, 2, 4 and 6** — the finding disposed of by policy, the Layer-7 seam pinned, the stop ratified as correct conduct, and the freeze **unblocked without being executed**. The cut itself was named the final `PACKAGE`'s **sixth deliverable** and is the corpus `corpora/real-sessions/v2` |
+
+**And the checklist's own items, for completeness**: `R10` clause 7's
+*"permanently"* condition is met and said (§4.4); the four stale
+`README-public.md` sentences are corrected **in their own text**, with the
+superseded paragraph and its three dated notes moved to that document's appendix
+rather than edited; the `L8` and `L9` scorecard tiers are published on the eleven
+ratified cells and re-measured live; `§2` here is extended to four and `§3`
+rewritten to six.
+
+**Nothing on that list was undeliverable and nothing was left out.** The one item
+that could have stopped this move did not: `R11` clause 6(1) made the scrub a
+**gate** rather than a formality, and had it found anything on the store as this
+session found it, the freeze would have stopped a second time and this table
+would say so.
+
+---
+
+## §5. What a competing system would have to show
 
 Stated per axis, because the catalog is only worth publishing if it is falsifiable
 by somebody else's work rather than only by ours.
@@ -385,11 +751,13 @@ by somebody else's work rather than only by ours.
 | **the seven-sin map** | a memory benchmark with a trial per sin, each measured against a **reference policy that fails it**, so the sin is shown to be hard and not merely named. Four of ours are; `autopsy/` records that neither MemoryAgentBench (`455306d`) nor WRIT (`3c0900a`) has an analogue |
 | **the denominator law** | an evaluator in which declaring a capability absent **costs** the declarer. WRIT's `AdapterCapabilities` does the opposite by construction and states so in its own docs |
 | **the novelty horizon** | any published novelty or hallucination-rate measure that says which **store** it was compared against, and what its own number does when the caller writes the system's output back |
-| **the four-kind taxonomy** | a system frozen one capability below a claimed one, run through the identical interface on the claimed layer's own tasks, scored against a declared ceiling, with a **structural** reason it cannot exceed it. `autopsy/GAPMAP.md §4` axis (a) records that no evaluator read has the construct at all |
+| **the narrowing pattern** | a benchmark that predicted **in writing and in advance** that its own declared reading would stop discriminating at a named future layer, then measured that layer and **published the miss** |
+| **the six-kind taxonomy** | a system frozen one capability below a claimed one, run through the identical interface on the claimed layer's own tasks, scored against a declared ceiling, with a **structural** reason it cannot exceed it — and, for a kind past the fourth, a separation asserted in **both** directions. `autopsy/GAPMAP.md §4` axis (a) records that no evaluator read has the construct at all |
+| **the borrowed instrument** | an evaluator that reuses another layer's frozen scorer as a denominator and says what happens when the two disagree, rather than re-implementing it (the welding defect `autopsy/memoryagentbench` convicts MAB of at #11) |
 
 ---
 
-## §5. Where this file is checked
+## §6. Where this file is checked
 
 `trials/ops/packaging/t_catalog.py`. Every quotation above is compared against
 the document it is quoted from, every trial named is required to exist under the

@@ -32,6 +32,26 @@ moment. §9.2 forbids editing a frozen artifact, so a later, larger snapshot is 
 `v1` keeps its bytes and its checksum forever. `VERSIONS` below is the ordered
 list of what has been frozen; `LATEST` is the last of them.
 
+> **Dated note, 2026-08-11 (`[L9] [PACKAGE]`) — `v2` EXISTS, and the paragraph
+> above stands exactly as written because it is what the freeze obeyed.** The
+> sentence *"a later, larger snapshot is a new version directory (`v2/`) with its
+> own manifest and its own checksum"* was written at `[L4] [PACKAGE]` as a
+> prediction; it is now a description. `VERSIONS` reads `("v1", "v2")`, `LATEST`
+> is `"v2"`, and **not one byte of `v1` moved** — its directory, its manifest and
+> its checksum are what they have been since 2026-07-26.
+>
+> The freeze was **owed since 2026-08-07** and was **blocked**, not forgotten:
+> `[L7] [PACKAGE]` repeated `v1`'s procedure, the scrub found one thing, and the
+> procedure says a finding stops a freeze and a human decides
+> (`real-sessions/V2-FREEZE-STOPPED.md`). `BOUNDARY-RULINGS.md R11` clause 1
+> disposed of that finding **by policy**, clause 2 pinned the Layer-7 seam it
+> would otherwise have moved, and clause 6 **unblocked the freeze without
+> executing it** — naming the cut *"the final `PACKAGE`'s sixth deliverable"*.
+> This is that session and this is that cut. The scrub was re-run **as a gate and
+> not as a formality**, over the store as this session found it, and it found
+> **nothing** in 935 397 bytes; had it found anything the freeze would have
+> stopped again under `R11` clause 4, which ratifies the stop as the precedent.
+
 ## The scrub (`scrub_report`)
 
 §8.8 says a real-data corpus is frozen and checksummed. It does not say what may
@@ -60,7 +80,7 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 CORPUS_DIRNAME = "real-sessions"
 CORPUS_ROOT = os.path.join(_HERE, CORPUS_DIRNAME)
 
-VERSIONS = ("v1",)
+VERSIONS = ("v1", "v2")
 LATEST = VERSIONS[-1]
 
 MANIFEST_FILENAME = "MANIFEST.json"

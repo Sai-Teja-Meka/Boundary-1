@@ -97,13 +97,18 @@ PUBLISHED_SYNTHETIC = {
     6: ("Brier **23**", "ECE **0**", "AUROC **976**", "F **955**"),
     7: ("validity **1000**", "novelty **1000**", "tagging **1000**",
         "promotion **0/0/0**", "F **1000**", "ECE **0**"),
+    8: ("coverage **514**", "F_core **711**", "groundedness **1000**",
+        "tagging **1000**", "B 1000"),
+    9: ("conformance **1000**", "groundedness **1000**", "promotion **0/0/0**",
+        "lineage **1000**", "B 1000"),
 }
 
 # The capped (humility) measurement each row must publish, verbatim, in its own
 # cell — a bare integer would match anything, including the ceiling beside it.
 PUBLISHED_CAPPED = {2: "capped cue-C 0", 3: "capped weighted-C 92",
                     4: "capped F 300", 5: "capped trigger-recall 0",
-                    6: "capped AUROC 500", 7: "capped conjunction 0"}
+                    6: "capped AUROC 500", 7: "capped conjunction 0",
+                    8: "capped capability 0", 9: "capped capability 0"}
 
 # The three binding rows added at `[L7] [PACKAGE]`, re-measured live below and
 # compared against the table. Layer 5's four identities are written as identities
@@ -125,6 +130,43 @@ PUBLISHED_TRANSFER = {
     2: ("cue-C 1000", "F 1000", "B 1000"),
     4: ("footprint 151", "F 172", "C 1000", "B 1000"),
 }
+
+# --- Layers 8 and 9, added 2026-08-11 (`[L9] [PACKAGE]`) ---------------------
+#
+# The eleven ratified cells. `BOUNDARY.md §5` states NO threshold for either
+# layer, so unlike every row above these carry no §5 clause at all: their whole
+# authority is `R9` and `R10`, and the registry rows live under the shared task
+# modules rather than under `ascension/lN/…`. That is exactly why they are read
+# out of `t_rulings.py::AUTHORIZED_GATES` here and compared to the published
+# table — a published number whose authority nothing checks is the failure this
+# whole file exists to prevent, and it would be easiest to commit on the two rows
+# that have no constitutional clause to fall back on.
+L8_REGISTRY_FILE = "_l8tasks.py"
+L9_REGISTRY_FILE = "_l9tasks.py"
+
+PUBLISHED_L8_GATES = {"GATE_COVERAGE": 450, "GATE_F": 650,
+                      "GATE_GROUNDEDNESS": 1000, "GATE_TAGGING": 1000,
+                      "GATE_B": 1000, "CEILING_CAPABILITY": 10}
+PUBLISHED_L9_GATES = {"GATE_CONFORMANCE": 1000, "GATE_GROUNDEDNESS": 1000,
+                      "GATE_PROMOTION": 0, "GATE_LINEAGE": 1000,
+                      "GATE_B": 1000, "CEILING_CAPABILITY": 1}
+
+# The measured rows, re-measured live below. `F_all` and `ece`/`auroc` are
+# carried because `R9` clause 3 REFUSES the seventh Layer-8 cell and the refusal
+# is only visible if the refused quantities are computed and reported ungated.
+PUBLISHED_L8 = {"coverage": 514, "F_core": 711, "F_all": 781,
+                "groundedness": 1000, "tagging": 1000, "capability": 38,
+                "answered": 38, "total": 74, "ece": 0, "auroc": None,
+                "n_pos": 38, "n_neg": 0}
+PUBLISHED_L8_BUDGET = {"B": 1000, "refused": 0, "occupancy": 5310, "cap": 5313}
+PUBLISHED_L9 = {"conformance": 1000, "conformance_n": 24,
+                "conformance_denominator": 24, "groundedness": 1000,
+                "groundedness_n": 48, "derived_n": 48, "exhibited_n": 48,
+                "lineage": 1000, "tagging": 1000, "answered": 6,
+                "capability": 6, "capability_of": 6}
+PUBLISHED_L9_PROMOTION = ((1, 6, 0, 6), (2, 6, 0, 6), (3, 6, 0, 6))
+PUBLISHED_CAPPED_UPPER = {8: 0, 9: 0}
+PUBLISHED_WITNESS_UPPER = {8: 38, 9: 6}
 
 # The transfer finding, as numbers. Re-derived below, then checked against the
 # document — this is the divergence the session was told to publish, not hide.
@@ -520,6 +562,120 @@ def trial_on_real_fuel_a_no_forgetting_engine_reconstructs_more_than_ours():
             % (len(theirs), len(ours)))
 
 
+def trial_the_published_v2_transfer_tier_is_measured_and_exact():
+    """The second real-data tier, and the finding it re-measures on frozen bytes.
+
+    `corpora/real-sessions/v2` is 66 events against `v1`'s 25, cut after all nine
+    layers were claimed. The README publishes both tiers side by side and the
+    honest headline is a **non-result**: five more claimed layers did not make
+    this store gradable above Layer 4, and the three `n/a` rows are `n/a` for the
+    same three *different* reasons they were at 25 events.
+
+    Two published facts are asserted rather than described, because both are
+    unflattering and both would be easy to lose:
+
+      * the **Layer-3 identity** — at the ratified Layer-4 cap the consolidation
+        engine answers exactly the events the frozen Layer-3 engine retains, which
+        is what "Layer 4 degenerates to Layer 3 on this fuel" *means*;
+      * the **inversion** — a reference engine that cannot forget at all
+        reconstructs more real events than ours, at every scale measured.
+
+    Unlike the 50-event re-run this replaces, none of it can move with the next
+    session's `remember`: `v2` is frozen and bound by its checksum.
+    """
+    import _l3score
+    from corpora import real_sessions
+
+    engine, _reason = scorecard.load_engine(scorecard.OURS)
+    tr = scorecard.transfer(engine, version="v2")
+    rows = tr["rows"]
+
+    require_equal(tr["n"], 66, "the frozen v2 no longer carries 66 events")
+    require_equal(tr["sha256"], real_sessions.manifest("v2")["sha256"],
+                  "the transfer tier measured bytes the manifest does not bind")
+
+    require_equal((rows[1]["GATE_F"], rows[1]["GATE_C"], rows[1]["GATE_B"],
+                   rows[1]["refused"]), (1000, 1000, 1000, 0),
+                  "Layer 1 must be exact on real fuel too — retention does not "
+                  "care where an event came from, and it does not care that "
+                  "there are now two declared kinds")
+    require_equal((rows[2]["GATE_CUE_C"], rows[2]["n_cueable"],
+                   rows[2]["unaddressable"]), (1000, 61, 5),
+                  "the published v2 recall row is stale. FIVE of 66 events are "
+                  "not uniquely cueable — four promises, uncueable by "
+                  "construction, and the [L2] [ASCEND] summary the store lost to "
+                  "growth at 50 events and never recovered")
+    require(rows[3]["gateable"] is False, "the L3 v2 row must not claim a gate")
+    require_equal((rows[3]["with_importance"], rows[3]["with_handle"]), (0, 0),
+                  "the v2 corpus now carries importance or a handle field — the "
+                  "recorded reason for the L3 n/a has changed")
+
+    l4row = rows[4]
+    require_equal((l4row["GATE_FOOTPRINT"], l4row["GATE_RECONSTRUCTION_F"],
+                   l4row["GATE_C"], l4row["GATE_B"]), (233, 264, 1000, 1000),
+                  "the published v2 consolidation row is stale")
+    require_equal((l4row["assertions"], l4row["irreducible"]), (0, 66),
+                  "the facet map now reads assertions in a session summary, or "
+                  "the irreducible tier moved")
+    require_equal((l4row["wrong"], l4row["fabricated"]), (0, 0),
+                  "consolidation returned a wrong or fabricated answer on real "
+                  "fuel — coverage may collapse; correctness may not")
+
+    require(rows[5]["gateable"] is False and rows[6]["gateable"] is False
+            and rows[7]["gateable"] is False,
+            "a v2 row above Layer 4 claims a gate; the published finding is that "
+            "all three are n/a and that the three reasons are different")
+    require_equal((rows[5]["intentions"], rows[5]["pending"], rows[5]["fired"],
+                   rows[5]["next_t"]), (4, 4, 0, 66),
+                  "the published v2 prospection row is stale — four promises arm "
+                  "and none fires, and the engine's own clock is the auditor")
+    require_equal((rows[6]["A"], rows[6]["n_pos"], rows[6]["n_neg"]),
+                  (66, 66, 0),
+                  "the published v2 meta-memory row is stale")
+    require(rows[6]["GATE_AUROC"] is None,
+            "AUROC is defined on v2, so the corpus now has a negative class and "
+            "the published reason for the n/a has changed")
+    require_equal(tuple(rows[6]["confidences"]), (1000,),
+                  "the v2 confidence vocabulary moved; the README publishes it "
+                  "as {1000} against the 50-event reading's {0, 1000} and calls "
+                  "the shrink a WEAKER signal, not a stronger one")
+    require_equal((rows[7]["ledger_items"], rows[7]["ledger_cells"]), (0, 0),
+                  "the published v2 generation row is stale")
+
+    # --- the two published facts that are worse for us
+    payloads = real_sessions.payloads("v2")
+    bundle = _l4tasks.build("real-sessions/v2", payloads)
+    state3 = l3.make_engine(3, bundle["budget_cap"])
+    for payload in payloads:
+        state3, _t = l3.ingest(state3, payload)
+    state4, _budget = _l4score.replay(
+        l4, lambda cap: l4.make_engine(4, cap), bundle)
+    ours = [t for t in range(len(payloads))
+            if l4.query(state4, {"op": "read", "t": t})["status"] == "answer"]
+    require_equal(len(ours), 12,
+                  "the Layer-4 engine answers %d real events at the ratified cap; "
+                  "the README publishes 12" % (len(ours),))
+    require_equal(len(ours), l3.retained(state3),
+                  "the published finding is that Layer 4 has nothing to derive on "
+                  "real fuel and answers exactly what Layer 3 retains; it now "
+                  "answers %d against %d retained"
+                  % (len(ours), l3.retained(state3)))
+
+    ref = external.get("reference")
+    rstate = ref.make_engine(2, bundle["budget_cap"])
+    for payload in payloads:
+        rstate, _t = ref.ingest(rstate, payload)
+    theirs = [t for t in range(len(payloads))
+              if ref.query(rstate, {"op": "read", "t": t})["status"] == "answer"]
+    require_equal(len(theirs), 27,
+                  "the reference engine reconstructs %d of 66; the README "
+                  "publishes 27" % (len(theirs),))
+    require(len(theirs) > len(ours),
+            "the published inversion is gone at v2: a no-forgetting engine used "
+            "to reconstruct more real events than ours at every scale measured "
+            "(11 vs 2 at 25, 22 vs 7 at 50, 27 vs 12 at 66)")
+
+
 # ---- the two binding gate rows, re-measured because they are published ------
 
 def trial_the_published_binding_rows_are_measured_and_exact():
@@ -662,7 +818,200 @@ def trial_the_published_capped_scores_for_the_three_new_tiers_are_measured():
                   "declared class (R8 clause 7), so that no engine can empty it")
 
 
+def trial_the_published_layer_8_row_is_measured_and_exact_and_the_refusal_is_visible():
+    """The first row on this card whose whole authority is a ruling.
+
+    `§5` states no Layer-8 threshold, so there is no constitutional clause to
+    fall back on if the registry and the document disagree — which makes the
+    two-check argument sharper here than anywhere above: `ascension/l8` asserts
+    the row *clears* `R9` clause 2's cells, and the README publishes it as
+    *exact*.
+
+    **And the refusal is asserted as a presence, not as a silence.** `R9` clause
+    3 refuses Layer 8's calibration cell on a subject-matter ground, and a refused
+    cell is only distinguishable from a forgotten one if the quantity is still
+    computed and still reported. So `ECE` and `AUROC` are required to be
+    *measured* — `ece 0`, `auroc` **undefined** at `n_neg 0` — and required not to
+    gate anything.
+    """
+    import _l8score
+    from adapters import l8
+
+    b = _l8score.battery()
+    r = _l8score.measure(l8, lambda cap: l8.make_engine(8, cap), b,
+                         label="scorecard-l8")
+    figures = r["figures"]
+    got = dict((k, figures[k]) for k in PUBLISHED_L8)
+    require_equal(got, PUBLISHED_L8, "the published Layer-8 row is stale")
+
+    budget = r["budget"]
+    require_equal(dict((k, budget[k]) for k in PUBLISHED_L8_BUDGET),
+                  PUBLISHED_L8_BUDGET,
+                  "the published Layer-8 budget row is stale — R9 clause 2 binds "
+                  "B at the declared substrate configuration budget_cap = "
+                  "raw_cells // 3, so an occupancy that moved is a different "
+                  "artifact or a different cap")
+    require(figures["auroc"] is None,
+            "AUROC is defined at Layer 8, which means n_neg > 0 — R9 clause 3 "
+            "refuses the cell precisely because a non-empty negative class here "
+            "is a property of a bad engine and never of the artifact")
+    require_equal(figures["n_neg"], 0,
+                  "the Layer-8 negative class is non-empty (%d)"
+                  % (figures["n_neg"],))
+    require(figures["F_all"] > figures["F_core"],
+            "F_all no longer exceeds F_core, so the ungated companion figure is "
+            "no longer telling a reader anything the gated one does not")
+
+
+def trial_the_published_layer_9_row_is_measured_and_exact_including_the_ladder():
+    """The last row, and `promotion = 0` is again a ladder rather than a number.
+
+    Five ratified cells, none refused. Four of them are attained **for free** by
+    any policy that emits a functioning Layer-1 engine — `R10` clause 2 records
+    that in the entry's own text — so `groundedness` carries the whole
+    discriminating burden and is scored two-sided, 48 derived **and** 48
+    exhibited. Both halves are asserted separately here, because a row that
+    reported only their conjunction could not say which side failed.
+
+    `promotion` is read at every rung with `still_generated` beside it, for
+    `_l7score.promotion_ladder`'s own reason: a `0` from an engine that stopped
+    emitting is a silence and not a guard.
+    """
+    import _l9score
+    from adapters import l9
+
+    b = _l9score.battery()
+    r = _l9score.measure(l9, lambda cap: l9.make_engine(9, cap), b,
+                         label="scorecard-l9")
+    figures = r["figures"]
+    got = dict((k, figures[k]) for k in PUBLISHED_L9)
+    require_equal(got, PUBLISHED_L9, "the published Layer-9 row is stale")
+
+    budget = r["budget"]
+    require_equal((budget["B"], budget["refused"], budget["breaches"]),
+                  (1000, 0, 0),
+                  "the Layer-9 budget row moved; R10 clause 2 certifies B after "
+                  "EVERY write at each fuel's declared cap")
+
+    _live, rungs = _l9score.promotion_ladder(l9, r["states"], b)
+    ladder = tuple((rung["depth"], rung["written"], rung["promotion"],
+                    rung["still_generated"]) for rung in rungs)
+    require_equal(ladder, PUBLISHED_L9_PROMOTION,
+                  "the published Layer-9 promotion ladder is stale. Each rung is "
+                  "(depth, written, promotion, still_generated) and the last "
+                  "field is why the zero is a guard: an engine that stopped "
+                  "emitting would promote nothing and have earned nothing")
+
+
+def trial_the_published_capped_scores_for_the_upper_two_tiers_are_measured():
+    """Two ceilings, two witnesses, and the witness is the interesting number.
+
+    A capped score of 0 says nothing on its own — an engine that answers nothing
+    scores 0 on everything. What makes these ceilings load-bearing is the
+    **witness beside them**: at Layer 8 a reader over the capped engine's *own
+    snapshot* reaches 38 of the same 74 questions, and at Layer 9 the artifact's
+    own derivation reaches all 6 emissions. The information is present in both
+    cases and the capability is 0 in both cases, which is the separation the two
+    newest kinds of impossibility rest on.
+    """
+    import _l8score
+    import _l9score
+    from adapters import l8, l9
+
+    b8 = _l8score.battery()
+    capped8 = _l8score.measure(l8, lambda cap: l8.make_engine(7, cap), b8,
+                               label="scorecard-l8-capped")["figures"]
+    require_equal(capped8["capability"], PUBLISHED_CAPPED_UPPER[8],
+                  "the published Layer-8 capped score is stale")
+    require_equal(capped8["total"], 74,
+                  "the Layer-8 conjunction's denominator is the artifact's whole "
+                  "declared class, so that no engine can empty it")
+
+    b9 = _l9score.battery()
+    capped9 = _l9score.measure(l9, lambda cap: l9.make_engine(8, cap), b9,
+                               label="scorecard-l9-capped")["figures"]
+    require_equal(capped9["capability"], PUBLISHED_CAPPED_UPPER[9],
+                  "the published Layer-9 capped score is stale")
+    require_equal(capped9["capability_of"], PUBLISHED_WITNESS_UPPER[9],
+                  "the Layer-9 conjunction is over the six declared fuels")
+
+    live8 = _l8score.measure(l8, lambda cap: l8.make_engine(8, cap), b8,
+                             label="scorecard-l8")["figures"]
+    live9 = _l9score.measure(l9, lambda cap: l9.make_engine(9, cap), b9,
+                             label="scorecard-l9")["figures"]
+    require_equal((live8["capability"], live9["capability"]),
+                  (PUBLISHED_WITNESS_UPPER[8], PUBLISHED_WITNESS_UPPER[9]),
+                  "a published witness moved; a ceiling published without the "
+                  "measurement it is a ceiling ON is a ceiling nobody has shown "
+                  "is respected")
+
+
+def trial_the_upper_two_gate_rows_come_from_the_authority_registry():
+    """`R9` and `R10`'s cells, read out of the registry the document publishes.
+
+    Every other gate on the public table can be traced to a `BOUNDARY.md §5`
+    clause. These eleven cannot — `§5` states no Layer-8 or Layer-9 threshold at
+    all — so the registry is the *only* authority behind them, and the check that
+    the published values are the registered ones is doing more work here than it
+    does for any row above.
+
+    `scorecard.gate_table()` does not carry them: it keys the registry by trial
+    path (`ascension/lN/…`) and these constants live in the shared task modules
+    `_l8tasks.py` and `_l9tasks.py`. The README says so in its own text rather
+    than leaving a reader to discover that two tiers are missing from the card.
+    """
+    rulings = run._load_module(os.path.join(run.HERE, "laws", "t_rulings.py"))
+    registered = {}
+    for rel, const, value, authorities, _note in rulings.AUTHORIZED_GATES:
+        registered.setdefault(rel, {})[const] = (value, authorities)
+
+    for rel, published, entry in ((L8_REGISTRY_FILE, PUBLISHED_L8_GATES, "R9"),
+                                  (L9_REGISTRY_FILE, PUBLISHED_L9_GATES, "R10")):
+        require(rel in registered,
+                "trials/laws/t_rulings.py registers no gate under %r — the "
+                "published %s row would then have no recorded authority at all, "
+                "and §5 has no clause to fall back on" % (rel, entry))
+        rows = registered[rel]
+        require_equal(sorted(rows), sorted(published),
+                      "the registered cells under %s and the published ones have "
+                      "come apart" % (rel,))
+        for const, value in sorted(published.items()):
+            got, authorities = rows[const]
+            require_equal(got, value,
+                          "%s/%s: the published value differs from the "
+                          "authorized one" % (rel, const))
+            flat = " ".join(str(a) for a in authorities)
+            require(entry in flat,
+                    "%s/%s is registered without citing %s, the entry that "
+                    "ratified it" % (rel, const, entry))
+
+    # ELEVEN ratified CELLS, TWELVE registry CONSTANTS, and the difference is
+    # stated rather than smoothed: `R9` ratified six of Layer 8's seven cells and
+    # `R10` all five of Layer 9's, but Layer 9's promotion cell is
+    # `promotion = 0` **with `lineage = 1000` beside it**, and the registry gives
+    # each of the two its own constant. A trial that asserted "eleven" against
+    # this registry would be asserting a miscount.
+    require_equal(len(PUBLISHED_L8_GATES) + len(PUBLISHED_L9_GATES), 12,
+                  "the upper tiers publish a different number of constants than "
+                  "the twelve registry rows R9 and R10 authorize between them")
+    require(9 not in scorecard.gate_table(),
+            "scorecard.gate_table() now carries a Layer-9 tier; the README "
+            "states that the card prints seven tiers and that these two rows are "
+            "checked here instead, and that sentence would be stale")
+
+
 # ---- the public document ----------------------------------------------------
+
+def _flat_md(text):
+    """Whitespace-normalized with blockquote markers stripped.
+
+    `t_catalog.py`'s normalization, for the same reason: a sentence wrapped
+    across two lines of a `>` block is still that sentence, and a check that did
+    not strip the marker would be asserting where markdown chose to wrap. Used
+    for the assertions below whose subject lives in a dated note.
+    """
+    return " ".join(re.sub(r"(?m)^\s*>+\s?", "", text).replace("**", "").split())
+
 
 def _tables(text):
     """Every markdown table in the document, as lists of stripped cell lists."""
@@ -707,7 +1056,8 @@ def trial_the_public_readme_scorecard_matches_the_measured_engine():
         text = fh.read()
     tables = _tables(text)
 
-    names = {1: "L1", 2: "L2", 3: "L3", 4: "L4", 5: "L5", 6: "L6", 7: "L7"}
+    names = {1: "L1", 2: "L2", 3: "L3", 4: "L4", 5: "L5", 6: "L6", 7: "L7",
+             8: "L8", 9: "L9"}
     for layer, expected in PUBLISHED_SYNTHETIC.items():
         rows = [row for row in _row_starting(tables, names[layer])
                 if len(row) >= 4 and "PASS" in " ".join(row)]
@@ -748,23 +1098,35 @@ def trial_the_public_readme_scorecard_matches_the_measured_engine():
             "the one lore link is not at the bottom of the document")
 
 
-def trial_the_public_readme_is_current_at_seven_of_nine():
+def trial_the_public_readme_is_current_at_nine_of_nine():
     """The counts a stale document gets wrong first, and the ledger behind them.
 
-    A scorecard that quietly says "four layers" while seven are claimed is the
+    A scorecard that quietly says "four layers" while nine are claimed is the
     documentation form of `autopsy/GAPMAP.md §2`'s thesis, and it is the exact
-    shape this document carried for three moves under dated notes — annotated
-    debt, visible and bounded, and this is the move that owned the rewrite.
+    shape this document carried for **seven** moves across two chains of dated
+    notes — annotated debt, visible and bounded, and each chain said in its own
+    text that a `PACKAGE` move owned the rewrite.
+
+    > **Dated note, 2026-08-11 (`[L9] [PACKAGE]`).** As written at
+    > `[L7] [PACKAGE]` this trial required *"Seven of the nine are built and
+    > certified"* and *"Seven layers claimed"* — which was true then, was kept
+    > true by this trial for four moves, and is now false. The ladder is complete
+    > and this is the move that owned the second rewrite. What replaces those two
+    > assertions is not a looser check but the **same** check at the terminal
+    > count, plus one it could not have made before: that the superseded
+    > paragraphs are still **in the document**, because a count corrected by
+    > deletion is the failure this file exists to catch wearing a correction's
+    > clothes.
     """
     with open(README_PUBLIC, "r", encoding="utf-8") as fh:
         text = fh.read()
     flat = " ".join(text.split())
 
-    require("Seven of the nine are built and certified" in flat,
+    require("All nine are built and certified" in flat,
             "README-public.md no longer states the claimed-layer count")
-    require("Seven layers claimed" in flat,
+    require("Nine layers claimed" in flat,
             "the scorecard section no longer states how many layers it covers")
-    require("`R1` through `R8`" in flat or "R1 through R8" in flat,
+    require("`R1` through `R10`" in flat or "R1 through R10" in flat,
             "the README no longer states how many rulings bind the gates")
     require("Five candidate substrates were killed" in flat,
             "the README no longer states the substrate-kill count")
@@ -776,9 +1138,76 @@ def trial_the_public_readme_is_current_at_seven_of_nine():
             "the README no longer records the dogfood promise ledger, which is "
             "the only on-the-record demonstration of Layer 5 that is not a "
             "synthetic corpus")
-    for fragment in ("no thresholds at all", "BOUNDARY-HIGH.md"):
-        require(fragment in flat,
-                "the README no longer records that Layers 8-9 have %r" % (fragment,))
+    require("BOUNDARY-HIGH.md" in flat,
+            "the README no longer names the document that carries Layers 8-9's "
+            "structure and declares no number")
+    require("declares no number" in flat,
+            "the README no longer records BOUNDARY-HIGH.md's own holding — that "
+            "it defers every Layer-8 and Layer-9 cell rather than stating one — "
+            "without which a reader cannot tell a specified threshold from a "
+            "ratified one")
+
+    # The superseded readings must still be IN the document, not diffed away.
+    for stale in ("Seven of the nine are built and certified",
+                  "Two layers are unbuilt and have NO thresholds at all",
+                  "Four layers are unbuilt"):
+        require(stale in flat,
+                "README-public.md no longer carries the superseded reading %r. "
+                "R6 clause 3: a reading that supersedes another should have to "
+                "show the one it replaced, and this document's appendix is where "
+                "both chains of them stand" % (stale,))
+
+
+def trial_the_public_readme_states_the_permanently_open_residual():
+    """`R10` clause 7's obligation, discharged in the public text.
+
+    Layer 9 produced no artifact on which a composed answer can be wrong —
+    `n_neg 0` throughout `corpora/l9birth`, no forced region in its emission
+    class — and `§5`'s ladder has nine rows, so there will be no such artifact.
+    The clause requires a final `PACKAGE` to **say** the residual is therefore
+    permanently open. A reader who takes `ECE = 0` at Layers 6, 7 and 8 as
+    evidence the residual is closed is making exactly the inference this sentence
+    exists to block, so it is checked here rather than trusted to prose.
+    """
+    with open(README_PUBLIC, "r", encoding="utf-8") as fh:
+        flat = _flat_md(fh.read())
+    require("open PERMANENTLY" in flat or "open permanently" in flat,
+            "README-public.md does not discharge R10 clause 7's obligation to "
+            "state that README-l7 §4's ECE fall-through residual stays open "
+            "permanently")
+    require("not evidence the residual is closed" in flat.replace("**", ""),
+            "the README states the residual without stating the inference it "
+            "forbids; ECE = 0 is the number a reader will otherwise take for a "
+            "closure")
+
+
+def trial_the_public_readme_names_its_own_biggest_risk():
+    """The section a document least wants and most needs.
+
+    The final `PULSE` named one risk to the whole record and it is not a defect
+    in anything built: the upper layers are graded on artifacts this project
+    wrote, and the single independent check on that is a corpus of this project's
+    own sessions. `v2` answered half of it — the corpus is no longer five claimed
+    layers stale — and did **not** answer the other half, because 66 events still
+    cannot grade Layers 5 and above.
+
+    Both halves are required here. A document that published the freeze and
+    dropped the risk would be using an answer to retire a question it does not
+    close.
+    """
+    with open(README_PUBLIC, "r", encoding="utf-8") as fh:
+        flat = _flat_md(fh.read())
+    require("THE SINGLE BIGGEST RISK TO THIS RECORD" in flat,
+            "README-public.md no longer names its own biggest risk in a section "
+            "of its own — the final PULSE named it precisely so it would be "
+            "stated where a hostile reader looks and not where it is comfortable")
+    require("the one independent check on that" in flat,
+            "the risk is no longer stated as the transfer corpus being the sole "
+            "mitigation for 'the corpora are ours'")
+    require("is NOT retired" in flat or "is not retired" in flat,
+            "the README publishes the v2 freeze without recording that the risk "
+            "it half-answers is still live; an answer used to retire a question "
+            "it does not close is worse than no answer")
 
 
 def trial_the_public_readme_carries_the_novelty_horizon_and_its_citation_rule():
@@ -815,7 +1244,7 @@ def trial_the_public_readme_carries_the_novelty_horizon_and_its_citation_rule():
             "public document quotes")
 
 
-def trial_the_public_readme_publishes_the_stopped_v2_freeze():
+def trial_the_public_readme_publishes_the_stopped_v2_freeze_and_the_one_that_ran():
     """A `PACKAGE` deliverable that did not land is a deliverable readers must see.
 
     The `v2` freeze was attempted and stopped by a scrub finding. Publishing the
@@ -823,12 +1252,24 @@ def trial_the_public_readme_publishes_the_stopped_v2_freeze():
     than a defect — is the same discipline that publishes the transfer
     divergence: what this project will not do is publish only the parts that
     landed.
+
+    > **Dated note, 2026-08-11 (`[L9] [PACKAGE]`) — and the freeze has now RUN, so
+    > this trial asserts BOTH.** `R11` unblocked it and the final `PACKAGE` cut
+    > it. The temptation at this point is to replace the stop with the success,
+    > and that is exactly the edit this file exists to prevent: a document that
+    > published only the freeze that worked would be four days of refusal
+    > disappearing from a public record because it stopped being awkward. So the
+    > stop's own section stays required, verbatim, and what is added is the
+    > requirement that the document also says it ran, names what unblocked it, and
+    > **keeps the scrub-instrument refusal visible** — because *narrow `long_hex`
+    > so it does not match* was available on both days and was refused on both.
     """
     from corpora import real_sessions
     with open(README_PUBLIC, "r", encoding="utf-8") as fh:
         text = fh.read()
-    flat = " ".join(text.split())
+    flat = _flat_md(text)
 
+    # --- the stop, unchanged
     require("the freeze was ATTEMPTED and STOPPED" in flat
             or "ATTEMPTED and STOPPED" in flat,
             "README-public.md does not record that the v2 freeze stopped")
@@ -836,17 +1277,38 @@ def trial_the_public_readme_publishes_the_stopped_v2_freeze():
             "the README does not point at the decision record")
     require("A finding stops a freeze and a human decides" in flat.replace("**", ""),
             "the README no longer states the rule the freeze stopped under")
-    require_equal(real_sessions.VERSIONS, ("v1",),
-                  "the README says no v2 exists and corpora/real_sessions.py "
-                  "says otherwise")
-    require("`v1`'s numbers above are the only transfer numbers any trial "
-            "re-measures" in flat.replace("**", ""),
-            "the README no longer distinguishes the frozen transfer tier from "
-            "the out-of-suite re-run beside it — that distinction is what makes "
-            "publishing an unfrozen measurement honest rather than sloppy")
     for fragment in ("out of suite", "50 events"):
         require(fragment.lower() in flat.lower(),
                 "the README no longer labels the re-run %r" % (fragment,))
+
+    # --- and the freeze that ran
+    require_equal(real_sessions.VERSIONS, ("v1", "v2"),
+                  "the README publishes a frozen v2 and corpora/real_sessions.py "
+                  "declares %r" % (real_sessions.VERSIONS,))
+    require("AND THEN IT RAN" in flat,
+            "README-public.md records the stop and not the freeze that followed "
+            "it; a public document that stopped at the refusal would be as stale "
+            "as one that never published it")
+    require("R11" in flat,
+            "the README does not name the entry that unblocked the freeze, so a "
+            "reader cannot tell an authorized cut from a session's decision")
+    require("`SCRUB_PATTERNS` was not touched" in flat
+            or "SCRUB_PATTERNS was not touched" in flat.replace("`", ""),
+            "the README publishes the freeze without recording that the "
+            "instrument which stopped it was NOT relaxed — which is the only "
+            "reason the second run's clean scrub means anything")
+    require("935 397" in flat,
+            "the README does not state the size the second scrub ran over")
+    require_equal(real_sessions.manifest("v2")["events"], 66,
+                  "the frozen v2 no longer carries the 66 events the README "
+                  "publishes")
+
+    # The superseded sentence stays IN the document, per R6 clause 3.
+    require("`v1`'s numbers above are the only transfer numbers any trial "
+            "re-measures" in flat.replace("**", ""),
+            "the README no longer carries the sentence the frozen v2 superseded; "
+            "it was exactly true for four days and its correction belongs beside "
+            "it rather than in a diff")
 
 
 def trial_the_public_readme_points_at_the_catalog_and_the_adapter_contract():
