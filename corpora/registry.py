@@ -351,6 +351,24 @@ Note added 2026-08-07 ([L7] [PACKAGE]) — why REAL is STILL one entry.
   The whole record, with the numbers v2 would have had and the second cost a
   freeze would carry, is corpora/real-sessions/V2-FREEZE-STOPPED.md;
   trials/ops/packaging/t_real_sessions_v2.py keeps it true on every run.
+
+Note added 2026-08-11 ([L9] [PACKAGE]) — REAL IS TWO ENTRIES, and the note above
+  is where the refusal stops. Nothing above is corrected and no byte of v1 moves;
+  the sentence that changes is only the count. BOUNDARY-RULINGS.md R11 disposed
+  of the scrub finding by POLICY (clause 1), pinned the Layer-7 seam a freeze
+  would otherwise have moved (clause 2), ratified the stop itself as correct
+  conduct (clause 4), and UNBLOCKED the freeze without executing it (clause 6),
+  naming the cut the final PACKAGE's sixth deliverable. This is that cut.
+  corpora/real-sessions/v2 is 66 events, 935 397 bytes, sha256 5e817e2b, cut
+  from the store as this session found it — the same procedure, re-run, with the
+  scrub as a GATE: 0 findings in 935 397 bytes, SCRUB_PATTERNS untouched. Had it
+  found anything the freeze would have stopped again under clause 4.
+  REAL is derived from real_sessions.real_entries(), so it grew by declaring
+  VERSIONS and by nothing else, and laws/t_corpora_bytematch.py's checksum branch
+  now binds two files where it bound one. v1 is NOT retired: it keeps its bytes,
+  its checksum, its registry entry and every published number measured on it, and
+  trials/_l7tasks.py reads it BY NAME per R11 clause 2 so the frozen Layer-7
+  survey still sees 25 events and still totals 85 954.
 """
 
 from corpora import real_sessions

@@ -1,5 +1,25 @@
 # CLOSE-OUT.md — the final `PULSE`'s survey, and the checklist the last moves inherit
 
+> **Dated note, 2026-08-11 (`[L9] [PACKAGE]`) — DISCHARGED. Every box in §3 is
+> ticked and not one of them is ticked here.** The checklist below stands exactly
+> as the final `PULSE` wrote it, unticked, because it is a record of what was
+> *owed* and a document that edited itself into a record of what was *done* would
+> be worth nothing to a reader auditing the difference.
+>
+> **Where each item landed** is published in `packaging/CATALOG.md §4.6`, which
+> carries §2's routing table with a third column and, unlike this file, has a
+> trial behind it. The short version: `R11` (2026-08-10) took the two items §2
+> routed to a ruling; `[L9] [PACKAGE]` (2026-08-11) took the other three and every
+> obligation in §3, including the one §3 could only make conditional — the `v2`
+> freeze, cut under `R11` clause 6 at **66 events, 935 397 bytes**, with the scrub
+> re-run as a gate.
+>
+> **§4's recommendation was taken and its dependency was real.** The order held —
+> `R11` then `PACKAGE`, not inverted — and `R11` drafted and appended in one
+> session on the `R1`–`R3` precedent this survey recommended, with the human's
+> review at its own PR. Neither of the two ways out was cheaper than the other by
+> accident: the second would have cost an extra session, and there was none left.
+
 `[L9] [PULSE]`, 2026-08-10. **This document binds nothing.** It declares no gate
 constant, publishes no scorecard row, freezes no corpus, moves no threshold,
 edits nothing frozen, and rules on nothing at all. It is a survey **reported as

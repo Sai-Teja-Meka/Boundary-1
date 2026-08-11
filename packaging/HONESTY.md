@@ -58,6 +58,15 @@ would be a number this repository did not measure.
 by one project about itself. It is evidence about *transfer*; it is far too small
 and far too partial to gate anything, and no ratified threshold binds on it.
 
+> **Note added 2026-08-11 (`[L9] [PACKAGE]`).** There are now **two**:
+> `corpora/real-sessions/v2` is 66 events, frozen under `R11` clause 6 after the
+> freeze had been blocked since 2026-08-07. The paragraph above stands as written
+> and every word of its *judgement* survives the change — 66 events written by
+> one project about itself is still far too small and far too partial to gate
+> anything, and no ratified threshold binds on it either. What moved is a count.
+> What did **not** move is the reason the count matters: see §4's *"the corpora
+> are ours"*, which is where this document says how little the increase bought.
+
 **Not published.** Repository visibility, write-ups and the grading of external
 systems are human decisions, taken one deliberate step at a time. This session
 prepared the artifact; it did not ship it.
@@ -154,6 +163,32 @@ in a commit message — but it is exactly the shape of a benchmark tuned to its
 engine, and a reader is entitled to weigh it as such. The single mitigation is
 the transfer tier, and the transfer tier is 25 events.
 
+> **Note added 2026-08-11 (`[L9] [PACKAGE]`) — the transfer tier is 66 events,
+> and that is a smaller improvement than it sounds.** The paragraph above stands
+> as written; the last clause is the only one that moves, and it moves from 25 to
+> 66. `corpora/real-sessions/v2` is frozen and checksum-bound, cut after all nine
+> layers were claimed, and the transfer table in `README-public.md` now measures
+> both versions side by side.
+>
+> **What it bought, stated against what a reader would hope it bought.** It
+> retires *"the mitigation is five claimed layers stale"*, which was true for four
+> moves and was the sharper half of the complaint. It does **not** retire the
+> complaint. Layers 5, 6 and 7 are still `n/a` on this corpus, for the same three
+> different reasons; Layers 8 and 9 are not measured on it at all; and the corpus
+> is still written by the project that wrote the engine, about that project. Two
+> and a half times as many events did not move a single tier from `n/a` to a
+> score, and `packaging/CATALOG.md §2.4` is the entry that explains why — a
+> declared reading that narrows removes a layer's discriminating case, and this
+> project's own reading narrows at three consecutive layers.
+>
+> **And the count of synthetic corpora above is stale in the other direction.**
+> There are now **twelve** generated corpora, not seven, and the post-§8.6 stock
+> frozen **by ruling** — `l3streamb` (`R1`), `l4stream` (`R4`), `l5stream` (`R6`),
+> `l6battery`/`l6batteryb` (`R7`), `l7compose` (`R8`), `l8describe` (`R9`),
+> `l9birth` (`R10`) — is now the clear majority of them. That cuts *against* this
+> project on exactly the axis the paragraph names, which is why it is recorded
+> here rather than in the paragraph that would have made it look smaller.
+
 **Layer 4 does not transfer to our own real data.** On
 `corpora/real-sessions/v1` the facet map reads 0 assertions and every payload is
 un-rowable, so consolidation builds nothing and degenerates exactly to Layer-3
@@ -162,6 +197,43 @@ all, reconstructs **11 of 25** real events against our **2**. That is not a bug 
 fidelity counts events, fill-then-refuse maximizes count, our importance law
 spends the budget on the two most recent — but it is a real result and it is in
 the public scorecard, not in a footnote.
+
+> **Note added 2026-08-11 (`[L9] [PACKAGE]`) — measured a third time, and it held
+> both ways.** On the frozen 66-event `corpora/real-sessions/v2` the facet map
+> still reads **0** assertions, every payload is still un-rowable, consolidation
+> still degenerates **exactly** to Layer-3 forgetting — 12 answered against 12
+> retained at the same cap — and the reference engine that cannot forget still
+> reconstructs more: **27 of 66 against our 12**. The inversion has now been
+> measured at three scales, **11 vs 2, 22 vs 7, 27 vs 12**, and it has never once
+> gone our way. The paragraph above stands; what this note adds is that it is not
+> an artefact of 25 events.
+
+**We published a prediction about our own instrument and it was wrong.** This
+section is where a project says what its own instruments cannot grade; this is
+the one entry that also says what it **predicted, tested and got wrong**, which
+is a different and less comfortable thing.
+
+The prediction: this project's own declared dogfood reading had removed the
+discriminating case of three consecutive layers — no key of it is set-once (L6),
+its vocabulary and the composition rule's are disjoint (L7), it emits no weight
+field so the forcing region is unreachable (L8) — and the session that noticed
+the pattern **staked it in advance on a named future layer**, writing that *"at
+Layer 9 the same shape reads `the reading cannot emit`."* Layer 9 was then built,
+and the store was asked in that layer's own terms.
+
+**It emitted.** On six cumulative prefixes every fuel emits, the six derived
+specifications are pairwise distinct, and a fuel-independent emitter is bounded
+at 583‰ against a gate of 1000. The prediction is **REFUTED**, by a trial written
+so that it could have gone the other way, on the same store. Half of it survives
+and is priced rather than conceded — two of eight declared fields are degenerate
+on this store, worth 12 of 48 cells to a constant emitter for free — so the
+pattern is *present in the arithmetic and absent from the verdict*.
+
+`packaging/CATALOG.md §2.4` carries it as a catalog entry with the measured
+boundary condition that separates the three hits from the miss. It is here as
+well, and here it is the shorter point: **a pattern this project proposed about
+itself was killed by this project's own measurement, and the miss is published
+with the same emphasis the three confirmations got.**
 
 **The facet map is a declared reading, not a learner.** Layer 4 derives from a
 frozen table of five grammar kinds. An event outside it is irreducible however
@@ -208,6 +280,27 @@ engine had at Layer 3 and does not have at Layer 4 for anything it demoted.
 > quoting it beside them without the theorem is the citation error this document
 > exists to forbid. A later `PACKAGE` move owns the scorecard row; what is owed
 > now is the caveat, not the table.
+
+> **Note added 2026-08-11 (`[L9] [PACKAGE]`, the final PACKAGE) — the count below
+> reaches ZERO, and this chain of notes ends.** The paragraph below and the four
+> notes around it stand exactly as written (`R6` clause 3). **All nine layers are
+> claimed**, all eleven of the upper threshold cells are ratified — `R9`'s six of
+> seven with the calibration cell **refused**, `R10`'s five with **none** refused
+> — and `BOUNDARY-HIGH.md` still declares no number of its own. So *"any claim
+> about what this benchmark proves is a claim about four layers"* becomes a claim
+> about nine.
+>
+> **What that does not license.** Nine claimed layers is nine gates cleared on
+> corpora this project wrote, which is the same limitation the section above
+> states and does not weaken by being multiplied. Two of the nine now ship
+> engines this document has had to warn about — one **wrong on purpose** at Layer
+> 6, one that **returns items no event ever carried** at Layer 7 — and the two
+> newest add a third and a fourth thing to disclose rather than to boast about:
+> Layer 8's calibration cell was **refused outright** rather than cleared, and
+> Layer 9's *"from the self-model alone"* is a source restriction that is
+> **checkable and not falsifiable by replay** (`R10` clause 6(b)). Both are in
+> the public scorecard's own tier text, and a reader quoting "nine of nine"
+> without them is quoting a count and not a result.
 
 **Five layers are unbuilt.** Prospection, meta-memory, generation,
 self-description and birth are specified and unclaimed, and two of them have no
@@ -270,6 +363,36 @@ number exists.
   another live system**. Seven layers of a nine-layer specification are built and
   certified against corpora this project wrote; the last two have **no thresholds
   at all**. That is the whole of it.
+
+> **Note added 2026-08-11 (`[L9] [PACKAGE]`) — the last bullet's two counts move
+> and its first sentence does not.** *"Seven layers of a nine-layer
+> specification"* is now **nine of nine**, and *"the last two have no thresholds
+> at all"* is now eleven ratified cells in `R9` and `R10`. **Nothing here has
+> still been peer-reviewed, replicated externally, or run against another live
+> system**, and that sentence is the load-bearing one: it was true at four
+> claimed layers and it is true at nine. Completing a ladder is not external
+> validation of it, and the two facts have to be quoted together or not at all.
+>
+> **Two citation rules are added by the last two layers**, in the shape the
+> Layer-6 and Layer-7 ones took:
+>
+> * Do not quote Layer 8 as *calibrated*. `R9` clause 3 **REFUSED** the
+>   calibration cell of that gate outright, on a subject-matter ground: at Layer 8
+>   a non-empty negative class is a property of a bad engine and never of the
+>   artifact. `ECE 0` and `AUROC n/a` are computed and published **ungated**
+>   beside the row, and a reader who reads them as a cleared cell is reading a
+>   refusal as a pass.
+> * Do not quote Layer 9's *"from the self-model alone"* as a measured property.
+>   `R10` clause 6(b) rules it a property of the emitter's **committed source**,
+>   and rules in the same sentence that a source restriction is **checkable and
+>   NOT falsifiable by replay**. Every other clause in this ladder can be broken
+>   by a run; that one cannot. What a run *can* break is the *exhibited* half of
+>   emission groundedness, and the disloyal successor at 625 is that run.
+>
+> And one that is retired rather than added: `corpora/real-sessions` is two
+> versions now, so *"say which corpus"* has become *"say which corpus and which
+> version"*. `v1`'s 25 events and `v2`'s 66 are both published, both frozen, both
+> re-measured every run, and they disagree about nothing except size.
 
 > **Note added 2026-08-07 (`[L7] [PACKAGE]`).** The three notes below and the
 > paragraph they qualify stand as written (`R6` clause 3); what changes here is

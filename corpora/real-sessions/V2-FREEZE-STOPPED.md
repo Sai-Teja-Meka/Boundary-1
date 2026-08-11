@@ -32,6 +32,45 @@
 > historical record and the applied remedies, and asserts that `R11` carries
 > §2's and §3's findings **verbatim**.
 
+> **Dated note, 2026-08-11 — `[L9] [PACKAGE]`. THE FREEZE HAS RUN. Appended
+> ABOVE the body and never inside it; every sentence below stands exactly as
+> written on 2026-08-07, and the note above it stands exactly as written on
+> 2026-08-10.**
+>
+> **This document's title is now history rather than status.** `corpora/real-sessions/v2`
+> exists: **66 events, 935 397 bytes, `sha256 5e817e2b`**, cut from the store as
+> this session found it, `VERSIONS == ("v1", "v2")`, `REAL` carrying two entries.
+> The four sentences the `R11` note listed as *"still true below"* are where this
+> document stops holding, and they are the only ones that move — *no `v2/`
+> directory exists*, *`VERSIONS` still reads `("v1",)`*, *`REAL` still holds one
+> entry*, and `R11` clause 6's *"the cut is the final `PACKAGE`'s"*. **`v1`'s
+> bytes, manifest and checksum are still untouched**, which was never in doubt and
+> is now checked against a second version rather than against none.
+>
+> **The scrub was re-run as the GATE clause 6(1) makes it, and it found nothing**
+> — 0 findings in 935 397 bytes, seven families, `SCRUB_PATTERNS` unchanged. Had
+> it found anything the freeze would have **stopped again**, under clause 4, and
+> this note would say what it found instead. That is the whole reason clause 1 is
+> a policy: a disposition would have cleared one string and left the next session
+> to rediscover the blocker.
+>
+> **§3's seam is now measured against a `v2` that exists.** Clause 2's pin was
+> ruled while `LATEST` and `"v1"` still returned the same list, so nothing could
+> yet distinguish a pinned fixture from a lucky one. With `v2` frozen they differ:
+> the late-bound reading would now survey 66 events where the pinned one surveys
+> 25, and `_l7tasks.substrate_survey()` returns **85 954** — the same number, for
+> the same 25 events, exactly as clause 2 said it would. §3's predicted red
+> (*"85 954 − 25 + |v2|"*, which at 66 events would read **85 995**) did not
+> happen, and did not happen **by law**.
+>
+> **What this note does NOT do.** It does not amend §2 or §3, whose text is the
+> evidence `R11` carries verbatim and which `t_real_sessions_v2.py` asserts in
+> both directions on every run. It does not erase the finding: the store was
+> repaired and the record was not, which is the point of keeping this file. And it
+> does not retire the document — `R11` clause 4 makes it *the* worked example of
+> how a freeze stops, and the next freeze this project runs is measured against it
+> and not against this note.
+
 `[L7] [PACKAGE]`, 2026-08-07. **No `v2/` directory exists, and this file is why.**
 `corpora/real_sessions.py::VERSIONS` still reads `("v1",)`; `corpora/registry.py::REAL`
 still carries one entry; `v1`'s bytes, its manifest and its checksum are untouched.

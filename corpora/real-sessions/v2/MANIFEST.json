@@ -1,0 +1,32 @@
+{
+  "bytes": 935397,
+  "corpus": "real-sessions",
+  "events": 66,
+  "file": "real-sessions.v2.n66.jsonl",
+  "grammar": "shell/dogfood/event.py :: session_summary (62) + core/layers/l5_prospection.py :: intend (4)",
+  "raw_cells": 58304,
+  "rule": "BOUNDARY.md §8.8 — real data: exempt from byte-match, bound by this checksum",
+  "scrub": {
+    "families": [
+      "email",
+      "url",
+      "absolute_path",
+      "windows_path",
+      "credential",
+      "long_hex",
+      "ipv4"
+    ],
+    "findings": [],
+    "removed": 0
+  },
+  "sha256": "5e817e2be2fccfe344ab595f208c0f83aa860ccb153dc2c7bd1bc714fab9befa",
+  "source": {
+    "frozen_at_commit": "32949b061c7e966b2f804d5c5cd8065b7d71cbb9",
+    "store": "shell/dogfood/store/store.json",
+    "store_next_t": 66,
+    "store_sha256": "046742ac59453d7056f4560b4a82b4d54c31dfb9f2a6a5e145eaae6543a78011",
+    "store_state_checksum": "a77c863ce049c9b32286d1c593438909740b8a96f72b3c776f629a998077148a"
+  },
+  "unblocked_by": "BOUNDARY-RULINGS.md R11 clause 6",
+  "version": "v2"
+}

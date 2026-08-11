@@ -63,6 +63,42 @@ repaired rather than merely recorded.
 `trials/laws/t_rulings.py::trial_the_r11_remedies_stay_applied_and_r11_declares_no_gate`
 requires the trials below to exist under these names, so a rename cannot quietly
 leave an applied remedy unenforced.
+
+---
+
+**Dated note, 2026-08-11 — `[L9] [PACKAGE]`. THE FREEZE HAS RUN**, and this file
+advances the **one** assertion its own note above reserved for the session that
+cut a `v2`: *"the session that cuts one is the session that advances it."* Every
+other assertion in this file is unchanged, and three of them are now stronger
+because they are measured against a second version rather than against none.
+
+* **`trial_no_v2_was_frozen_and_the_record_says_why` becomes
+  `trial_the_v2_freeze_ran_under_r11_and_the_record_says_why`.** What it asserted
+  — that no `v2` existed and that the record said why — was true for exactly as
+  long as `R11` clause 6 held the cut back. It now asserts the other side of the
+  same fact: `VERSIONS == ("v1", "v2")`, `REAL` carries two entries, the version
+  directories are `v1` and `v2`, **`v1` is untouched**, and the record still says
+  why the freeze was late. The stop is not erased by being lifted.
+* **The scrub trial is unchanged in text and changed in weight.** It asserted
+  that the scrub over the committed store finds nothing; that was `R11` clause
+  1's remedy holding, and it is now also **the gate the freeze passed**. Clause
+  6(1) makes the two the same measurement: had this trial's condition failed on
+  the store as this session found it, there would be no `v2`.
+* **The pinned-survey trial gains the fact it was written for.** Until today
+  `LATEST` *was* `"v1"`, so a pinned fixture and a lucky one were
+  indistinguishable by value and the `ast` shape check was the only thing that
+  could tell them apart. With `v2` frozen, `LATEST` is `"v2"` and the two
+  readings **differ**: the trial now asserts that the survey still reads 25
+  events and still totals 85 954 *while a version it does not name exists*, which
+  is `R11` clause 2's *by law and not by luck* stopping being a promise.
+* **One trial is added**, for the half of fuel-by-construction `v1` never had:
+  `v2` carries a second declared kind, and `t_real_sessions.py`'s loop checks the
+  `session_summary` grammar only. `trial_the_second_declared_kind_is_fuel_by_construction`
+  checks the `intend` half, per version, so no future version can add a kind and
+  be frozen on an unchecked one.
+
+`REFUSED_STOCK` is extended by nothing and `85 954` does not move — clause 6(3)'s
+two prohibitions, and both are asserted below rather than promised here.
 """
 
 import ast
@@ -171,6 +207,16 @@ def _record_text():
 def _rulings_text():
     with open(RULINGS, "r", encoding="utf-8") as fh:
         return fh.read()
+
+
+def _rulings_module():
+    """`laws/t_rulings.py`, loaded the way `run.py` loads it.
+
+    Read rather than imported by path so the registry this file checks is the
+    same object the law trial enforces, and not a copy of its literals.
+    """
+    import run
+    return run._load_module(os.path.join(run.HERE, "laws", "t_rulings.py"))
 
 
 def _flat(text):
@@ -369,25 +415,101 @@ def trial_the_lapsed_line_is_under_the_policy_beside_its_two_siblings():
 
 # ---- 2. nothing was frozen -------------------------------------------------
 
-def trial_no_v2_was_frozen_and_the_record_says_why():
-    """A refusal is only a refusal while it is still visible in the ledger."""
-    require_equal(real_sessions.VERSIONS, ("v1",),
-                  "corpora/real_sessions.py declares a version beyond v1. The "
-                  "v2 freeze was STOPPED by a scrub finding and stopping is a "
-                  "human's decision to lift (V2-FREEZE-STOPPED.md); a session "
-                  "that landed it silently would have relaxed the one "
-                  "instrument that guards a corpus about to travel")
-    require_equal(len(registry.REAL), 1,
-                  "corpora/registry.py::REAL holds %d entries for one frozen "
-                  "version" % (len(registry.REAL),))
+def trial_the_v2_freeze_ran_under_r11_and_the_record_says_why():
+    """The one assertion this file reserved for the session that cut a `v2`.
+
+    Until 2026-08-11 this required `VERSIONS == ("v1",)` and one registry entry,
+    because `R11` clause 6 **unblocked** the freeze and expressly did not execute
+    it. The cut has now happened under that authority, so the assertion turns
+    over: two declared versions, two registry entries, two directories — and
+    **`v1` exactly as it was**, which is the half that was never allowed to move
+    and the half a freeze is most likely to break.
+
+    The record is still required to exist and still required to say why the
+    freeze was late. A stop that vanished the moment it was lifted would leave
+    the ruling's evidence unauditable, which is the same reason
+    `trial_the_historical_finding_is_still_recorded_where_it_happened` keeps the
+    finding at full length in a document while the store no longer carries it.
+    """
+    require_equal(real_sessions.VERSIONS, ("v1", "v2"),
+                  "corpora/real_sessions.py declares %r. R11 clause 6 authorized "
+                  "exactly one cut — a v2 frozen from the store as the final "
+                  "PACKAGE found it — and a version beyond that is a freeze no "
+                  "entry in BOUNDARY-RULINGS.md unblocked"
+                  % (real_sessions.VERSIONS,))
+    require_equal(len(registry.REAL), 2,
+                  "corpora/registry.py::REAL holds %d entries for two frozen "
+                  "versions — REAL is derived from real_entries(), so a "
+                  "disagreement here means a version was declared without being "
+                  "registered and the §8.8 checksum law would skip it"
+                  % (len(registry.REAL),))
     names = sorted(n for n in os.listdir(real_sessions.CORPUS_ROOT)
                    if os.path.isdir(os.path.join(real_sessions.CORPUS_ROOT, n)))
-    require_equal(names, ["v1"],
+    require_equal(names, ["v1", "v2"],
                   "a version directory exists that VERSIONS does not declare: %s"
                   % (names,))
+    require_equal(real_sessions.manifest("v1")["sha256"], FINDING_MATCH,
+                  "v1's manifest checksum moved while a v2 was being frozen. "
+                  "§9.2 makes v1 immutable forever and R11 clause 6 says so "
+                  "again in its own text; refinements re-freeze, they never "
+                  "re-write")
+    require_equal(real_sessions.manifest("v1")["events"], 25,
+                  "v1 no longer carries the 25 events every published v1 "
+                  "transfer number was measured on")
     require(os.path.exists(RECORD),
             "V2-FREEZE-STOPPED.md is missing — a freeze that stopped and left no "
-            "record is indistinguishable from one nobody attempted")
+            "record is indistinguishable from one nobody attempted, and R11 "
+            "clause 4 makes this document the precedent for every freeze this "
+            "project runs")
+    flat = _flat(_record_text())
+    require("THE FREEZE HAS RUN" in flat,
+            "V2-FREEZE-STOPPED.md carries no dated note recording that the cut "
+            "it was blocking has happened, so a reader of the record cannot "
+            "tell a live blocker from a lifted one")
+
+
+def trial_the_second_declared_kind_is_fuel_by_construction():
+    """`v2`'s `intend` payloads, checked by the grammar that produced them.
+
+    `t_real_sessions.py::trial_the_corpus_is_fuel_by_construction_not_by_conversion`
+    checks the `session_summary` grammar and is right to: it is the only kind
+    `v1` carries. `v2` is the first REAL corpus in the project with a **second**
+    declared kind, and an unchecked kind is exactly where a corpus stops being a
+    copy without anybody noticing.
+
+    The check is the grammar's own round trip, not a schema guess: an intention
+    rebuilt from its three declared fields must come back byte-equal, and it must
+    still **arm** — a payload that rebuilt but no longer armed would be a
+    canonical value that is no longer an intention, which is the failure `§5 L5`
+    is about.
+    """
+    from core.layers import l5_prospection as l5
+    from shell.dogfood import event as ev
+
+    seen = 0
+    for version in real_sessions.VERSIONS:
+        for i, p in enumerate(real_sessions.payloads(version)):
+            kind = p.get("kind")
+            require(kind in (ev.KIND, "intend"),
+                    "%s[%d]: undeclared kind %r — every kind a REAL corpus "
+                    "carries must have a grammar that can rebuild it, or the "
+                    "fuel-by-construction claim covers only part of the file"
+                    % (version, i, kind))
+            if kind != "intend":
+                continue
+            seen += 1
+            require_equal(l5.rebuild_intention(p["iid"], p["cond"], p["fire"]), p,
+                          "%s[%d]: the intend payload is NOT the canonical "
+                          "rebuild of its own three declared fields — this "
+                          "corpus is a conversion of the store's promises and "
+                          "not a snapshot of them" % (version, i))
+            require(l5.arms(p) is not None,
+                    "%s[%d]: the payload rebuilds and no longer ARMS. A frozen "
+                    "intention that cannot arm is a canonical value wearing an "
+                    "intention's fields" % (version, i))
+    require_equal(seen, 4,
+                  "the REAL family carries %d intend payloads; v2 was frozen "
+                  "with 4 and v1 carries none" % (seen,))
 
 
 def trial_the_record_states_the_three_refusals_a_session_could_have_taken():
@@ -513,11 +635,28 @@ def trial_the_survey_reads_the_pinned_v1_and_the_delta_is_arithmetic():
                   "the surveyed answerable population moved; R8 clause 1 records "
                   "it and ascension/l7 asserts it")
 
-    would_be = SURVEYED_ANSWERABLE - row["answerable"] + len(_store_payloads())
+    # 2026-08-11 — the pin now holds something back, which it never did before.
+    # Until `v2` was frozen, `LATEST` *was* "v1" and the two readings returned
+    # the same list; the clause could only be checked as a SHAPE. It can now be
+    # checked as a DIFFERENCE, which is the stronger statement and the one R11
+    # clause 2 actually makes.
+    require(real_sessions.LATEST != PINNED_VERSION,
+            "LATEST is still %r, so the pinned and late-bound readings still "
+            "coincide and this trial is back to checking only a shape. That is "
+            "not a failure of the pin — it means the REAL family stopped "
+            "carrying the second version the freeze added" % (PINNED_VERSION,))
+    late_bound = len(real_sessions.payloads(real_sessions.LATEST))
+    would_be = SURVEYED_ANSWERABLE - row["answerable"] + late_bound
     require(would_be != SURVEYED_ANSWERABLE,
-            "freezing a v2 at the store's current size would leave the surveyed "
-            "population unchanged, which would mean the store has not grown "
-            "since v1 — then §3 of the record describes nothing")
+            "the late-bound reading would survey the same population as the "
+            "pinned one, so §3 of the record describes nothing and clause 2 "
+            "pinned a binding that could not move")
+    require_equal(sum(r["answerable"] for r in survey), SURVEYED_ANSWERABLE,
+                  "the surveyed population moved WITH a v2 frozen — which is "
+                  "precisely the red R11 clause 2 exists to prevent, and it "
+                  "would be a red for a reason that is not the frozen trial's "
+                  "own finding (the property is unchanged: the same instrument "
+                  "reads absent = 0 on the store v2 was cut from)")
     require("85 979" in _record_text() or "85979" in _record_text(),
             "V2-FREEZE-STOPPED.md no longer records the figure the seam was "
             "measured at")
@@ -536,6 +675,15 @@ def trial_the_live_store_falls_inside_the_refused_class_by_the_same_instrument()
     ruling's holding to an artifact a human never ruled on is a ruling's business
     and not a session's, and this measurement is the evidence such a ruling would
     be taken on.
+
+    > **Dated note, 2026-08-11 (`[L9] [PACKAGE]`) — the restraint now has teeth,
+    > because the artifact exists.** Until today `v2` was not in `REFUSED_STOCK`
+    > for the trivial reason that there was no `v2`; a ruling *"extends its
+    > holding to an artifact that EXISTS"* (`R11` clause 2), and none did. Now one
+    > does exist, the omission is a choice a session could reverse in one line,
+    > and `R11` clause 6(3) forbids exactly that: the session that cuts `v2` **may
+    > not** add it to `R8` clause 1's stock, nor move 85 954. Both prohibitions
+    > are asserted below rather than trusted to this docstring.
     """
     payloads = _store_payloads()
     answerable, absent = _l7tasks._answer_values_in_stream(payloads, list(payloads))
@@ -546,3 +694,18 @@ def trial_the_live_store_falls_inside_the_refused_class_by_the_same_instrument()
                   "the live store carries %d answer(s) absent from its own "
                   "stream — it would NOT join R8 clause 1's refused class, and "
                   "V2-FREEZE-STOPPED.md §3 says the opposite" % (absent,))
+
+    rulings = _rulings_module()
+    stock = tuple(rulings.REFUSED_STOCK)
+    require("real-sessions/v2" not in stock,
+            "corpora/real-sessions/v2 has been added to R8 clause 1's "
+            "REFUSED_STOCK. R11 clause 6(3) expressly forbids the session that "
+            "cuts v2 from doing so: R8's kill was taken on a stock a human ruled "
+            "on, and extending it to an artifact that did not exist when the "
+            "ruling was written is a ruling's business and not a session's. The "
+            "measurement above is the evidence such a ruling would be taken on, "
+            "and it is not the ruling")
+    require("real-sessions/v1" in stock,
+            "corpora/real-sessions/v1 has LEFT R8 clause 1's REFUSED_STOCK — the "
+            "fifth substrate kill names it, and freezing a successor does not "
+            "retire the artifact a ruling was taken on")
